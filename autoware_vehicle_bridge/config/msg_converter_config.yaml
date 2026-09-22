@@ -1,0 +1,48 @@
+# Bridge-owned configuration. It does not read autonomous_config.
+
+proto_control_topic: control
+proto_vehicle_state_topic: vehicle_state
+
+input_control_cmd: /control/command/control_cmd
+input_gear_cmd: /control/command/gear_cmd
+input_operation_mode: /api/operation_mode/state
+input_emergency_cmd: /control/command/emergency_cmd
+output_velocity_status: /vehicle/status/velocity_status
+output_steering_status: /vehicle/status/steering_status
+output_gear_status: /vehicle/status/gear_status
+output_control_mode: /vehicle/status/control_mode
+# VehicleState repeated 扩展位按索引解析（索引表见 vehicle_state_extras.hpp）：
+# v[1..4] 四轮轮速 -> wheel_linear_speed；acc 灯状态 -> turn_indicators/hazard_lights
+output_wheel_linear_speed: /vehicle/status/wheel_linear_speed
+output_turn_indicators: /vehicle/status/turn_indicators_status
+output_hazard_lights: /vehicle/status/hazard_lights_status
+
+# Priority passed to communication_utilities PriorityManager (must be >= 0).
+control_priority: 1000
+
+wheel_base: 2.3
+max_speed: 3.0
+max_brake: 100.0
+
+# Normal driving uses target speed only. Brake is sent for emergency/timeout stops.
+emergency_brake: 20.0
+
+# A stale control command while Autoware owns control triggers emergency braking.
+control_timeout_ms: 500
+
+# A stale operation mode disables normal autonomous command forwarding.
+operation_mode_timeout_ms: 500
+
+# Chassis-side shift interlock. A direction change first commands zero speed and
+# shift_hold_brake, waits for raw chassis speed to remain below the threshold,
+# requests the new gear, then waits for stable gear feedback before propulsion.
+enable_shift_interlock: true
+shift_stop_speed_mps: 0.02
+shift_direction_deadband_mps: 0.01
+shift_stop_hold_ms: 300
+shift_gear_stable_ms: 200
+shift_timeout_ms: 3000
+shift_release_ms: 500
+shift_hold_brake: 20.0
+shift_release_acceleration: 0.2
+vehicle_state_timeout_ms: 500

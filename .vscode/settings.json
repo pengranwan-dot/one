@@ -1,0 +1,4 @@
+{
+    "cmake.sourceDirectory": "/home/wan/autonomous/communication/autoware_vehicle_bridge",
+    "cmake.autoDetectSourceDirectory": false
+}

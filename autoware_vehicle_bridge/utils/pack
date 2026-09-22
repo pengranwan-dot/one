@@ -1,0 +1,25 @@
+#!/usr/bin/env bash
+
+set -euo pipefail
+
+SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+PROJECT_DIR="$(cd "${SCRIPT_DIR}/.." && pwd)"
+PROTOBUF_PREFIX="/usr/local/protobuf_3.21.5"
+
+"${PROJECT_DIR}/../s120/communication_utilities/utils/install_protobuf_3_21.sh"
+
+rm -rf "${PROJECT_DIR}/build"
+cmake -S "${PROJECT_DIR}" -B "${PROJECT_DIR}/build" \
+    -DCMAKE_BUILD_TYPE=Release \
+    -DProtobuf_ROOT="${PROTOBUF_PREFIX}" \
+    -Dprotobuf_BUILD_SHARED_LIBS=OFF \
+    -DAUTOWARE_PACKAGE_PREFIX=/opt/autoware \
+    -DCOMMUNICATION_UTILITIES_BASE_DIR="${PROJECT_DIR}/../s120/communication_utilities/communication_utilities_base"
+
+if [[ $# -gt 0 ]]; then
+    cmake --build "${PROJECT_DIR}/build" --parallel "$1"
+else
+    cmake --build "${PROJECT_DIR}/build" --parallel
+fi
+
+cpack --config "${PROJECT_DIR}/build/CPackConfig.cmake"

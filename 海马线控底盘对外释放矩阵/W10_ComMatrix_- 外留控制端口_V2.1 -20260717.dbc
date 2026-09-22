@@ -1,0 +1,863 @@
+VERSION "WangHu V1.0"
+
+
+NS_ : 
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: VCU MOD
+
+
+BO_ 709 CGW_BrakeStatus: 8 VCU
+ SG_ CGW_EHB_WorkMode : 7|4@0+ (1,0) [0|15] "N/A" Vector__XXX
+ SG_ CGW_EHB_BrkPresur : 15|8@0+ (1,0) [0|255] "bar" Vector__XXX
+ SG_ CGW_EHB_BrkPedpos : 23|8@0+ (0.4,0) [0|102] "%" Vector__XXX
+ SG_ CGW_TcsFunction_St : 43|2@0+ (1,0) [0|3] "N/A" Vector__XXX
+ SG_ CGW_AbsFunction_St : 41|2@0+ (1,0) [0|3] "N/A" Vector__XXX
+ SG_ CGW_BrkSt_RollCnt : 51|4@0+ (1,0) [0|15] "N/A" Vector__XXX
+ SG_ CGW_BrkSt_Checksum : 63|8@0+ (1,0) [0|255] "N/A" Vector__XXX
+
+BO_ 505 CGW_ParkStatus: 8 VCU
+ SG_ CGW_Park_WorkMode : 7|4@0+ (1,0) [0|15] "N/A" Vector__XXX
+ SG_ CGW_Park_St : 3|2@0+ (1,0) [0|3] "N/A" Vector__XXX
+ SG_ CGW_ParkRelseSwh_St : 1|1@0+ (1,0) [0|1] "N/A" Vector__XXX
+ SG_ CGW_Park_RollCnt : 51|4@0+ (1,0) [0|15] "N/A" Vector__XXX
+ SG_ CGW_Park_Checksum : 63|8@0+ (1,0) [0|255] "N/A" Vector__XXX
+
+BO_ 506 CGW_SteerStatus: 8 VCU
+ SG_ CGW_EPS_WorkMode : 7|4@0+ (1,0) [0|15] "N/A" Vector__XXX
+ SG_ CGW_EPS_StrTrq : 15|8@0+ (0.1,-12.8) [-12.8|12.7] "Nm" Vector__XXX
+ SG_ CGW_EPS_StrWhlAngle : 23|16@0+ (0.005,-90) [-90|237.675] "deg" Vector__XXX
+ SG_ CGW_EPS_WhlSpd : 39|16@0+ (0.01,-180) [-180|475.35] "degps" Vector__XXX
+ SG_ CGW_StrSt_RollCnt : 51|4@0+ (1,0) [0|15] "N/A" Vector__XXX
+ SG_ CGW_StrSt_Checksum : 63|8@0+ (1,0) [0|255] "N/A" Vector__XXX
+
+BO_ 497 CGW_DriveStatus0: 8 VCU
+ SG_ CGW_MCU_WorkMode : 7|4@0+ (1,0) [0|15] "N/A" Vector__XXX
+ SG_ CGW_MCU_GearAct : 3|2@0+ (1,0) [0|3] "N/A" Vector__XXX
+ SG_ CGW_MCU_RunDir : 1|2@0+ (1,0) [0|3] "N/A" Vector__XXX
+ SG_ CGW_MCU_ThrotAct : 15|8@0+ (0.4,0) [0|102] "%" Vector__XXX
+ SG_ CGW_MCU_MtrCurt : 23|16@0+ (0.1,0) [0|6553.5] "A" Vector__XXX
+ SG_ CGW_MCU_MtrSpd : 39|16@0+ (1,0) [0|65535] "rpm" Vector__XXX
+ SG_ CGW_DrvSt0_RollCnt : 51|4@0+ (1,0) [0|15] "N/A" Vector__XXX
+ SG_ CGW_DrvSt0_Checksum : 63|8@0+ (1,0) [0|255] "N/A" Vector__XXX
+
+BO_ 644 CGW_DriveStatus1: 8 VCU
+ SG_ CGW_MCU_MtrTorqueAct : 7|16@0+ (0.01,-300) [-300|355.35] "Nm" Vector__XXX
+ SG_ CGW_MCU_MtrTorquePeak : 23|16@0+ (0.01,-300) [-300|355.35] "Nm" Vector__XXX
+ SG_ CGW_MCU_MtrTorque : 39|16@0+ (0.01,-300) [-300|355.35] "Nm" Vector__XXX
+ SG_ CGW_DrvSt1_RollCnt : 51|4@0+ (1,0) [0|15] "N/A" Vector__XXX
+ SG_ CGW_DrvSt1_Checksum : 63|8@0+ (1,0) [0|255] "N/A" Vector__XXX
+
+BO_ 522 CGW_BodyStatus: 8 VCU
+ SG_ CGW_AcostOptic_WorkMode : 7|4@0+ (1,0) [0|15] "N/A" Vector__XXX
+ SG_ CGW_HeadLamp_St : 15|1@0+ (1,0) [0|1] "N/A" Vector__XXX
+ SG_ CGW_DblFlashLamp_St : 14|1@0+ (1,0) [0|1] "N/A" Vector__XXX
+ SG_ CGW_TurnLLamp_St : 13|1@0+ (1,0) [0|1] "N/A" Vector__XXX
+ SG_ CGW_TurnRLamp_St : 12|1@0+ (1,0) [0|1] "N/A" Vector__XXX
+ SG_ CGW_BackLamp_St : 11|1@0+ (1,0) [0|1] "N/A" Vector__XXX
+ SG_ CGW_RunLamp_St : 8|1@0+ (1,0) [0|1] "N/A" Vector__XXX
+ SG_ CGW_BrkLamp_St : 23|1@0+ (1,0) [0|1] "N/A" Vector__XXX
+ SG_ CGW_FogLamp_St : 22|1@0+ (1,0) [0|1] "N/A" Vector__XXX
+ SG_ CGW_WidthLamp_St : 31|1@0+ (1,0) [0|1] "N/A" Vector__XXX
+ SG_ CGW_HighBeamLamp_St : 25|1@0+ (1,0) [0|1] "N/A" Vector__XXX
+ SG_ CGW_AutoLamp_St : 24|1@0+ (1,0) [0|1] "N/A" Vector__XXX
+ SG_ CGW_ExhbtnMode_St : 52|1@0+ (1,0) [0|1] "N/A" Vector__XXX
+ SG_ CGW_BodyStatus_RollCnt : 51|4@0+ (1,0) [0|15] "N/A" Vector__XXX
+ SG_ CGW_BodyStatus_Checksum : 63|8@0+ (1,0) [0|255] "N/A" Vector__XXX
+
+BO_ 554 CGW_BatStatus: 8 VCU
+ SG_ CGW_LvBat_Volt : 7|8@0+ (0.1,0) [0|25.5] "V" Vector__XXX
+ SG_ CGW_BMS_VehBatSOC : 15|8@0+ (0.4,0) [0|102] "%" Vector__XXX
+ SG_ CGW_BMS_BatSOH : 23|8@0+ (0.4,0) [0|102] "%" Vector__XXX
+ SG_ CGW_BMS_BatVolt : 31|8@0+ (2,0) [0|510] "V" Vector__XXX
+ SG_ CGW_BMS_BatCurt : 39|8@0+ (1,0) [0|255] "A" Vector__XXX
+ SG_ CGW_BMS_BatTemp : 47|8@0+ (1,-50) [-50|205] "C" Vector__XXX
+ SG_ CGW_BMS_ChgSt : 55|1@0+ (1,0) [0|1] "N/A" Vector__XXX
+ SG_ CGW_BMS_DisChgSt : 54|1@0+ (1,0) [0|1] "N/A" Vector__XXX
+ SG_ CGW_BMS_FeedBackSt : 53|1@0+ (1,0) [0|1] "N/A" Vector__XXX
+ SG_ CGW_BMS_ChgConnectSt : 52|1@0+ (1,0) [0|1] "N/A" Vector__XXX
+ SG_ CGW_BatInfo_RollCnt : 51|4@0+ (1,0) [0|15] "N/A" Vector__XXX
+ SG_ CGW_BatInfo_Checksum : 63|8@0+ (1,0) [0|255] "N/A" Vector__XXX
+
+BO_ 570 CGW_VehState: 8 VCU
+ SG_ CGW_Veh_RunMode : 7|4@0+ (1,0) [0|15] "N/A" Vector__XXX
+ SG_ CGW_Veh_RunLockRsn : 3|2@0+ (1,0) [0|3] "N/A" Vector__XXX
+ SG_ CGW_VehEmgcySwh_St : 13|1@0+ (1,0) [0|1] "N/A" Vector__XXX
+ SG_ CGW_LvBat_LowVolt : 12|1@0+ (1,0) [0|1] "N/A" Vector__XXX
+ SG_ CGW_Bat_LowSOC : 11|1@0+ (1,0) [0|1] "N/A" Vector__XXX
+ SG_ CGW_BMS_ErrLevel : 10|2@0+ (1,0) [0|3] "N/A" Vector__XXX
+ SG_ CGW_MCU_ErrLevel : 23|2@0+ (1,0) [0|3] "N/A" Vector__XXX
+ SG_ CGW_EHB_ErrLevel : 21|2@0+ (1,0) [0|3] "N/A" Vector__XXX
+ SG_ CGW_EPS_ErrLevel : 19|2@0+ (1,0) [0|3] "N/A" Vector__XXX
+ SG_ CGW_EPB_ErrLevel : 17|2@0+ (1,0) [0|3] "N/A" Vector__XXX
+ SG_ CGW_PDU_ErrLevel : 29|2@0+ (1,0) [0|3] "N/A" Vector__XXX
+ SG_ CGW_TirePresrAlarm_St : 27|2@0+ (1,0) [0|3] "N/A" Vector__XXX
+ SG_ CGW_CANBusOff_St : 25|2@0+ (1,0) [0|3] "N/A" Vector__XXX
+ SG_ CGW_Veh_ErrLevel : 34|3@0+ (1,0) [0|7] "N/A" Vector__XXX
+ SG_ CGW_ChgInhibit_Flt : 37|1@0+ (1,0) [0|1] "N/A" Vector__XXX
+ SG_ CGW_PwrUpInhibit_Flt : 36|1@0+ (1,0) [0|1] "N/A" Vector__XXX
+ SG_ CGW_ADEmgcyStop_St : 35|1@0+ (1,0) [0|1] "N/A" Vector__XXX
+ SG_ CGW_VehSt_RollCnt : 51|4@0+ (1,0) [0|15] "N/A" Vector__XXX
+ SG_ CGW_VehSt_Checksum : 63|8@0+ (1,0) [0|255] "N/A" Vector__XXX
+
+BO_ 693 CGW_VehDyncState: 8 VCU
+ SG_ CGW_Veh_LongtdnalSpd : 23|16@0+ (0.0039063,0) [0|255.9993705] "Kmph" Vector__XXX
+ SG_ CGW_Veh_LongtdnalAccSpd : 7|16@0+ (0.01,-40) [-40|615.35] "mps2" Vector__XXX
+ SG_ CGW_Veh_Curvture : 39|16@0+ (0.0001,-3) [-3|3.5535] "1pm" Vector__XXX
+ SG_ CGW_Veh_RunDir : 55|2@0+ (1,0) [0|3] "N/A" Vector__XXX
+ SG_ CGW_VehDync_RollCnt : 51|4@0+ (1,0) [0|15] "N/A" Vector__XXX
+ SG_ CGW__VehDync_Checksum : 63|8@0+ (1,0) [0|255] "N/A" Vector__XXX
+
+BO_ 710 CGW_VehFrWhlSpd: 8 VCU
+ SG_ CGW_Veh_LfFtWhlSpd : 7|16@0+ (0.01,0) [0|655.35] "kmph" Vector__XXX
+ SG_ CGW_Veh_RtFtWhlSpd : 23|16@0+ (0.01,0) [0|655.35] "kmph" Vector__XXX
+ SG_ CGW_Veh_LfFtWhlSpdValid : 55|1@0+ (1,0) [0|1] "N/A" Vector__XXX
+ SG_ CGW_Veh_RtFtWhlSpdValid : 54|1@0+ (1,0) [0|1] "N/A" Vector__XXX
+ SG_ CGW_FtWhlSpd_RollCnt : 51|4@0+ (1,0) [0|15] "N/A" Vector__XXX
+ SG_ CGW_FtWhlSpd_Checksum : 63|8@0+ (1,0) [0|255] "N/A" Vector__XXX
+
+BO_ 711 CGW_VehRrWhlSpd: 8 VCU
+ SG_ CGW_Veh_LfRrWhlSpd : 7|16@0+ (0.01,0) [0|655.35] "kmph" Vector__XXX
+ SG_ CGW_Veh_RtRrWhlSpd : 23|16@0+ (0.01,0) [0|655.35] "kmph" Vector__XXX
+ SG_ CGW_Veh_LfRrWhlSpdValid : 55|1@0+ (1,0) [0|1] "N/A" Vector__XXX
+ SG_ CGW_Veh_RtRrWhlSpdValid : 54|1@0+ (1,0) [0|1] "N/A" Vector__XXX
+ SG_ CGW_RrWhlSpd_RollCnt : 51|4@0+ (1,0) [0|15] "N/A" Vector__XXX
+ SG_ CGW_RrWhlSpd_Checksum : 63|8@0+ (1,0) [0|255] "N/A" Vector__XXX
+
+BO_ 586 CGW_FtTireState: 8 VCU
+ SG_ CGW_LfFtTirePressure : 7|16@0+ (1,0) [0|65535] "Kpa" Vector__XXX
+ SG_ CGW_LfFtTireTemp : 23|8@0+ (1,-50) [-50|205] "C" Vector__XXX
+ SG_ CGW_RtFtTirePressure : 31|16@0+ (1,0) [0|65535] "Kpa" Vector__XXX
+ SG_ CGW_RtFtTireTemp : 47|8@0+ (1,-50) [-50|205] "C" Vector__XXX
+ SG_ CGW_FtTireState_RollCnt : 51|4@0+ (1,0) [0|15] "N/A" Vector__XXX
+ SG_ CGW_FtTireState_CheckSum : 63|8@0+ (1,0) [0|255] "N/A" Vector__XXX
+
+BO_ 673 CGW_RrTireState: 8 VCU
+ SG_ CGW_LfRrTirePressure : 7|16@0+ (1,0) [0|65535] "Kpa" Vector__XXX
+ SG_ CGW_LfRrTireTemp : 23|8@0+ (1,-50) [-50|205] "C" Vector__XXX
+ SG_ CGW_RtRrTirePressure : 31|16@0+ (1,0) [0|65535] "Kpa" Vector__XXX
+ SG_ CGW_RtRrTireTemp : 47|8@0+ (1,-50) [-50|205] "C" Vector__XXX
+ SG_ CGW_RrTireState_RollCnt : 51|4@0+ (1,0) [0|15] "N/A" Vector__XXX
+ SG_ CGW_RrTireState_CheckSum : 63|8@0+ (1,0) [0|255] "N/A" Vector__XXX
+
+BO_ 618 CGW_TotalTripMeter: 8 VCU
+ SG_ CGW_Remain_Mileage : 23|8@0+ (1,0) [0|255] "Km" Vector__XXX
+ SG_ CGW_TotalODO_Meter : 31|24@0+ (0.1,0) [0|1677721.5] "Km" Vector__XXX
+ SG_ CGW_TotalTripODO_RollCnt : 51|4@0+ (1,0) [0|15] "N/A" Vector__XXX
+ SG_ CGW_TotalTripODO_Checksum : 63|8@0+ (1,0) [0|255] "N/A" Vector__XXX
+
+BO_ 80 VCU_General_Status_1: 8 VCU
+ SG_ VehRdySts : 10|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ VehHVSts : 12|2@0+ (1,0) [0|3] "" Vector__XXX
+ SG_ BcuChrgMod : 19|4@0+ (1,0) [0|15] "" Vector__XXX
+ SG_ BcuChrgSts : 22|3@0+ (1,0) [0|7] "" Vector__XXX
+ SG_ Towingmode : 25|2@0+ (1,0) [0|0] "" Vector__XXX
+ SG_ Startswitch : 29|2@0+ (1,0) [0|0] "" Vector__XXX
+ SG_ VehRdyRllCnt : 51|4@0+ (1,0) [0|15] "" Vector__XXX
+ SG_ VehRdyChkSum : 63|8@0+ (1,0) [0|255] "" Vector__XXX
+
+BO_ 115 MOD_BrakeCmd: 8 MOD
+ SG_ MOD_Brk_Active : 7|1@0+ (1,0) [0|1] "N/A" Vector__XXX
+ SG_ MOD_Brk_CtrlMode : 6|2@0+ (1,0) [0|3] "N/A" Vector__XXX
+ SG_ MOD_Brk_TgtPedpos : 15|8@0+ (0.4,0) [0|102] "%" Vector__XXX
+ SG_ MOD_Brk_TgtPress : 23|16@0+ (0.01,0) [0|655.35] "bar" Vector__XXX
+ SG_ MOD_BrkCmd_RollCnt : 51|4@0+ (1,0) [0|15] "N/A" Vector__XXX
+ SG_ MOD_BrkCmd_Checksum : 63|8@0+ (1,0) [0|255] "N/A" Vector__XXX
+
+BO_ 116 MOD_ParkCmd: 8 MOD
+ SG_ MOD_Prk_Active : 7|1@0+ (1,0) [0|1] "N/A" Vector__XXX
+ SG_ MOD_Prk_Enable : 6|1@0+ (1,0) [0|1] "N/A" Vector__XXX
+ SG_ MOD_PrkCmd_RollCnt : 51|4@0+ (1,0) [0|15] "N/A" Vector__XXX
+ SG_ MOD_PrkCmd_Checksum : 63|8@0+ (1,0) [0|255] "N/A" Vector__XXX
+
+BO_ 117 MOD_SteerCmd: 8 MOD
+ SG_ MOD_Str_Active : 7|1@0+ (1,0) [0|1] "N/A" Vector__XXX
+ SG_ MOD_Str_CtrlMode : 6|2@0+ (1,0) [0|3] "N/A" Vector__XXX
+ SG_ MOD_Str_TgtAngle : 15|16@0+ (0.005,-90) [-90|237.675] "deg" Vector__XXX
+ SG_ MOD_Str_TgtAngleSpd : 47|8@0+ (0.2,0) [0|51] "degps" Vector__XXX
+ SG_ MOD_StrCmd_RollCnt : 51|4@0+ (1,0) [0|15] "N/A" Vector__XXX
+ SG_ MOD_StrCmd_Checksum : 63|8@0+ (1,0) [0|255] "N/A" Vector__XXX
+
+BO_ 118 MOD_DriveCmd0: 8 MOD
+ SG_ MOD_Drv_Active : 7|1@0+ (1,0) [0|1] "N/A" Vector__XXX
+ SG_ MOD_Drv_CtrlMode : 6|2@0+ (1,0) [0|3] "N/A" Vector__XXX
+ SG_ MOD_Drv_TgtGear : 1|2@0+ (1,0) [0|3] "N/A" Vector__XXX
+ SG_ MOD_Drv_TgtPedpos : 15|8@0+ (1,-100) [-100|155] "%" Vector__XXX
+ SG_ MOD_Drv_TgtVehSpd0 : 23|16@0+ (0.01,-100) [-100|555.35] "Kmph" Vector__XXX
+ SG_ MOD_Drv_VehSpdLimit : 47|8@0+ (0.4,0) [0|102] "Kmph" Vector__XXX
+ SG_ MOD_USR_Cmd : 53|2@0+ (1,0) [0|3] "N/A" Vector__XXX
+ SG_ MOD_Drive_TakeoverConfirm : 55|1@0+ (1,0) [0|1] "N/A" Vector__XXX
+ SG_ MOD_DrvCmd0_RollCnt : 51|4@0+ (1,0) [0|15] "N/A" Vector__XXX
+ SG_ MOD_DrvCmd0_Checksum : 63|8@0+ (1,0) [0|255] "N/A" Vector__XXX
+
+BO_ 368 MOD_BodyCmd: 8 MOD
+ SG_ MOD_LampCmd_Active : 7|1@0+ (1,0) [0|1] "N/A" Vector__XXX
+ SG_ MOD_HeadLamp_Cmd : 15|1@0+ (1,0) [0|1] "N/A" Vector__XXX
+ SG_ MOD_DblFlashLamp_Cmd : 14|1@0+ (1,0) [0|1] "N/A" Vector__XXX
+ SG_ MOD_TurnLLamp_Cmd : 13|1@0+ (1,0) [0|1] "N/A" Vector__XXX
+ SG_ MOD_TurnRLamp_Cmd : 12|1@0+ (1,0) [0|1] "N/A" Vector__XXX
+ SG_ MOD_BackLamp_Cmd : 11|1@0+ (1,0) [0|1] "N/A" Vector__XXX
+ SG_ MOD_RunLamp_Cmd : 8|1@0+ (1,0) [0|1] "N/A" Vector__XXX
+ SG_ MOD_BrkLamp_Cmd : 23|1@0+ (1,0) [0|1] "N/A" Vector__XXX
+ SG_ MOD_FogLamp_Cmd : 22|1@0+ (1,0) [0|1] "N/A" Vector__XXX
+ SG_ MOD_WidthLamp_Cmd : 21|1@0+ (1,0) [0|1] "N/A" Vector__XXX
+ SG_ MOD_HighBeamLamp_Cmd : 18|1@0+ (1,0) [0|1] "N/A" Vector__XXX
+ SG_ MOD_AutoLamp_Cmd : 17|1@0+ (1,0) [0|1] "N/A" Vector__XXX
+ SG_ MOD_ExhbtnModeLamp_Cmd : 53|2@0+ (1,0) [0|3] "N/A" Vector__XXX
+ SG_ MOD_LampCmd_RollCnt : 51|4@0+ (1,0) [0|15] "N/A" Vector__XXX
+ SG_ MOD_LampCmd_Checksum : 63|8@0+ (1,0) [0|255] "N/A" Vector__XXX
+
+
+
+CM_ SG_ 709 CGW_EHB_WorkMode "制动系统工作模式";
+CM_ SG_ 709 CGW_EHB_BrkPresur "当前实际制动压力";
+CM_ SG_ 709 CGW_EHB_BrkPedpos "实际制动踏板开度";
+CM_ SG_ 709 CGW_TcsFunction_St "TCS功能状态";
+CM_ SG_ 709 CGW_AbsFunction_St "ABS功能状态";
+CM_ SG_ 709 CGW_BrkSt_RollCnt "循环计数";
+CM_ SG_ 709 CGW_BrkSt_Checksum "校验和";
+CM_ SG_ 505 CGW_Park_WorkMode "驻车制动工作模式";
+CM_ SG_ 505 CGW_Park_St "驻车状态";
+CM_ SG_ 505 CGW_ParkRelseSwh_St "解驻车开关状态";
+CM_ SG_ 505 CGW_Park_RollCnt "循环计数";
+CM_ SG_ 505 CGW_Park_Checksum "校验和";
+CM_ SG_ 506 CGW_EPS_WorkMode "转向工作模式";
+CM_ SG_ 506 CGW_EPS_StrTrq "转向盘手力矩";
+CM_ SG_ 506 CGW_EPS_StrWhlAngle "实际前轮转角";
+CM_ SG_ 506 CGW_EPS_WhlSpd "实际车轮转向角速度";
+CM_ SG_ 506 CGW_StrSt_RollCnt "循环计数";
+CM_ SG_ 506 CGW_StrSt_Checksum "校验和";
+CM_ SG_ 497 CGW_MCU_WorkMode "驱动系统工作模式";
+CM_ SG_ 497 CGW_MCU_GearAct "实际档位";
+CM_ SG_ 497 CGW_MCU_RunDir "电机运转方向（对应于车辆实际运动方向）";
+CM_ SG_ 497 CGW_MCU_ThrotAct "实际油门";
+CM_ SG_ 497 CGW_MCU_MtrCurt "电机电流";
+CM_ SG_ 497 CGW_MCU_MtrSpd "电机实际转速";
+CM_ SG_ 497 CGW_DrvSt0_RollCnt "循环计数";
+CM_ SG_ 497 CGW_DrvSt0_Checksum "校验和";
+CM_ SG_ 644 CGW_MCU_MtrTorqueAct "电机实际扭矩";
+CM_ SG_ 644 CGW_MCU_MtrTorquePeak "电机峰值扭矩";
+CM_ SG_ 644 CGW_MCU_MtrTorque "电机额定扭矩";
+CM_ SG_ 644 CGW_DrvSt1_RollCnt "循环计数";
+CM_ SG_ 644 CGW_DrvSt1_Checksum "校验和";
+CM_ SG_ 522 CGW_AcostOptic_WorkMode "声光系统工作模式";
+CM_ SG_ 522 CGW_HeadLamp_St "前大灯开启状态(近光灯)";
+CM_ SG_ 522 CGW_DblFlashLamp_St "双闪开启状态";
+CM_ SG_ 522 CGW_TurnLLamp_St "左转灯开启状态";
+CM_ SG_ 522 CGW_TurnRLamp_St "右转灯开启状态";
+CM_ SG_ 522 CGW_BackLamp_St "倒车灯开启状态";
+CM_ SG_ 522 CGW_RunLamp_St "日行灯开启状态";
+CM_ SG_ 522 CGW_BrkLamp_St "制动灯状态";
+CM_ SG_ 522 CGW_FogLamp_St "雾灯状态";
+CM_ SG_ 522 CGW_WidthLamp_St "示廓灯开启状态";
+CM_ SG_ 522 CGW_HighBeamLamp_St "远光灯开启状态";
+CM_ SG_ 522 CGW_AutoLamp_St "自动驾驶指示灯开启状态";
+CM_ SG_ 522 CGW_ExhbtnMode_St "展示模式亮灯状态";
+CM_ SG_ 522 CGW_BodyStatus_RollCnt "循环计数";
+CM_ SG_ 522 CGW_BodyStatus_Checksum "校验和";
+CM_ SG_ 554 CGW_LvBat_Volt "12V小电池电压";
+CM_ SG_ 554 CGW_BMS_VehBatSOC "整车动力电池总SOC";
+CM_ SG_ 554 CGW_BMS_BatSOH "当前工作电池SOH";
+CM_ SG_ 554 CGW_BMS_BatVolt "当前工作电池电压";
+CM_ SG_ 554 CGW_BMS_BatCurt "当前工作电池电流";
+CM_ SG_ 554 CGW_BMS_BatTemp "当前工作电池温度";
+CM_ SG_ 554 CGW_BMS_ChgSt "当前工作电池充电状态";
+CM_ SG_ 554 CGW_BMS_DisChgSt "当前工作电池放电状态";
+CM_ SG_ 554 CGW_BMS_FeedBackSt "当前工作电池电流回馈状态";
+CM_ SG_ 554 CGW_BMS_ChgConnectSt "充电枪连接状态";
+CM_ SG_ 554 CGW_BatInfo_RollCnt "循环计数";
+CM_ SG_ 554 CGW_BatInfo_Checksum "校验和";
+CM_ SG_ 570 CGW_Veh_RunMode "车辆工作模式";
+CM_ SG_ 570 CGW_Veh_RunLockRsn "车辆行驶控制锁定原因";
+CM_ SG_ 570 CGW_VehEmgcySwh_St "急停开关状态";
+CM_ SG_ 570 CGW_LvBat_LowVolt "CDCU供电欠压";
+CM_ SG_ 570 CGW_Bat_LowSOC "动力电池电量过低";
+CM_ SG_ 570 CGW_BMS_ErrLevel "动力电池故障等级";
+CM_ SG_ 570 CGW_MCU_ErrLevel "MCU故障等级";
+CM_ SG_ 570 CGW_EHB_ErrLevel "EHB故障等级";
+CM_ SG_ 570 CGW_EPS_ErrLevel "EPS故障等级";
+CM_ SG_ 570 CGW_EPB_ErrLevel "EPB故障等级";
+CM_ SG_ 570 CGW_PDU_ErrLevel "PDU故障等级";
+CM_ SG_ 570 CGW_TirePresrAlarm_St "胎压报警状态";
+CM_ SG_ 570 CGW_CANBusOff_St "CAN总线故障状态";
+CM_ SG_ 570 CGW_Veh_ErrLevel "整车故障等级";
+CM_ SG_ 570 CGW_ChgInhibit_Flt "三级故障禁止充电标志位";
+CM_ SG_ 570 CGW_PwrUpInhibit_Flt "三级故障禁止上电标志位";
+CM_ SG_ 570 CGW_ADEmgcyStop_St "远程车辆急停状态";
+CM_ SG_ 570 CGW_VehSt_RollCnt "循环计数";
+CM_ SG_ 570 CGW_VehSt_Checksum "校验和";
+CM_ SG_ 693 CGW_Veh_LongtdnalSpd "纵向车速";
+CM_ SG_ 693 CGW_Veh_LongtdnalAccSpd "车辆纵向加速度";
+CM_ SG_ 693 CGW_Veh_Curvture "车辆运动曲率";
+CM_ SG_ 693 CGW_Veh_RunDir "车辆行驶方向";
+CM_ SG_ 693 CGW_VehDync_RollCnt "循环计数";
+CM_ SG_ 693 CGW__VehDync_Checksum "校验和";
+CM_ SG_ 710 CGW_Veh_LfFtWhlSpd "左前轮速";
+CM_ SG_ 710 CGW_Veh_RtFtWhlSpd "右前轮速";
+CM_ SG_ 710 CGW_Veh_LfFtWhlSpdValid "左前轮速有效性";
+CM_ SG_ 710 CGW_Veh_RtFtWhlSpdValid "右前轮速有效性";
+CM_ SG_ 710 CGW_FtWhlSpd_RollCnt "循环计数";
+CM_ SG_ 710 CGW_FtWhlSpd_Checksum "校验和";
+CM_ SG_ 711 CGW_Veh_LfRrWhlSpd "左后轮速";
+CM_ SG_ 711 CGW_Veh_RtRrWhlSpd "右后轮速";
+CM_ SG_ 711 CGW_Veh_LfRrWhlSpdValid "左后轮速有效性";
+CM_ SG_ 711 CGW_Veh_RtRrWhlSpdValid "右后轮速有效性";
+CM_ SG_ 711 CGW_RrWhlSpd_RollCnt "循环计数";
+CM_ SG_ 711 CGW_RrWhlSpd_Checksum "校验和";
+CM_ SG_ 586 CGW_LfFtTirePressure "左前轮轮胎压力";
+CM_ SG_ 586 CGW_LfFtTireTemp "左前轮轮胎温度";
+CM_ SG_ 586 CGW_RtFtTirePressure "右前轮轮胎压力";
+CM_ SG_ 586 CGW_RtFtTireTemp "右前轮轮胎温度";
+CM_ SG_ 586 CGW_FtTireState_RollCnt "循环计数";
+CM_ SG_ 586 CGW_FtTireState_CheckSum "校验和";
+CM_ SG_ 673 CGW_LfRrTirePressure "左后轮轮胎压力";
+CM_ SG_ 673 CGW_LfRrTireTemp "左后轮轮胎温度";
+CM_ SG_ 673 CGW_RtRrTirePressure "右后轮轮胎压力";
+CM_ SG_ 673 CGW_RtRrTireTemp "右后轮轮胎温度";
+CM_ SG_ 673 CGW_RrTireState_RollCnt "循环计数";
+CM_ SG_ 673 CGW_RrTireState_CheckSum "校验和";
+CM_ SG_ 618 CGW_Remain_Mileage "剩余里程（参考值）";
+CM_ SG_ 618 CGW_TotalODO_Meter "运行总里程";
+CM_ SG_ 618 CGW_TotalTripODO_RollCnt "循环计数";
+CM_ SG_ 618 CGW_TotalTripODO_Checksum "校验和";
+CM_ SG_ 80 VehRdySts "车辆Ready标志位";
+CM_ SG_ 80 VehHVSts "整车高压状态";
+CM_ SG_ 80 BcuChrgMod "电池充电模式";
+CM_ SG_ 80 BcuChrgSts "电池充电状态";
+CM_ SG_ 80 Towingmode "拖车模式";
+CM_ SG_ 80 Startswitch "启动开关";
+CM_ SG_ 115 MOD_Brk_Active "行车制动控制激活上升沿触发激活，下降沿触发取消激活";
+CM_ SG_ 115 MOD_Brk_CtrlMode "制动控制模式选择";
+CM_ SG_ 115 MOD_Brk_TgtPedpos "目标制动踏板开度";
+CM_ SG_ 115 MOD_Brk_TgtPress "目标制动压力";
+CM_ SG_ 115 MOD_BrkCmd_RollCnt "循环计数";
+CM_ SG_ 115 MOD_BrkCmd_Checksum "校验和";
+CM_ SG_ 116 MOD_Prk_Active "驻车制动控制激活上升沿触发激活，下降沿触发取消激活";
+CM_ SG_ 116 MOD_Prk_Enable "驻车使能";
+CM_ SG_ 116 MOD_PrkCmd_RollCnt "循环计数";
+CM_ SG_ 116 MOD_PrkCmd_Checksum "校验和";
+CM_ SG_ 117 MOD_Str_Active "转向控制激活上升沿触发激活，下降沿触发取消激活";
+CM_ SG_ 117 MOD_Str_CtrlMode "转向控制模式";
+CM_ SG_ 117 MOD_Str_TgtAngle "目标前轮转角";
+CM_ SG_ 117 MOD_Str_TgtAngleSpd "目标转向角速度";
+CM_ SG_ 117 MOD_StrCmd_RollCnt "循环计数";
+CM_ SG_ 117 MOD_StrCmd_Checksum "校验和";
+CM_ SG_ 118 MOD_Drv_Active "驱动控制激活上升沿触发激活，下降沿触发取消激活";
+CM_ SG_ 118 MOD_Drv_CtrlMode "驱动控制模式选择";
+CM_ SG_ 118 MOD_Drv_TgtGear "目标档位";
+CM_ SG_ 118 MOD_Drv_TgtPedpos "目标油门大小考虑电机反拖制动功能，油门支持负目标值（受限电机控制器，当前状态不支持电机反拖制动功能，且仅能工作在油门控制模式下）";
+CM_ SG_ 118 MOD_Drv_TgtVehSpd0 "目标车速";
+CM_ SG_ 118 MOD_Drv_VehSpdLimit "限速";
+CM_ SG_ 118 MOD_USR_Cmd "打开超声波雷达功能";
+CM_ SG_ 118 MOD_Drive_TakeoverConfirm "避撞后的同向驶离接管确认标志位";
+CM_ SG_ 118 MOD_DrvCmd0_RollCnt "循环计数";
+CM_ SG_ 118 MOD_DrvCmd0_Checksum "校验和";
+CM_ SG_ 368 MOD_LampCmd_Active "声光系统控制激活上升沿触发激活,下降沿触发取消激活";
+CM_ SG_ 368 MOD_HeadLamp_Cmd "前大灯开启(近光灯)";
+CM_ SG_ 368 MOD_DblFlashLamp_Cmd "双闪开启";
+CM_ SG_ 368 MOD_TurnLLamp_Cmd "左转灯开启";
+CM_ SG_ 368 MOD_TurnRLamp_Cmd "右转灯开启";
+CM_ SG_ 368 MOD_BackLamp_Cmd "倒车灯开启";
+CM_ SG_ 368 MOD_RunLamp_Cmd "日行灯开启";
+CM_ SG_ 368 MOD_BrkLamp_Cmd "制动灯开启";
+CM_ SG_ 368 MOD_FogLamp_Cmd "雾灯开启";
+CM_ SG_ 368 MOD_WidthLamp_Cmd "示廓灯开启";
+CM_ SG_ 368 MOD_HighBeamLamp_Cmd "远光灯开启";
+CM_ SG_ 368 MOD_AutoLamp_Cmd "自动驾驶指示灯开启";
+CM_ SG_ 368 MOD_ExhbtnModeLamp_Cmd "展示模式灯光控制指令";
+CM_ SG_ 368 MOD_LampCmd_RollCnt "循环计数";
+CM_ SG_ 368 MOD_LampCmd_Checksum "校验和";
+BA_DEF_ EV_  "GenEnvIsGeneratedDsp" ENUM  "No","Yes";
+BA_DEF_ EV_  "GenEnvAutoGenCtrl" ENUM  "No","Yes";
+BA_DEF_ EV_  "GenEnvMsgOffset" INT 0 2147483647;
+BA_DEF_ EV_  "GenEnvMsgName" STRING ;
+BA_DEF_ EV_  "GenEnvIsGeneratedSnd" ENUM  "No","Yes";
+BA_DEF_ SG_  "GenSigStartValue" FLOAT 0 1215752192;
+BA_DEF_ SG_  "GenSigTimeoutValue" FLOAT 0 1215752192;
+BA_DEF_ SG_  "GenSigInactiveValue" FLOAT 0 1215752192;
+BA_DEF_ SG_  "GenSigMinValue" INT 0 2147483647;
+BA_DEF_ SG_  "GenSigMaxValue" INT 0 2147483647;
+BA_DEF_ SG_  "GenSigSendType" ENUM  "Cycle","vector_leerstring";
+BA_DEF_ SG_  "GenSigEnvVarType" ENUM  "int","float","undef";
+BA_DEF_ BO_  "GenMsgDelayTime" INT 0 0;
+BA_DEF_ BO_  "GenMsgNrOfRepetition" INT 0 0;
+BA_DEF_ BO_  "GenMsgCycleTimeFast" INT 0 0;
+BA_DEF_ BO_  "NmMessage" ENUM  "No","Yes";
+BA_DEF_ BO_  "GenMsgCycleTime" INT 0 65535;
+BA_DEF_ BO_  "VFrameFormat" ENUM  "StandardCAN","ExtendedCAN","reserved","J1939PG","reserved","reserved","reserved","reserved","reserved","reserved","reserved","reserved","reserved","reserved","StandardCAN_FD","ExtendedCAN_FD";
+BA_DEF_ BO_  "GenMsgSendType" ENUM  "Cycle","vector_leerstring";
+BA_DEF_ BU_  "NmStationAddress" HEX 0 127;
+BA_DEF_ BU_  "CANoeStartDelay" INT 0 0;
+BA_DEF_ BU_  "CANoeDrift" INT 0 0;
+BA_DEF_ BU_  "CANoeJitterMin" INT 0 0;
+BA_DEF_ BU_  "CANoeJitterMax" INT 0 0;
+BA_DEF_ BU_  "ECU" STRING ;
+BA_DEF_ BU_  "NodeLayerModules" STRING ;
+BA_DEF_  "BusType" STRING ;
+BA_DEF_  "GenEnvVarPrefix" STRING ;
+BA_DEF_  "GenEnvVarEndingSnd" STRING ;
+BA_DEF_  "GenEnvVarEndingDsp" STRING ;
+BA_DEF_  "DBName" STRING ;
+BA_DEF_ BO_  "_Cdb_Sc_CTm_FAW_v3_0" INT 0 0;
+BA_DEF_ BO_  "_Cdb_Sc_CTm_FAW_v2_3" INT 0 0;
+BA_DEF_ BO_  "_Cdb_Sc_CTm_FAW_v3_1" INT 0 0;
+BA_DEF_ BO_  "_Cdb_Sc_CTm_FAW_v2_2" INT 0 0;
+BA_DEF_ BO_  "_Cdb_Sc_CTm_FAW_v2_1" INT 0 0;
+BA_DEF_DEF_  "GenEnvIsGeneratedDsp" "No";
+BA_DEF_DEF_  "GenEnvAutoGenCtrl" "No";
+BA_DEF_DEF_  "GenEnvMsgOffset" 0;
+BA_DEF_DEF_  "GenEnvMsgName" "";
+BA_DEF_DEF_  "GenEnvIsGeneratedSnd" "No";
+BA_DEF_DEF_  "GenSigStartValue" 0;
+BA_DEF_DEF_  "GenSigTimeoutValue" 0;
+BA_DEF_DEF_  "GenSigInactiveValue" 0;
+BA_DEF_DEF_  "GenSigMinValue" 0;
+BA_DEF_DEF_  "GenSigMaxValue" 0;
+BA_DEF_DEF_  "GenSigSendType" "Cycle";
+BA_DEF_DEF_  "GenSigEnvVarType" "undef";
+BA_DEF_DEF_  "GenMsgDelayTime" 0;
+BA_DEF_DEF_  "GenMsgNrOfRepetition" 0;
+BA_DEF_DEF_  "GenMsgCycleTimeFast" 0;
+BA_DEF_DEF_  "NmMessage" "No";
+BA_DEF_DEF_  "GenMsgCycleTime" 0;
+BA_DEF_DEF_  "VFrameFormat" "StandardCAN";
+BA_DEF_DEF_  "GenMsgSendType" "Cycle";
+BA_DEF_DEF_  "NmStationAddress" 0;
+BA_DEF_DEF_  "CANoeStartDelay" 0;
+BA_DEF_DEF_  "CANoeDrift" 0;
+BA_DEF_DEF_  "CANoeJitterMin" 0;
+BA_DEF_DEF_  "CANoeJitterMax" 0;
+BA_DEF_DEF_  "ECU" "";
+BA_DEF_DEF_  "NodeLayerModules" "";
+BA_DEF_DEF_  "BusType" "CAN";
+BA_DEF_DEF_  "GenEnvVarPrefix" "PE";
+BA_DEF_DEF_  "GenEnvVarEndingSnd" "_Ps";
+BA_DEF_DEF_  "GenEnvVarEndingDsp" "_Pd";
+BA_DEF_DEF_  "DBName" "";
+BA_DEF_DEF_  "_Cdb_Sc_CTm_FAW_v3_0" 0;
+BA_DEF_DEF_  "_Cdb_Sc_CTm_FAW_v2_3" 0;
+BA_DEF_DEF_  "_Cdb_Sc_CTm_FAW_v3_1" 0;
+BA_DEF_DEF_  "_Cdb_Sc_CTm_FAW_v2_2" 0;
+BA_DEF_DEF_  "_Cdb_Sc_CTm_FAW_v2_1" 0;
+BA_ "DBName" "CAN2";
+BA_ "GenMsgCycleTime" BO_ 709 20;
+BA_ "GenMsgCycleTime" BO_ 505 20;
+BA_ "GenMsgCycleTime" BO_ 506 20;
+BA_ "GenMsgCycleTime" BO_ 497 20;
+BA_ "GenMsgCycleTime" BO_ 644 20;
+BA_ "GenMsgCycleTime" BO_ 522 100;
+BA_ "GenMsgCycleTime" BO_ 554 100;
+BA_ "GenMsgCycleTime" BO_ 570 100;
+BA_ "GenMsgCycleTime" BO_ 693 20;
+BA_ "GenMsgCycleTime" BO_ 710 20;
+BA_ "GenMsgCycleTime" BO_ 711 20;
+BA_ "GenMsgCycleTime" BO_ 586 500;
+BA_ "GenMsgCycleTime" BO_ 673 500;
+BA_ "GenMsgCycleTime" BO_ 618 1000;
+BA_ "GenMsgCycleTime" BO_ 80 20;
+BA_ "GenMsgCycleTime" BO_ 115 20;
+BA_ "GenMsgCycleTime" BO_ 116 20;
+BA_ "GenMsgCycleTime" BO_ 117 20;
+BA_ "GenMsgCycleTime" BO_ 118 20;
+BA_ "GenMsgCycleTime" BO_ 368 100;
+BA_ "GenSigSendType" SG_ 709 CGW_EHB_WorkMode 1;
+BA_ "GenSigMaxValue" SG_ 709 CGW_EHB_WorkMode 15;
+BA_ "GenSigSendType" SG_ 709 CGW_EHB_BrkPresur 1;
+BA_ "GenSigMaxValue" SG_ 709 CGW_EHB_BrkPresur 255;
+BA_ "GenSigSendType" SG_ 709 CGW_EHB_BrkPedpos 1;
+BA_ "GenSigMaxValue" SG_ 709 CGW_EHB_BrkPedpos 102;
+BA_ "GenSigSendType" SG_ 709 CGW_TcsFunction_St 1;
+BA_ "GenSigMaxValue" SG_ 709 CGW_TcsFunction_St 3;
+BA_ "GenSigSendType" SG_ 709 CGW_AbsFunction_St 1;
+BA_ "GenSigMaxValue" SG_ 709 CGW_AbsFunction_St 3;
+BA_ "GenSigSendType" SG_ 709 CGW_BrkSt_RollCnt 1;
+BA_ "GenSigMaxValue" SG_ 709 CGW_BrkSt_RollCnt 15;
+BA_ "GenSigSendType" SG_ 709 CGW_BrkSt_Checksum 1;
+BA_ "GenSigMaxValue" SG_ 709 CGW_BrkSt_Checksum 255;
+BA_ "GenSigSendType" SG_ 505 CGW_Park_WorkMode 1;
+BA_ "GenSigMaxValue" SG_ 505 CGW_Park_WorkMode 15;
+BA_ "GenSigSendType" SG_ 505 CGW_Park_St 1;
+BA_ "GenSigMaxValue" SG_ 505 CGW_Park_St 3;
+BA_ "GenSigSendType" SG_ 505 CGW_ParkRelseSwh_St 1;
+BA_ "GenSigMaxValue" SG_ 505 CGW_ParkRelseSwh_St 1;
+BA_ "GenSigSendType" SG_ 505 CGW_Park_RollCnt 1;
+BA_ "GenSigMaxValue" SG_ 505 CGW_Park_RollCnt 15;
+BA_ "GenSigSendType" SG_ 505 CGW_Park_Checksum 1;
+BA_ "GenSigMaxValue" SG_ 505 CGW_Park_Checksum 255;
+BA_ "GenSigSendType" SG_ 506 CGW_EPS_WorkMode 1;
+BA_ "GenSigMaxValue" SG_ 506 CGW_EPS_WorkMode 15;
+BA_ "GenSigSendType" SG_ 506 CGW_EPS_StrTrq 1;
+BA_ "GenSigSendType" SG_ 506 CGW_EPS_StrWhlAngle 1;
+BA_ "GenSigSendType" SG_ 506 CGW_EPS_WhlSpd 1;
+BA_ "GenSigSendType" SG_ 506 CGW_StrSt_RollCnt 1;
+BA_ "GenSigMaxValue" SG_ 506 CGW_StrSt_RollCnt 15;
+BA_ "GenSigSendType" SG_ 506 CGW_StrSt_Checksum 1;
+BA_ "GenSigMaxValue" SG_ 506 CGW_StrSt_Checksum 255;
+BA_ "GenSigSendType" SG_ 497 CGW_MCU_WorkMode 1;
+BA_ "GenSigMaxValue" SG_ 497 CGW_MCU_WorkMode 15;
+BA_ "GenSigSendType" SG_ 497 CGW_MCU_GearAct 1;
+BA_ "GenSigMaxValue" SG_ 497 CGW_MCU_GearAct 3;
+BA_ "GenSigSendType" SG_ 497 CGW_MCU_RunDir 1;
+BA_ "GenSigMaxValue" SG_ 497 CGW_MCU_RunDir 3;
+BA_ "GenSigSendType" SG_ 497 CGW_MCU_ThrotAct 1;
+BA_ "GenSigMaxValue" SG_ 497 CGW_MCU_ThrotAct 102;
+BA_ "GenSigSendType" SG_ 497 CGW_MCU_MtrCurt 1;
+BA_ "GenSigSendType" SG_ 497 CGW_MCU_MtrSpd 1;
+BA_ "GenSigMaxValue" SG_ 497 CGW_MCU_MtrSpd 65535;
+BA_ "GenSigSendType" SG_ 497 CGW_DrvSt0_RollCnt 1;
+BA_ "GenSigMaxValue" SG_ 497 CGW_DrvSt0_RollCnt 15;
+BA_ "GenSigSendType" SG_ 497 CGW_DrvSt0_Checksum 1;
+BA_ "GenSigMaxValue" SG_ 497 CGW_DrvSt0_Checksum 255;
+BA_ "GenSigSendType" SG_ 644 CGW_MCU_MtrTorqueAct 1;
+BA_ "GenSigSendType" SG_ 644 CGW_MCU_MtrTorquePeak 1;
+BA_ "GenSigSendType" SG_ 644 CGW_MCU_MtrTorque 1;
+BA_ "GenSigSendType" SG_ 644 CGW_DrvSt1_RollCnt 1;
+BA_ "GenSigMaxValue" SG_ 644 CGW_DrvSt1_RollCnt 15;
+BA_ "GenSigSendType" SG_ 644 CGW_DrvSt1_Checksum 1;
+BA_ "GenSigMaxValue" SG_ 644 CGW_DrvSt1_Checksum 255;
+BA_ "GenSigSendType" SG_ 522 CGW_AcostOptic_WorkMode 1;
+BA_ "GenSigMaxValue" SG_ 522 CGW_AcostOptic_WorkMode 15;
+BA_ "GenSigSendType" SG_ 522 CGW_HeadLamp_St 1;
+BA_ "GenSigMaxValue" SG_ 522 CGW_HeadLamp_St 1;
+BA_ "GenSigSendType" SG_ 522 CGW_DblFlashLamp_St 1;
+BA_ "GenSigMaxValue" SG_ 522 CGW_DblFlashLamp_St 1;
+BA_ "GenSigSendType" SG_ 522 CGW_TurnLLamp_St 1;
+BA_ "GenSigMaxValue" SG_ 522 CGW_TurnLLamp_St 1;
+BA_ "GenSigSendType" SG_ 522 CGW_TurnRLamp_St 1;
+BA_ "GenSigMaxValue" SG_ 522 CGW_TurnRLamp_St 1;
+BA_ "GenSigSendType" SG_ 522 CGW_BackLamp_St 1;
+BA_ "GenSigMaxValue" SG_ 522 CGW_BackLamp_St 1;
+BA_ "GenSigSendType" SG_ 522 CGW_RunLamp_St 1;
+BA_ "GenSigMaxValue" SG_ 522 CGW_RunLamp_St 1;
+BA_ "GenSigSendType" SG_ 522 CGW_BrkLamp_St 1;
+BA_ "GenSigMaxValue" SG_ 522 CGW_BrkLamp_St 1;
+BA_ "GenSigSendType" SG_ 522 CGW_FogLamp_St 1;
+BA_ "GenSigMaxValue" SG_ 522 CGW_FogLamp_St 1;
+BA_ "GenSigSendType" SG_ 522 CGW_WidthLamp_St 1;
+BA_ "GenSigMaxValue" SG_ 522 CGW_WidthLamp_St 1;
+BA_ "GenSigSendType" SG_ 522 CGW_HighBeamLamp_St 1;
+BA_ "GenSigMaxValue" SG_ 522 CGW_HighBeamLamp_St 1;
+BA_ "GenSigSendType" SG_ 522 CGW_AutoLamp_St 1;
+BA_ "GenSigMaxValue" SG_ 522 CGW_AutoLamp_St 1;
+BA_ "GenSigSendType" SG_ 522 CGW_ExhbtnMode_St 1;
+BA_ "GenSigMaxValue" SG_ 522 CGW_ExhbtnMode_St 1;
+BA_ "GenSigSendType" SG_ 522 CGW_BodyStatus_RollCnt 1;
+BA_ "GenSigMaxValue" SG_ 522 CGW_BodyStatus_RollCnt 15;
+BA_ "GenSigSendType" SG_ 522 CGW_BodyStatus_Checksum 1;
+BA_ "GenSigMaxValue" SG_ 522 CGW_BodyStatus_Checksum 255;
+BA_ "GenSigSendType" SG_ 554 CGW_LvBat_Volt 1;
+BA_ "GenSigSendType" SG_ 554 CGW_BMS_VehBatSOC 1;
+BA_ "GenSigMaxValue" SG_ 554 CGW_BMS_VehBatSOC 102;
+BA_ "GenSigSendType" SG_ 554 CGW_BMS_BatSOH 1;
+BA_ "GenSigMaxValue" SG_ 554 CGW_BMS_BatSOH 102;
+BA_ "GenSigSendType" SG_ 554 CGW_BMS_BatVolt 1;
+BA_ "GenSigMaxValue" SG_ 554 CGW_BMS_BatVolt 510;
+BA_ "GenSigSendType" SG_ 554 CGW_BMS_BatCurt 1;
+BA_ "GenSigMaxValue" SG_ 554 CGW_BMS_BatCurt 255;
+BA_ "GenSigSendType" SG_ 554 CGW_BMS_BatTemp 1;
+BA_ "GenSigMaxValue" SG_ 554 CGW_BMS_BatTemp 205;
+BA_ "GenSigSendType" SG_ 554 CGW_BMS_ChgSt 1;
+BA_ "GenSigMaxValue" SG_ 554 CGW_BMS_ChgSt 1;
+BA_ "GenSigSendType" SG_ 554 CGW_BMS_DisChgSt 1;
+BA_ "GenSigMaxValue" SG_ 554 CGW_BMS_DisChgSt 1;
+BA_ "GenSigSendType" SG_ 554 CGW_BMS_FeedBackSt 1;
+BA_ "GenSigMaxValue" SG_ 554 CGW_BMS_FeedBackSt 1;
+BA_ "GenSigSendType" SG_ 554 CGW_BMS_ChgConnectSt 1;
+BA_ "GenSigMaxValue" SG_ 554 CGW_BMS_ChgConnectSt 1;
+BA_ "GenSigSendType" SG_ 554 CGW_BatInfo_RollCnt 1;
+BA_ "GenSigMaxValue" SG_ 554 CGW_BatInfo_RollCnt 15;
+BA_ "GenSigSendType" SG_ 554 CGW_BatInfo_Checksum 1;
+BA_ "GenSigMaxValue" SG_ 554 CGW_BatInfo_Checksum 255;
+BA_ "GenSigSendType" SG_ 570 CGW_Veh_RunMode 1;
+BA_ "GenSigMaxValue" SG_ 570 CGW_Veh_RunMode 15;
+BA_ "GenSigSendType" SG_ 570 CGW_Veh_RunLockRsn 1;
+BA_ "GenSigMaxValue" SG_ 570 CGW_Veh_RunLockRsn 3;
+BA_ "GenSigSendType" SG_ 570 CGW_VehEmgcySwh_St 1;
+BA_ "GenSigMaxValue" SG_ 570 CGW_VehEmgcySwh_St 1;
+BA_ "GenSigSendType" SG_ 570 CGW_LvBat_LowVolt 1;
+BA_ "GenSigMaxValue" SG_ 570 CGW_LvBat_LowVolt 1;
+BA_ "GenSigSendType" SG_ 570 CGW_Bat_LowSOC 1;
+BA_ "GenSigMaxValue" SG_ 570 CGW_Bat_LowSOC 1;
+BA_ "GenSigSendType" SG_ 570 CGW_BMS_ErrLevel 1;
+BA_ "GenSigMaxValue" SG_ 570 CGW_BMS_ErrLevel 3;
+BA_ "GenSigSendType" SG_ 570 CGW_MCU_ErrLevel 1;
+BA_ "GenSigMaxValue" SG_ 570 CGW_MCU_ErrLevel 3;
+BA_ "GenSigSendType" SG_ 570 CGW_EHB_ErrLevel 1;
+BA_ "GenSigMaxValue" SG_ 570 CGW_EHB_ErrLevel 3;
+BA_ "GenSigSendType" SG_ 570 CGW_EPS_ErrLevel 1;
+BA_ "GenSigMaxValue" SG_ 570 CGW_EPS_ErrLevel 3;
+BA_ "GenSigSendType" SG_ 570 CGW_EPB_ErrLevel 1;
+BA_ "GenSigMaxValue" SG_ 570 CGW_EPB_ErrLevel 3;
+BA_ "GenSigSendType" SG_ 570 CGW_PDU_ErrLevel 1;
+BA_ "GenSigMaxValue" SG_ 570 CGW_PDU_ErrLevel 3;
+BA_ "GenSigSendType" SG_ 570 CGW_TirePresrAlarm_St 1;
+BA_ "GenSigMaxValue" SG_ 570 CGW_TirePresrAlarm_St 3;
+BA_ "GenSigSendType" SG_ 570 CGW_CANBusOff_St 1;
+BA_ "GenSigMaxValue" SG_ 570 CGW_CANBusOff_St 3;
+BA_ "GenSigSendType" SG_ 570 CGW_Veh_ErrLevel 1;
+BA_ "GenSigMaxValue" SG_ 570 CGW_Veh_ErrLevel 7;
+BA_ "GenSigSendType" SG_ 570 CGW_ChgInhibit_Flt 1;
+BA_ "GenSigMaxValue" SG_ 570 CGW_ChgInhibit_Flt 1;
+BA_ "GenSigSendType" SG_ 570 CGW_PwrUpInhibit_Flt 1;
+BA_ "GenSigMaxValue" SG_ 570 CGW_PwrUpInhibit_Flt 1;
+BA_ "GenSigSendType" SG_ 570 CGW_ADEmgcyStop_St 1;
+BA_ "GenSigMaxValue" SG_ 570 CGW_ADEmgcyStop_St 1;
+BA_ "GenSigSendType" SG_ 570 CGW_VehSt_RollCnt 1;
+BA_ "GenSigMaxValue" SG_ 570 CGW_VehSt_RollCnt 15;
+BA_ "GenSigSendType" SG_ 570 CGW_VehSt_Checksum 1;
+BA_ "GenSigMaxValue" SG_ 570 CGW_VehSt_Checksum 255;
+BA_ "GenSigSendType" SG_ 693 CGW_Veh_LongtdnalSpd 1;
+BA_ "GenSigMaxValue" SG_ 693 CGW_Veh_LongtdnalSpd 256;
+BA_ "GenSigSendType" SG_ 693 CGW_Veh_LongtdnalAccSpd 1;
+BA_ "GenSigSendType" SG_ 693 CGW_Veh_Curvture 1;
+BA_ "GenSigSendType" SG_ 693 CGW_Veh_RunDir 1;
+BA_ "GenSigMaxValue" SG_ 693 CGW_Veh_RunDir 3;
+BA_ "GenSigSendType" SG_ 693 CGW_VehDync_RollCnt 1;
+BA_ "GenSigMaxValue" SG_ 693 CGW_VehDync_RollCnt 15;
+BA_ "GenSigSendType" SG_ 693 CGW__VehDync_Checksum 1;
+BA_ "GenSigMaxValue" SG_ 693 CGW__VehDync_Checksum 255;
+BA_ "GenSigSendType" SG_ 710 CGW_Veh_LfFtWhlSpd 1;
+BA_ "GenSigSendType" SG_ 710 CGW_Veh_RtFtWhlSpd 1;
+BA_ "GenSigSendType" SG_ 710 CGW_Veh_LfFtWhlSpdValid 1;
+BA_ "GenSigMaxValue" SG_ 710 CGW_Veh_LfFtWhlSpdValid 1;
+BA_ "GenSigSendType" SG_ 710 CGW_Veh_RtFtWhlSpdValid 1;
+BA_ "GenSigMaxValue" SG_ 710 CGW_Veh_RtFtWhlSpdValid 1;
+BA_ "GenSigSendType" SG_ 710 CGW_FtWhlSpd_RollCnt 1;
+BA_ "GenSigMaxValue" SG_ 710 CGW_FtWhlSpd_RollCnt 15;
+BA_ "GenSigSendType" SG_ 710 CGW_FtWhlSpd_Checksum 1;
+BA_ "GenSigMaxValue" SG_ 710 CGW_FtWhlSpd_Checksum 255;
+BA_ "GenSigSendType" SG_ 711 CGW_Veh_LfRrWhlSpd 1;
+BA_ "GenSigSendType" SG_ 711 CGW_Veh_RtRrWhlSpd 1;
+BA_ "GenSigSendType" SG_ 711 CGW_Veh_LfRrWhlSpdValid 1;
+BA_ "GenSigMaxValue" SG_ 711 CGW_Veh_LfRrWhlSpdValid 1;
+BA_ "GenSigSendType" SG_ 711 CGW_Veh_RtRrWhlSpdValid 1;
+BA_ "GenSigMaxValue" SG_ 711 CGW_Veh_RtRrWhlSpdValid 1;
+BA_ "GenSigSendType" SG_ 711 CGW_RrWhlSpd_RollCnt 1;
+BA_ "GenSigMaxValue" SG_ 711 CGW_RrWhlSpd_RollCnt 15;
+BA_ "GenSigSendType" SG_ 711 CGW_RrWhlSpd_Checksum 1;
+BA_ "GenSigMaxValue" SG_ 711 CGW_RrWhlSpd_Checksum 255;
+BA_ "GenSigSendType" SG_ 586 CGW_LfFtTirePressure 1;
+BA_ "GenSigMaxValue" SG_ 586 CGW_LfFtTirePressure 65535;
+BA_ "GenSigSendType" SG_ 586 CGW_LfFtTireTemp 1;
+BA_ "GenSigMaxValue" SG_ 586 CGW_LfFtTireTemp 205;
+BA_ "GenSigSendType" SG_ 586 CGW_RtFtTirePressure 1;
+BA_ "GenSigMaxValue" SG_ 586 CGW_RtFtTirePressure 65535;
+BA_ "GenSigSendType" SG_ 586 CGW_RtFtTireTemp 1;
+BA_ "GenSigMaxValue" SG_ 586 CGW_RtFtTireTemp 205;
+BA_ "GenSigSendType" SG_ 586 CGW_FtTireState_RollCnt 1;
+BA_ "GenSigMaxValue" SG_ 586 CGW_FtTireState_RollCnt 15;
+BA_ "GenSigSendType" SG_ 586 CGW_FtTireState_CheckSum 1;
+BA_ "GenSigMaxValue" SG_ 586 CGW_FtTireState_CheckSum 255;
+BA_ "GenSigSendType" SG_ 673 CGW_LfRrTirePressure 1;
+BA_ "GenSigMaxValue" SG_ 673 CGW_LfRrTirePressure 65535;
+BA_ "GenSigSendType" SG_ 673 CGW_LfRrTireTemp 1;
+BA_ "GenSigMaxValue" SG_ 673 CGW_LfRrTireTemp 205;
+BA_ "GenSigSendType" SG_ 673 CGW_RtRrTirePressure 1;
+BA_ "GenSigMaxValue" SG_ 673 CGW_RtRrTirePressure 65535;
+BA_ "GenSigSendType" SG_ 673 CGW_RtRrTireTemp 1;
+BA_ "GenSigMaxValue" SG_ 673 CGW_RtRrTireTemp 205;
+BA_ "GenSigSendType" SG_ 673 CGW_RrTireState_RollCnt 1;
+BA_ "GenSigMaxValue" SG_ 673 CGW_RrTireState_RollCnt 15;
+BA_ "GenSigSendType" SG_ 673 CGW_RrTireState_CheckSum 1;
+BA_ "GenSigMaxValue" SG_ 673 CGW_RrTireState_CheckSum 255;
+BA_ "GenSigSendType" SG_ 618 CGW_Remain_Mileage 1;
+BA_ "GenSigMaxValue" SG_ 618 CGW_Remain_Mileage 254;
+BA_ "GenSigSendType" SG_ 618 CGW_TotalODO_Meter 1;
+BA_ "GenSigSendType" SG_ 618 CGW_TotalTripODO_RollCnt 1;
+BA_ "GenSigMaxValue" SG_ 618 CGW_TotalTripODO_RollCnt 15;
+BA_ "GenSigSendType" SG_ 618 CGW_TotalTripODO_Checksum 1;
+BA_ "GenSigMaxValue" SG_ 618 CGW_TotalTripODO_Checksum 255;
+BA_ "GenSigSendType" SG_ 80 VehRdySts 1;
+BA_ "GenSigSendType" SG_ 80 VehHVSts 1;
+BA_ "GenSigSendType" SG_ 80 BcuChrgMod 1;
+BA_ "GenSigSendType" SG_ 80 BcuChrgSts 1;
+BA_ "GenSigSendType" SG_ 80 Towingmode 1;
+BA_ "GenSigMaxValue" SG_ 80 Towingmode 3;
+BA_ "GenSigSendType" SG_ 80 Startswitch 1;
+BA_ "GenSigMaxValue" SG_ 80 Startswitch 3;
+BA_ "GenSigSendType" SG_ 80 VehRdyRllCnt 1;
+BA_ "GenSigSendType" SG_ 80 VehRdyChkSum 1;
+BA_ "GenSigSendType" SG_ 115 MOD_Brk_Active 1;
+BA_ "GenSigMaxValue" SG_ 115 MOD_Brk_Active 1;
+BA_ "GenSigSendType" SG_ 115 MOD_Brk_CtrlMode 1;
+BA_ "GenSigMaxValue" SG_ 115 MOD_Brk_CtrlMode 3;
+BA_ "GenSigSendType" SG_ 115 MOD_Brk_TgtPedpos 1;
+BA_ "GenSigMaxValue" SG_ 115 MOD_Brk_TgtPedpos 102;
+BA_ "GenSigSendType" SG_ 115 MOD_Brk_TgtPress 1;
+BA_ "GenSigSendType" SG_ 115 MOD_BrkCmd_RollCnt 1;
+BA_ "GenSigMaxValue" SG_ 115 MOD_BrkCmd_RollCnt 15;
+BA_ "GenSigSendType" SG_ 115 MOD_BrkCmd_Checksum 1;
+BA_ "GenSigMaxValue" SG_ 115 MOD_BrkCmd_Checksum 255;
+BA_ "GenSigSendType" SG_ 116 MOD_Prk_Active 1;
+BA_ "GenSigMaxValue" SG_ 116 MOD_Prk_Active 1;
+BA_ "GenSigSendType" SG_ 116 MOD_Prk_Enable 1;
+BA_ "GenSigMaxValue" SG_ 116 MOD_Prk_Enable 1;
+BA_ "GenSigSendType" SG_ 116 MOD_PrkCmd_RollCnt 1;
+BA_ "GenSigMaxValue" SG_ 116 MOD_PrkCmd_RollCnt 15;
+BA_ "GenSigSendType" SG_ 116 MOD_PrkCmd_Checksum 1;
+BA_ "GenSigMaxValue" SG_ 116 MOD_PrkCmd_Checksum 255;
+BA_ "GenSigSendType" SG_ 117 MOD_Str_Active 1;
+BA_ "GenSigMaxValue" SG_ 117 MOD_Str_Active 1;
+BA_ "GenSigSendType" SG_ 117 MOD_Str_CtrlMode 1;
+BA_ "GenSigMaxValue" SG_ 117 MOD_Str_CtrlMode 3;
+BA_ "GenSigSendType" SG_ 117 MOD_Str_TgtAngle 1;
+BA_ "GenSigSendType" SG_ 117 MOD_Str_TgtAngleSpd 1;
+BA_ "GenSigMaxValue" SG_ 117 MOD_Str_TgtAngleSpd 51;
+BA_ "GenSigSendType" SG_ 117 MOD_StrCmd_RollCnt 1;
+BA_ "GenSigMaxValue" SG_ 117 MOD_StrCmd_RollCnt 15;
+BA_ "GenSigSendType" SG_ 117 MOD_StrCmd_Checksum 1;
+BA_ "GenSigMaxValue" SG_ 117 MOD_StrCmd_Checksum 255;
+BA_ "GenSigSendType" SG_ 118 MOD_Drv_Active 1;
+BA_ "GenSigMaxValue" SG_ 118 MOD_Drv_Active 1;
+BA_ "GenSigSendType" SG_ 118 MOD_Drv_CtrlMode 1;
+BA_ "GenSigMaxValue" SG_ 118 MOD_Drv_CtrlMode 3;
+BA_ "GenSigSendType" SG_ 118 MOD_Drv_TgtGear 1;
+BA_ "GenSigMaxValue" SG_ 118 MOD_Drv_TgtGear 3;
+BA_ "GenSigSendType" SG_ 118 MOD_Drv_TgtPedpos 1;
+BA_ "GenSigMaxValue" SG_ 118 MOD_Drv_TgtPedpos 155;
+BA_ "GenSigSendType" SG_ 118 MOD_Drv_TgtVehSpd0 1;
+BA_ "GenSigSendType" SG_ 118 MOD_Drv_VehSpdLimit 1;
+BA_ "GenSigMaxValue" SG_ 118 MOD_Drv_VehSpdLimit 102;
+BA_ "GenSigSendType" SG_ 118 MOD_USR_Cmd 1;
+BA_ "GenSigMaxValue" SG_ 118 MOD_USR_Cmd 3;
+BA_ "GenSigSendType" SG_ 118 MOD_Drive_TakeoverConfirm 1;
+BA_ "GenSigMaxValue" SG_ 118 MOD_Drive_TakeoverConfirm 1;
+BA_ "GenSigSendType" SG_ 118 MOD_DrvCmd0_RollCnt 1;
+BA_ "GenSigMaxValue" SG_ 118 MOD_DrvCmd0_RollCnt 15;
+BA_ "GenSigSendType" SG_ 118 MOD_DrvCmd0_Checksum 1;
+BA_ "GenSigMaxValue" SG_ 118 MOD_DrvCmd0_Checksum 255;
+BA_ "GenSigSendType" SG_ 368 MOD_LampCmd_Active 1;
+BA_ "GenSigMaxValue" SG_ 368 MOD_LampCmd_Active 1;
+BA_ "GenSigSendType" SG_ 368 MOD_HeadLamp_Cmd 1;
+BA_ "GenSigMaxValue" SG_ 368 MOD_HeadLamp_Cmd 1;
+BA_ "GenSigSendType" SG_ 368 MOD_DblFlashLamp_Cmd 1;
+BA_ "GenSigMaxValue" SG_ 368 MOD_DblFlashLamp_Cmd 1;
+BA_ "GenSigSendType" SG_ 368 MOD_TurnLLamp_Cmd 1;
+BA_ "GenSigMaxValue" SG_ 368 MOD_TurnLLamp_Cmd 1;
+BA_ "GenSigSendType" SG_ 368 MOD_TurnRLamp_Cmd 1;
+BA_ "GenSigMaxValue" SG_ 368 MOD_TurnRLamp_Cmd 1;
+BA_ "GenSigSendType" SG_ 368 MOD_BackLamp_Cmd 1;
+BA_ "GenSigMaxValue" SG_ 368 MOD_BackLamp_Cmd 1;
+BA_ "GenSigSendType" SG_ 368 MOD_RunLamp_Cmd 1;
+BA_ "GenSigMaxValue" SG_ 368 MOD_RunLamp_Cmd 1;
+BA_ "GenSigSendType" SG_ 368 MOD_BrkLamp_Cmd 1;
+BA_ "GenSigMaxValue" SG_ 368 MOD_BrkLamp_Cmd 1;
+BA_ "GenSigSendType" SG_ 368 MOD_FogLamp_Cmd 1;
+BA_ "GenSigMaxValue" SG_ 368 MOD_FogLamp_Cmd 1;
+BA_ "GenSigSendType" SG_ 368 MOD_WidthLamp_Cmd 1;
+BA_ "GenSigMaxValue" SG_ 368 MOD_WidthLamp_Cmd 1;
+BA_ "GenSigSendType" SG_ 368 MOD_HighBeamLamp_Cmd 1;
+BA_ "GenSigMaxValue" SG_ 368 MOD_HighBeamLamp_Cmd 1;
+BA_ "GenSigSendType" SG_ 368 MOD_AutoLamp_Cmd 1;
+BA_ "GenSigMaxValue" SG_ 368 MOD_AutoLamp_Cmd 1;
+BA_ "GenSigSendType" SG_ 368 MOD_ExhbtnModeLamp_Cmd 1;
+BA_ "GenSigMaxValue" SG_ 368 MOD_ExhbtnModeLamp_Cmd 2;
+BA_ "GenSigSendType" SG_ 368 MOD_LampCmd_RollCnt 1;
+BA_ "GenSigMaxValue" SG_ 368 MOD_LampCmd_RollCnt 15;
+BA_ "GenSigSendType" SG_ 368 MOD_LampCmd_Checksum 1;
+BA_ "GenSigMaxValue" SG_ 368 MOD_LampCmd_Checksum 255;
+VAL_ 709 CGW_EHB_WorkMode 0 "Standby " 1 "Invalid " 2 "Remote " 3 "Automatic " 4 "Emergency " 5 "Cloud" ;
+VAL_ 709 CGW_TcsFunction_St 0 "None " 1 "Active " 2 "Failed " 3 "Reserve" ;
+VAL_ 709 CGW_AbsFunction_St 0 "None " 1 "Active " 2 "Failed " 3 "Reserve" ;
+VAL_ 505 CGW_Park_WorkMode 0 "Standby " 1 "Invalid " 2 "Remote " 3 "Automatic " 4 "Emergency " 5 "Cloud" ;
+VAL_ 505 CGW_Park_St 0 "Released " 1 "Nomal Park " 2 "Emergency Park " 3 "Reserved" ;
+VAL_ 505 CGW_ParkRelseSwh_St 0 "False " 1 "True" ;
+VAL_ 506 CGW_EPS_WorkMode 0 "Standby " 1 "Invalid " 2 "Remote " 3 "Automatic " 4 "Emergency " 5 "Cloud" ;
+VAL_ 497 CGW_MCU_WorkMode 0 "Standby " 1 "Invalid " 2 "Remote " 3 "Automatic " 4 "Emergency " 5 "Cloud" ;
+VAL_ 497 CGW_MCU_GearAct 0 "N " 1 "D " 2 "R " 3 "Reserve" ;
+VAL_ 497 CGW_MCU_RunDir 0 "Stoped " 1 "Forward " 2 "Backward " 3 "Reserve" ;
+VAL_ 522 CGW_AcostOptic_WorkMode 0 "Standby " 1 "Invalid " 2 "Remote " 3 "Automatic " 4 "Emergency " 5 "Cloud预留" ;
+VAL_ 522 CGW_HeadLamp_St 0 "Off " 1 "On" ;
+VAL_ 522 CGW_DblFlashLamp_St 0 "Off " 1 "On" ;
+VAL_ 522 CGW_TurnLLamp_St 0 "Off " 1 "On" ;
+VAL_ 522 CGW_TurnRLamp_St 0 "Off " 1 "On" ;
+VAL_ 522 CGW_BackLamp_St 0 "Off " 1 "On" ;
+VAL_ 522 CGW_RunLamp_St 0 "Off " 1 "On" ;
+VAL_ 522 CGW_BrkLamp_St 0 "Off " 1 "On" ;
+VAL_ 522 CGW_FogLamp_St 0 "Off " 1 "On" ;
+VAL_ 522 CGW_WidthLamp_St 0 "Off " 1 "On" ;
+VAL_ 522 CGW_HighBeamLamp_St 0 "Off " 1 "On" ;
+VAL_ 522 CGW_AutoLamp_St 0 "Off " 1 "On" ;
+VAL_ 522 CGW_ExhbtnMode_St 0 "Off " 1 "On" ;
+VAL_ 554 CGW_BMS_ChgSt 0 "Not Charg " 1 "Charging" ;
+VAL_ 554 CGW_BMS_DisChgSt 0 "Not Discharge " 1 "Discharge" ;
+VAL_ 554 CGW_BMS_FeedBackSt 0 "Not Current Feedback " 1 "Current Feedback" ;
+VAL_ 554 CGW_BMS_ChgConnectSt 0 "Not Connected " 1 "Connected" ;
+VAL_ 570 CGW_Veh_RunMode 0 "Standby " 1 "Invalid " 2 "Remote " 3 "Automatic " 4 "Emergency " 5 "Cloud" ;
+VAL_ 570 CGW_Veh_RunLockRsn 0 "None " 1 "Charging " 2 "CrashStActive " 3 "Reserved" ;
+VAL_ 570 CGW_VehEmgcySwh_St 0 "False " 1 "True" ;
+VAL_ 570 CGW_LvBat_LowVolt 0 "False " 1 "True" ;
+VAL_ 570 CGW_Bat_LowSOC 0 "False " 1 "True" ;
+VAL_ 570 CGW_BMS_ErrLevel 0 "None " 1 "Level1 " 2 "Level2 " 3 "Level3" ;
+VAL_ 570 CGW_MCU_ErrLevel 0 "None " 1 "Level1 " 2 "Level2 " 3 "Level3" ;
+VAL_ 570 CGW_EHB_ErrLevel 0 "None " 1 "Level1 " 2 "Level2 " 3 "Level3" ;
+VAL_ 570 CGW_EPS_ErrLevel 0 "None " 1 "Level1 " 2 "Level2 " 3 "Level3" ;
+VAL_ 570 CGW_EPB_ErrLevel 0 "None " 1 "Level1 " 2 "Level2 " 3 "Level3" ;
+VAL_ 570 CGW_PDU_ErrLevel 0 "None " 1 "Level1 " 2 "Level2 " 3 "Level3" ;
+VAL_ 570 CGW_TirePresrAlarm_St 0 "Normal " 1 "OverPressure " 2 "UnderPressure " 3 "Reserved" ;
+VAL_ 570 CGW_CANBusOff_St 0 "All Normal " 1 "CCAN BusOff " 2 "UCAN BusOff " 3 "All BussOff" ;
+VAL_ 570 CGW_Veh_ErrLevel 0 "None " 1 "Level1 " 2 "Level2 " 3 "Level3" 4 "Level4" 5 "Level5" ;
+VAL_ 570 CGW_ChgInhibit_Flt 0 "False " 1 "True" ;
+VAL_ 570 CGW_PwrUpInhibit_Flt 0 "False " 1 "True" ;
+VAL_ 570 CGW_ADEmgcyStop_St 0 "False " 1 "True" ;
+VAL_ 693 CGW_Veh_RunDir 0 "Stop " 1 "Forward " 2 "Backward " 3 "Reserved" ;
+VAL_ 710 CGW_Veh_LfFtWhlSpdValid 0 "False " 1 "True" ;
+VAL_ 710 CGW_Veh_RtFtWhlSpdValid 0 "False " 1 "True" ;
+VAL_ 711 CGW_Veh_LfRrWhlSpdValid 0 "False " 1 "True" ;
+VAL_ 711 CGW_Veh_RtRrWhlSpdValid 0 "False " 1 "True" ;
+VAL_ 80 VehRdySts 0 "Inactive" 1 "Active" ;
+VAL_ 80 VehHVSts 0 "Not HV" 1 "HV" ;
+VAL_ 80 BcuChrgMod 0 "无充电模式；" 1 "10A家用交流充电模式；" 2 "10A缆上控制盒充电模式；" 3 "16A交流充电桩/缆上控制盒充电模式；" 4 "32A交流充电桩模式；" 5 "63A交流充电桩模式；" 6 "直流充电模式；" 7 "交流/直流模式冲突；" 8 "交流充电枪半连接状态；" 9 "交流充电模式异常；" 10 "直流充电模式异常" ;
+VAL_ 80 BcuChrgSts 0 "uncharged；" 1 "charging；" 2 "fullofcharge；" 3 "chargeend" ;
+VAL_ 80 Towingmode 0 " OFF" 1 " ON" 2 "reserved" 3 " reserved" ;
+VAL_ 80 Startswitch 0 " OFF" 1 " ON" 2 "reserved" 3 " reserved" ;
+VAL_ 115 MOD_Brk_CtrlMode 0 "Brake Pedal PosMode " 1 "Brake Pressure Mode " 2 "Reserved " 3 "Reserved" ;
+VAL_ 116 MOD_Prk_Enable 0 "False " 1 "True" ;
+VAL_ 117 MOD_Str_CtrlMode 0 "Angle Control Mode " 1 "Reserved(Curvature Mode)" ;
+VAL_ 118 MOD_Drv_CtrlMode 0 "Throttle Control " 1 "Speed Control " 2 "Reserved " 3 "Reserved" ;
+VAL_ 118 MOD_Drv_TgtGear 0 " N " 1 "D " 2 "R " 3 "Reserve" ;
+VAL_ 118 MOD_USR_Cmd 0 "FunctionDisable " 1 "FunctionStandby " 2 "AEBEnable " 3 "VirCrshEnable" ;
+VAL_ 118 MOD_Drive_TakeoverConfirm 0 "NotTakeover " 1 "TakeoverConfirmed" ;
+VAL_ 368 MOD_LampCmd_Active 0 "False " 1 "True" ;
+VAL_ 368 MOD_HeadLamp_Cmd 0 "False " 1 "True" ;
+VAL_ 368 MOD_DblFlashLamp_Cmd 0 "False " 1 "True" ;
+VAL_ 368 MOD_TurnLLamp_Cmd 0 "False " 1 "True" ;
+VAL_ 368 MOD_TurnRLamp_Cmd 0 "False " 1 "True" ;
+VAL_ 368 MOD_BackLamp_Cmd 0 "False " 1 "True" ;
+VAL_ 368 MOD_RunLamp_Cmd 0 "False " 1 "True" ;
+VAL_ 368 MOD_BrkLamp_Cmd 0 "False " 1 "True" ;
+VAL_ 368 MOD_FogLamp_Cmd 0 "False " 1 "True" ;
+VAL_ 368 MOD_WidthLamp_Cmd 0 "False " 1 "True" ;
+VAL_ 368 MOD_HighBeamLamp_Cmd 0 "False " 1 "True" ;
+VAL_ 368 MOD_AutoLamp_Cmd 0 "False " 1 "True" ;
+VAL_ 368 MOD_ExhbtnModeLamp_Cmd 0 "Invalid " 1 "On " 2 "OFF" ;
+

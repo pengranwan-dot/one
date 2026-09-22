@@ -1,0 +1,5 @@
+<launch>
+  <node pkg="autoware_vehicle_bridge" exec="autoware_vehicle_bridge_node" name="autoware_vehicle_bridge" output="screen">
+    <!-- All bridge parameters are loaded from config/msg_converter_config.yaml. -->
+  </node>
+</launch>
