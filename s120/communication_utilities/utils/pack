@@ -1,0 +1,25 @@
+#!/bin/bash
+
+set -e
+
+SCRIPT_DIR=$(dirname "${BASH_SOURCE[0]}")
+PROTOBUF_PREFIX="/usr/local/protobuf_3.21.5"
+
+cd "$SCRIPT_DIR"
+cd ..
+"$SCRIPT_DIR/install_protobuf_3_21.sh"
+rm -rf build
+mkdir build
+cd build
+cmake .. \
+    -DCMAKE_BUILD_TYPE=Release \
+    -DProtobuf_ROOT="${PROTOBUF_PREFIX}" \
+    -DAUTOWARE_PACKAGE_PREFIX=/opt/autoware \
+    -DMW="${MW:-ros2}" \
+    -Dprotobuf_BUILD_SHARED_LIBS=OFF
+if [[ -n "$1" ]]; then
+    make -j"$1"
+else
+    make -j
+fi
+cpack

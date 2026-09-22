@@ -1,0 +1,21 @@
+cmake-build*
+.idea
+proto/cpp_out
+proto/python_out
+*.DS_Store
+build
+proto/python_lib
+rust_lib/target
+rust_lib/Cargo.lock
+
+# python generated files
+python_lib/__pycache__/
+python_lib/*.py[oc]
+python_lib/build/
+python_lib/dist/
+python_lib/wheels/
+python_lib/*.egg-info
+# venv
+python_lib/.venv
+python_lib/.idea
+

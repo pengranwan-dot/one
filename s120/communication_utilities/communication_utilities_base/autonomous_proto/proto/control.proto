@@ -1,0 +1,87 @@
+syntax = "proto3";
+
+package autonomous_proto;
+
+import "google/protobuf/wrappers.proto";
+import "message_info.proto";
+
+message Control {
+  message Mode {
+    enum Value {
+      unknown = 0;
+      autonomous = 1;
+      standby = 2;
+    }
+  }
+  message Direction {
+    enum Value {
+      unknown = 0;
+      forward = 1;
+      backward = -1;
+      neutral = 1024;
+    }
+  }
+  message Priority {
+    google.protobuf.Int32Value mode = 1;
+    google.protobuf.Int32Value direction = 2;
+    google.protobuf.Int32Value k = 3;
+    google.protobuf.Int32Value kv = 4;
+    google.protobuf.Int32Value v = 5;
+    google.protobuf.Int32Value acc = 6;
+    google.protobuf.Int32Value throttle = 7;
+    google.protobuf.Int32Value brake = 8;
+  }
+
+  Header header = 1;
+  Mode.Value mode = 2;
+  repeated Direction.Value direction = 3;
+  repeated double k = 4;
+  repeated double kv = 5;
+  repeated double v = 6;
+  repeated double acc = 7;
+  repeated double throttle = 8;
+  repeated double brake = 9;
+  Priority priority = 10;
+}
+
+message ControlLimits {
+  Header header = 1;
+  google.protobuf.DoubleValue v_max = 2;
+  google.protobuf.DoubleValue terminal_speed = 3;
+  bool v_max_enable = 4; // only use v_max when true
+  bool terminal_speed_enable = 5; // only use terminal_speed when true
+
+
+  repeated double override_velocity_profile_v = 11; //deprecated, using ControlOverrideVelocityProfile instead
+  repeated double override_velocity_profile_s = 12; //deprecated, using ControlOverrideVelocityProfile instead
+  repeated double max_velocity_profile_v = 13; //deprecated, using ControlMaxVelocityProfile instead
+  repeated double max_velocity_profile_s = 14; //deprecated, using ControlMaxVelocityProfile instead
+}
+
+message ControlOverrideVelocityProfile {
+  Header header = 1;
+  bool override_enable = 2; // only use override the velocity profile when true
+  repeated double v = 3;
+  repeated double s = 4;
+}
+
+message ControlMaxVelocityProfile {
+  Header header = 1;
+  bool max_enable = 2; // only use max the velocity profile when true
+  repeated double v = 3;
+  repeated double s = 4;
+}
+
+message ControlInjectCommand {
+  Header header = 1;
+  bool k_enable = 2; // whether to inject k value
+  google.protobuf.DoubleValue k = 3;
+  bool v_enable = 4; // whether to inject v value
+  google.protobuf.DoubleValue v = 5;
+  bool acc_enable = 6; // whether to inject acc value
+  google.protobuf.DoubleValue acc = 7;
+  bool throttle_enable = 8; // whether to inject throttle value
+  google.protobuf.DoubleValue throttle = 9;
+  bool brake_enable = 10; // whether to inject brake value
+  google.protobuf.DoubleValue brake = 11;
+}

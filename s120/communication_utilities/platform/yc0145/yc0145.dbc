@@ -1,0 +1,533 @@
+VERSION ""
+
+
+NS_ : 
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_:
+VAL_TABLE_ AutoGearControl 2 "R" 1 "D" 0 "N" ;
+VAL_TABLE_ AUTO_IMU_STATUS_HIGH 5 "RTK浮点解" 4 "RTK固定解" 3 "无效" 2 "双模" 1 "BD" 0 "GPS" ;
+VAL_TABLE_ AUTO_IMU_STATUS_LOW 15 "差分出错" 14 "无效" 13 "无效" 12 "动态对准" 11 "差分定向" 10 "VG模式" 9 "零速矫正" 8 "纯惯性" 7 "DMI标定" 6 "DMI组合" 5 "RTK" 4 "GPS定向" 3 "GPS定位" 2 "精对准" 1 "粗对准" 0 "初始化" ;
+VAL_TABLE_ ValueTable_ADU_status 0 "Description for the value '0x0'" ;
+VAL_TABLE_ External_parking_request 3 "3： 错误命令" 2 "2:中立 保持当前制动力即保压状态" 1 "1： 驻车" 0 "0： 释放" ;
+VAL_TABLE_ Authold 2 "未定义" 1 "Authold激活" 0 "Authold未激活" ;
+VAL_TABLE_ EPB 2 "未定义" 1 "P点亮" 0 "P灯熄灭" ;
+VAL_TABLE_ EHPS2_mode_command 27 "保留" 23 "保留" 19 "保留" 15 "保留" 11 "保留" 10 "保留" 9 "保留" 8 "保留" 7 "保留" 6 "清故障指令" 5 "手动介入恢复指令" 4 "手动指令（EPS助力模式）" 3 "保留" 2 "保留" 1 "自动驾驶模式指令" 0 "待机指令" ;
+VAL_TABLE_ EHPS2_status_position 24 "保留" 20 "保留" 16 "保留" 12 "保留" 11 "保留" 10 "保留" 9 "保留" 8 "保留" 7 "错误模式" 6 "警告模式" 5 "手动介入模式" 4 "手动模式（EPS助力模式）" 3 "保留" 2 "保留" 1 "自动驾驶模式" 0 "待机模式" ;
+VAL_TABLE_ EHPS1_status_position 18 "保留" 16 "保留" 14 "保留" 12 "保留" 11 "保留" 10 "保留" 9 "保留" 8 "保留" 7 "错误模式" 6 "警告模式" 5 "手动介入模式" 4 "手动模式（EPS助力模式）" 3 "保留" 2 "保留" 1 "自动驾驶模式" 0 "待机模式" ;
+VAL_TABLE_ EHPS1_mode_command 15 "保留" 14 "保留" 13 "保留" 12 "保留" 11 "保留" 10 "保留" 9 "保留" 8 "保留" 7 "保留" 6 "清故障指令" 5 "手动介入恢复指令" 4 "手动指令（EPS助力模式指令）" 3 "保留" 2 "保留" 1 "自动驾驶模式指令" 0 "待机指令" ;
+VAL_TABLE_ VtSim_LeftTurnSignalLightCmd 3 "DonTCare" 2 "Reserved" 1 "Activate" 0 "Deactivate" ;
+VAL_TABLE_ VtSim_RightTurnSignalLightCmd 3 "DonTCare" 2 "Reserved" 1 "Activate" 0 "Deactivate" ;
+VAL_TABLE_ VtSim_HighBeamHeadLightCmd 3 "DonTCare" 2 "Reserved" 1 "Activate" 0 "Deactivate" ;
+VAL_TABLE_ zhuchePTOkaiguanmingling 3 "bukeyong" 2 "baoliu" 1 "dakai" 0 "guanbi" ;
+VAL_TABLE_ PTOkaiguanmingling 3 "bukeyong" 2 "baoliu" 1 "dakai" 0 "guanbi" ;
+VAL_TABLE_ CruiseCtrlStates 7 "wuxiaozhi" 6 "jiasuqijieguan" 5 "shezhi" 4 "chongqi" 3 "jiansu" 2 "jiasu" 1 "baochi" 0 "guanbi" ;
+VAL_TABLE_ ValueTable_Switch_Startbit4 3 "无效值" 2 "保留" 1 "气喇叭" 0 "电喇叭" ;
+VAL_TABLE_ ValueTable_Switch_Startbit0 3 "无效值" 2 "保留" 1 "按下" 0 "未按下" ;
+VAL_TABLE_ ValueTable_TC_IS_Startbit24 3 "不可用" 2 "保留" 1 "脱开差速锁" 0 "连接差速锁" ;
+VAL_TABLE_ ValueTable_EBC5_Startbit33 3 "保留" 2 "非驻车状态" 1 "驻车状态" 0 "保留" ;
+VAL_TABLE_ ValueTable_IS_1_Startbit4 7 "保留" 6 "保压模式" 5 "检测模式" 4 "直放模式" 3 "直充模式" 2 "松软模式" 1 "越野模式" 0 "公路模式" ;
+VAL_TABLE_ ValueTable_IS_1_Startbit0 15 "一二三四桥选中" 14 "二三四桥选中" 13 "一三四桥选中" 12 "三四桥选中" 11 "一二四桥选中" 10 "二四桥选中" 9 "一四桥选中" 8 "四桥选中" 7 "一二三桥选中" 6 "二三桥选中" 5 "一三桥选中" 4 "三桥选中" 3 "一二桥选中" 2 "二桥选中" 1 "一桥选中" 0 "桥未选中" ;
+VAL_TABLE_ ValueTable_EHS_O1_Startbit10 15 "无效值" 4 "保留" 3 "驻坡调平完成" 2 "自动低位调整完成" 1 "自动中位调整完成" 0 "自动高位调整完成" ;
+VAL_TABLE_ ValueTable_EHS_O1_Startbit8 3 "保留" 2 "越野路面" 1 "砾石路面" 0 "铺装路面" ;
+VAL_TABLE_ ValueTable_EHS_O1_Startbit6 3 "无效值" 2 "保留" 1 "解锁状态" 0 "闭锁状态" ;
+VAL_TABLE_ ValueTable_EHS_O1_Startbit2 15 "无效值" 14 "保留" 13 "保留" 12 "保留" 11 "保留" 10 "保留" 9 "保留" 8 "保留" 7 "保留" 6 "保留" 5 "越野路面空载" 4 "越野路面满载" 3 "土路面空载" 2 "土路面满载" 1 "良好路面空载" 0 "良好路面满载" ;
+VAL_TABLE_ ValueTable_EHS_O1_Startbit0 3 "保留" 2 "车姿状态低" 1 "车姿状态中" 0 "车姿状态高" ;
+VAL_TABLE_ ValueTable_EHS_I1_Startbit20 3 "无效值" 2 "保留" 1 "保定功能打开" 0 "保定功能关闭" ;
+VAL_TABLE_ ValueTable_EHS_I1_Startbit18 3 "保留" 2 "解锁" 1 "闭锁" 0 "关闭" ;
+VAL_TABLE_ ValueTable_EHS_I1_Startbit16 3 "保留" 2 "满载选中" 1 "空载选中" 0 "关闭" ;
+VAL_TABLE_ ValueTable_EHS_I1_Startbit14 3 "越野路选中" 2 "土路面选中" 1 "良好路面选中" 0 "关闭" ;
+VAL_TABLE_ ValueTable_EHS_I1_Startbit10 3 "无效值" 2 "保留" 1 "打开" 0 "关闭" ;
+VAL_TABLE_ ValueTable_EHS_I1_Startbit8 3 "车姿低选中" 2 "车姿中选中" 1 "车姿高选中" 0 "关闭" ;
+VAL_TABLE_ ValueTable_EHS_I1_Startbit6 3 "保留" 2 "下降" 1 "上升" 0 "关闭" ;
+VAL_TABLE_ ValueTable_EHS_I1_Startbit4 3 "保留" 2 "后轮选中" 1 "左轮选中" 0 "关闭" ;
+VAL_TABLE_ ValueTable_EHS_I1_Startbit2 3 "保留" 2 "二轴选中" 1 "一轴选中" 0 "关闭" ;
+VAL_TABLE_ ValueTable_EHS_I1_Startbit0 3 "无效值" 2 "保留" 1 "整车选择打开" 0 "整车选择关闭" ;
+VAL_TABLE_ ValueTable_ADV_1_Startbit28 3 "不可用" 2 "错误" 1 "制动" 0 "不制动" ;
+VAL_TABLE_ ValueTable_ADV_1_Startbit0 15 "不可用" 14 "错误" 1 "无人" 0 "有人" ;
+VAL_TABLE_ ValueTable_ASC1_Startbit0 15 "不可用" 14 "错误" 13 "保留" 12 "保留" 11 "保留" 10 "位置下降（预留）" 9 "位置上升（预留）" 8 "停止位置变化" 7 "最低位置" 6 "最高位置" 5 "驾驶员预设位置（预设位置2）" 4 "预设位置1" 3 "正常位置3（预留）" 2 "正常位置2（预留）" 1 "正常位置1（预留）" 0 "非指定位置" ;
+VAL_TABLE_ ValueTable_ASC2_Startbit8 15 "无效值" 14 "保留" 13 "保留" 12 "保留" 11 "保留" 10 "位置下降（预留）" 9 "位置上升（预留）" 8 "停止位置变化（预留）" 7 "最低位置" 6 "最高位置" 5 "驾驶员预设位置（预设位置2）" 4 "预设位置1" 3 "正常位置3（预留）" 2 "正常位置2（预留）" 1 "正常位置1（预留）" 0 "无位置变化请求" ;
+VAL_TABLE_ ValueTable_CTIS_1_Startbit0 15 "无效值" 14 "保留" 13 "保留" 12 "保留" 11 "保留" 10 "保留" 9 "保留" 8 "设定压力模式" 7 "复杂路况" 6 "保压模式" 5 "检测模式" 4 "直放模式" 3 "直充模式" 2 "松软模式" 1 "越野模式" 0 "公路模式" ;
+VAL_TABLE_ ValueTable_ETC1_Startbit2 3 "无效值" 2 "保留" 1 "锁止" 0 "未锁止" ;
+VAL_TABLE_ ValueTable_CCVS_VCU_Startbit2 3 "不可用" 2 "错误" 1 "放下驻车制动开关" 0 "松开驻车制动开关" ;
+VAL_TABLE_ ValueTable_EBC5_Startbit26 3 "不可用" 2 "保留" 1 "激活" 0 "未激活" ;
+VAL_TABLE_ ValueTable_TCI_Startbit0 7 "无效值" 6 "保留" 5 "保留" 4 "四驱越野模式" 3 "保留" 2 "保留" 1 "四驱公路模式" 0 "保留" ;
+VAL_TABLE_ ValueTable_TC1_Startbit24 3 "不可用" 2 "保留" 1 "脱开差速锁" 0 "连接差速锁" ;
+VAL_TABLE_ ValueTable_VCUCommand_Startbit20 15 "不可用" 14 "故障" 13 "保留" 12 "保留" 11 "保留" 10 "保留" 9 "保留" 8 "设定压力模式" 7 "复杂路况模式" 6 "保压模式" 5 "检测模式" 4 "直放模式" 3 "直充模式" 2 "松软模式" 1 "越野模式" 0 "公路模式" ;
+VAL_TABLE_ ValueTable_VCUCommand_Startbit16 15 "不可用" 14 "保留" 13 "保留" 12 "保留" 11 "保留" 10 "后制动以25%速率放气,3s后放开" 9 "后制动以50%速率放气2s后放开" 8 "前后制动以50%速率放气,2s后放开" 7 "右后制动器升压0.4s并保持" 6 "左后制动器升压0.4s并保持" 5 "前后制动管路升压0.2s并保持" 4 "前后制动管路升压0.4s并保持" 3 "前后制动管路升压1s并保持" 2 "保压" 1 "行车制动放开" 0 "ABS不工作" ;
+VAL_TABLE_ ValueTable_VCUCommand_Startbit13 7 "无效值" 6 "保留" 5 "保留" 4 "保留" 3 "轴间_后桥轮间_前桥轮间差速锁锁止" 2 "轴间_后桥轮间差速锁锁止" 1 "轴间差速锁锁止" 0 "不锁止" ;
+VAL_TABLE_ ValueTable_VCUCommand_Startbit11 3 "不可用·" 2 "保留" 1 "保留" 0 "强制解锁变矩器" ;
+VAL_TABLE_ ValueTable_VCUCommand_Startbit8 7 "无效值" 3 "复杂路况" 2 "松软路况" 1 "越野路况" 0 "公路路况" ;
+VAL_TABLE_ ValueTable_XBR1_Startbit20 3 "保留" 2 "最大模式加速度控制" 1 "附加模式加速度控制" 0 "托管禁用" ;
+VAL_TABLE_ ValueTable_XBR1_Startbit18 3 "低优先级" 2 "中优先级" 1 "高优先级" 0 "最高优先级" ;
+VAL_TABLE_ ValueTable_XBR1_Startbit16 3 "保留" 2 "允许集成辅助制动" 1 "仅允许辅助制动" 0 "不允许集成辅助制动" ;
+VAL_TABLE_ ValueTable_EBC5_Startbit12 15 "不可用" 3 "执行XBR加速控制的最大模式" 2 "执行XBR加速控制的附加模式" 1 "仅司机制动需求被执行" 0 "无制动需求执行(默认模式)" ;
+VAL_TABLE_ ValueTable_EBC5_Startbit10 3 "不可用" 2 "无外部制动需求被接受" 1 "只有最高优先级外部制动需求被接受" 0 "接受任何外部制动需求" ;
+VAL_TABLE_ ValueTable_EBC5_Startbit8 3 "不可用" 2 "保留" 1 "使用" 0 "不使用" ;
+VAL_TABLE_ ValueTable_EBC1_Startbit42 3 "不可用" 2 "保留" 1 "故障状态" 0 "无故障状态" ;
+VAL_TABLE_ ValueTable_EBC1_Startbit40 3 "不可用" 2 "保留" 1 "完全工作模式" 0 "非完全工作模式" ;
+VAL_TABLE_ ValueTable_EBC1_Startbit20 3 "不可用" 2 "错误" 1 "ASR坡道保持开关打开" 0 "ASR坡道保持开关关闭" ;
+VAL_TABLE_ ValueTable_EBC1_Startbit6 3 "不可用" 2 "错误" 1 "制动踏板被踩下" 0 "制动踏板没有踩下" ;
+VAL_TABLE_ ValueTable_EHPS_2_Startbit48 7 "错误模式" 6 "警告模式" 5 "人工介入模式" 4 "手动模式" 1 "自动驾驶模式" 0 "待机模式" ;
+VAL_TABLE_ ValueTable_EHPS_1_Startbit21 1 "转角指令正常" 0 "转角指令异常" ;
+VAL_TABLE_ ValueTable_EHPS_1_Startbit20 1 "VCU状态正常" 0 "VCU状态不正常" ;
+VAL_TABLE_ ValueTable_EHPS_1_Startbit16 6 "清故障指令" 5 "手动介入恢复指令" 4 "手动指令" 1 "自动驾驶模式指令" 0 "待机指令" ;
+VAL_TABLE_ ValueTable_ERC1_EXR_Startbit0 9 "高速调速器" 8 "扭矩限制" 7 "ABS控制" 6 "变速器控制" 5 "ASR控制" 4 "道路速度调速器" 3 "PTO调速器" 2 "巡航控制" 1 "加速踏板/操作者选择" 0 "低怠速调速器" ;
+VAL_TABLE_ ValueTable_ERC1_ER_Startbit0 9 "高速调速器" 8 "扭矩限制" 7 "ABS控制" 6 "变速器控制" 5 "ASR控制" 4 "道路速度调速器" 3 "PTO调速器" 2 "巡航控制" 1 "加速踏板/操作者选择" 0 "低怠速调速器" ;
+VAL_TABLE_ ValueTable_RBCM_Startbit18 3 "不可用" 2 "保留" 1 "有挂车转向灯" 0 "无挂车转向灯" ;
+VAL_TABLE_ ValueTable_RBCM_Startbit16 3 "不可用" 2 "保留" 1 "打开" 0 "关闭" ;
+VAL_TABLE_ ValueTable_RBCM_Startbit10 3 "不可用" 2 "故障" 1 "仪表差速锁状态指示灯未点亮" 0 "仪表差速锁状态指示灯点亮" ;
+VAL_TABLE_ ValueTable_RBCM_Startbit8 3 "不可用" 2 "故障" 1 "仪表差速锁状态指示灯未点亮" 0 "仪表差速锁状态指示灯点亮" ;
+VAL_TABLE_ ValueTable_FBCM_Startbit4 3 "不可用" 2 "保留" 1 "仪表差速锁状态指示灯未点亮" 0 "仪表差速锁状态指示灯点亮" ;
+VAL_TABLE_ ValueTable_EAC1_Startbit20 3 "不可用" 2 "故障" 1 "仪表差速锁状态指示灯未点亮" 0 "仪表差速锁状态指示灯点亮" ;
+VAL_TABLE_ ValueTable_EAC1_Startbit12 3 "不可用" 2 "故障" 1 "仪表差速锁状态指示灯未点亮" 0 "仪表差速锁状态指示灯点亮" ;
+VAL_TABLE_ ValueTable_EAC1_Startbit8 3 "不可用" 2 "故障" 1 "仪表差速锁状态指示灯未点亮" 0 "仪表差速锁状态指示灯点亮" ;
+VAL_TABLE_ ValueTable_TC_Startbit36 3 "不可用" 2 "保留" 1 "差速锁功能开关打开" 0 "差速锁功能开关未打开" ;
+VAL_TABLE_ ValueTable_TC_Startbit28 3 "不可用" 2 "保留" 1 "差速锁功能开关打开" 0 "差速锁功能开关未打开" ;
+VAL_TABLE_ ValueTable_TC_Startbit24 3 "不可用" 2 "保留" 1 "差速锁功能开关打开" 0 "差速锁功能开关未打开" ;
+VAL_TABLE_ ValueTable_SC_Startbit10 3 "不可用" 2 "保留" 1 "打开" 0 "关闭" ;
+VAL_TABLE_ ValueTable_SC_Startbit8 3 "不可用" 2 "保留" 1 "打开" 0 "关闭" ;
+VAL_TABLE_ ValueTable_SC_Startbit4 3 "不可用" 2 "保留" 1 "打开" 0 "关闭" ;
+VAL_TABLE_ ValueTable_SC_Startbit2 3 "不可用" 2 "保留" 1 "打开" 0 "关闭" ;
+VAL_TABLE_ ValueTable_SC_Startbit0 3 "不可用" 2 "保留" 1 "打开" 0 "关闭" ;
+VAL_TABLE_ ValueTable_BCU_Startbit0 7 "无效值" 6 "故障" 5 "保留" 4 "保留" 3 "Start档" 2 "ON档" 1 "ACC档" 0 "OFF档" ;
+VAL_TABLE_ ValueTable_LCMD_Startbit50 3 "不可用" 2 "保留" 1 "打开" 0 "关闭" ;
+VAL_TABLE_ ValueTable_LCMD_Startbit48 3 "不可用" 2 "保留" 1 "打开" 0 "关闭" ;
+VAL_TABLE_ ValueTable_LCMD_Startbit32 3 "不可用" 2 "保留" 1 "打开" 0 "关闭" ;
+VAL_TABLE_ ValueTable_LCMD_Startbit28 3 "不可用" 2 "保留" 1 "打开" 0 "关闭" ;
+VAL_TABLE_ ValueTable_LCMD_Startbit14 3 "不可用" 2 "保留" 1 "打开" 0 "关闭" ;
+VAL_TABLE_ ValueTable_LCMD_Startbit12 3 "不可用" 2 "保留" 1 "打开" 0 "关闭" ;
+VAL_TABLE_ ValueTable_LCMD_Startbit6 3 "不可用" 2 "保留" 1 "打开" 0 "关闭" ;
+VAL_TABLE_ ValueTable_LCMD_Startbit4 3 "不可用" 2 "保留" 1 "打开" 0 "关闭" ;
+VAL_TABLE_ ValueTable_AMT1_Startbit60 3 "无效" 2 "保留" 1 "油温过高报警(红)" 0 "无变速器油温过高报警" ;
+VAL_TABLE_ ValueTable_AMT1_Startbit59 1 "重载" 0 "轻载" ;
+VAL_TABLE_ ValueTable_AMT1_Startbit56 7 "无效值" 6 "保留" 5 "保留" 4 "减档" 3 "加档" 2 "D" 1 "R" 0 "N" ;
+VAL_TABLE_ ValueTable_AMT1_Startbit50 7 "无效值" 6 "保留" 5 "持续大声音蜂鸣" 4 "持续小声音蜂鸣" 3 "三次蜂鸣（小声/快速/柔和）" 2 "两次蜂鸣（小声/快速/柔和）" 1 "一次蜂鸣（小声/柔和）" 0 "无蜂鸣" ;
+VAL_TABLE_ ValueTable_AMT1_Startbit48 3 "红色" 2 "低速闪烁(黄色)" 1 "高速闪烁(黄色)" 0 "关" ;
+VAL_TABLE_ ValueTable_AMT1_Startbit32 255 "无效值" 22 "请手动起车" 21 "请手动驾驶" 20 "变速器自学习取消" 19 "变速器自学习失败" 18 "变速器自学习成功" 17 "变速器需要自学习" 16 "变速器正在自学习" 15 "离合器过载" 14 "离合器踏板解锁" 13 "跛行回家" 12 "离合器需要更换" 11 "离合器自学习失败" 10 "离合器自学习成功" 9 "离合器需要自学习" 8 "系统气压不足" 7 "在线检测" 6 "请尽快维护" 5 "离合器正在自学习" 4 "系统故障" 3 "保留" 2 "请再次操作离合器" 1 "不合理的换挡请求" 0 "无显示，显示熄灭" ;
+VAL_TABLE_ ValueTable_AMT1_Startbit28 3 "无效" 2 "保留" 1 "闪烁" 0 "无闪烁" ;
+VAL_TABLE_ ValueTable_AMT1_Startbit26 3 "无效" 2 "保留" 1 "开" 0 "关" ;
+VAL_TABLE_ ValueTable_AMT1_Startbit24 3 "无效" 2 "保留" 1 "开" 0 "关" ;
+VAL_TABLE_ ValueTable_AMT1_Startbit22 3 "无效" 2 "保留" 1 "开" 0 "关" ;
+VAL_TABLE_ ValueTable_AMT1_Startbit20 3 "无效" 2 "保留" 1 "自动" 0 "手动" ;
+VAL_TABLE_ ValueTable_AMT1_Startbit18 3 "无效" 2 "保留" 1 "开" 0 "关" ;
+VAL_TABLE_ ValueTable_AMT1_Startbit16 3 "无效" 2 "保留" 1 "开" 0 "关" ;
+VAL_TABLE_ ValueTable_ETC3_Startbit42 3 "无效" 2 "保留" 1 "开" 0 "关" ;
+VAL_TABLE_ ValueTable_ETC1_Startbit4 3 "无效值" 2 "保留" 1 "换档进行中" 0 "非换档进行中" ;
+VAL_TABLE_ ValueTable_ETC1_Startbit0 3 "无效值" 2 "保留" 1 "动力传动系齿轮啮合" 0 "动力传动系齿轮未啮合" ;
+VAL_TABLE_ ValueTable_TSC1_TE_Startbit2 3 "传动系统接合且或锁定2下稳态优化" 2 "传动系统接合且或锁定1下稳态优化" 1 "传动系统分离和非锁定下稳态优化" 0 "传动系统分离和非锁定下瞬态优化" ;
+VAL_TABLE_ ValueTable_TSC1_TE_Startbit4 3 "低优先级" 2 "中优先级" 1 "高优先级" 0 "最高优先级" ;
+VAL_TABLE_ ValueTable_TSC1_TE_Startbit0 3 "速度/扭矩限制-基于所包含的极限值" 2 "扭矩控制-使之达到期望扭矩" 1 "速度控制-使之达到期望速度" 0 "禁止取代-禁止任何取代控制命令" ;
+VAL_TABLE_ ValueTable_TSC1_EXR_Startbit4 3 "低优先级" 2 "中优先级" 1 "高优先级" 0 "最高优先级" ;
+VAL_TABLE_ ValueTable_TSC1_EXR_Startbit0 3 "速度/扭矩限制-基于所包含的极限值" 2 "扭矩控制-使之达到期望扭矩" 1 "速度控制-使之达到期望速度" 0 "禁止取代-禁止任何取代控制命令" ;
+VAL_TABLE_ ValueTable_TSC1_Startbit4 3 "低优先级" 2 "中优先级" 1 "高优先级" 0 "最高优先级" ;
+VAL_TABLE_ ValueTable_TSC1_Startbit0 3 "速度/扭矩限制-基于所包含的极限值" 2 "扭矩控制-使之达到期望扭矩" 1 "速度控制-使之达到期望速度" 0 "禁止取代-禁止任何取代控制命令" ;
+VAL_TABLE_ ValueTable_EBC1_Startbit18 3 "无效值" 2 "保留" 1 "开" 0 "关" ;
+VAL_TABLE_ ValueTable_EBC1_Startbit16 3 "无效值" 2 "保留" 1 "开" 0 "关" ;
+VAL_TABLE_ ValueTable_EBC1_Startbit4 3 "无效值" 2 "保留" 1 "ABS起作用" 0 "ABS已安装但未工作" ;
+VAL_TABLE_ ValueTable_EBC1_Startbit2 3 "无效值" 2 "保留" 1 "ASR制动控制已工作" 0 "ASR制动控制已安装但未工作" ;
+VAL_TABLE_ ValueTable_EBC1_Startbit0 3 "无效值" 2 "保留" 1 "ASR发动机控制已工作" 0 "ASR发动机控制已安装但未工作" ;
+VAL_TABLE_ ValueTable_CCVS1_Startbit30 3 "不可用" 2 "错误" 1 "踩下离合器踏板" 0 "松开离合器踏板" ;
+VAL_TABLE_ ValueTable_CCVS1_Startbit28 3 "不可用" 2 "错误" 1 "踩下制动踏板" 0 "松开制动踏板" ;
+VAL_TABLE_ ValueTable_EEC2_Startbit2 3 "不可用" 2 "错误" 1 "kickdown开关打开" 0 "kickdown开关关闭" ;
+VAL_TABLE_ ValueTable_EEC1_Startbit0 9 "高速调速器" 8 "扭矩限制" 7 "ABS控制" 6 "变速器控制" 5 "ASR控制" 4 "道路速度调速器" 3 "PTO调速器" 2 "巡航控制" 1 "加速踏板/操作者选择" 0 "低怠速调速器" ;
+
+
+BO_ 3221225472 VECTOR__INDEPENDENT_SIG_MSG: 0 Vector__XXX
+ SG_ VCU_work_mode2 : 0|4@1- (1,0) [0|1] "" Vector__XXX
+ SG_ Controller_status_position : 0|4@1- (1,0) [0|0] "" Vector__XXX
+
+BO_ 1035 AUTO_INS_VEVNVU: 8 Vector__XXX
+ SG_ IMU_vu : 39|16@0- (0.01,0) [0|0] "" Vector__XXX
+ SG_ IMU_vn : 23|16@0- (0.01,0) [0|0] "" Vector__XXX
+ SG_ IMU_ve : 7|16@0- (0.01,0) [0|0] "" Vector__XXX
+
+BO_ 779 AUTO_INS_HEIGHTSTATUS: 8 Vector__XXX
+ SG_ IMU_status_high : 35|4@0+ (1,0) [0|0] "" Vector__XXX
+ SG_ IMU_status_low : 39|4@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ IMU_height : 7|32@0- (0.001,0) [0|0] "" Vector__XXX
+
+BO_ 267 AUTO_INS_YAWROLLPITCH: 8 Vector__XXX
+ SG_ IMU_YAW : 7|16@0- (0.01,0) [0|0] "" Vector__XXX
+ SG_ IMU_roll : 39|16@0- (0.01,0) [0|0] "" Vector__XXX
+ SG_ IMU_pitch : 23|16@0- (0.01,0) [0|0] "" Vector__XXX
+
+BO_ 523 AUTO_INS_LONLAT: 8 Vector__XXX
+ SG_ IMU_Lattitude : 7|32@0+ (1E-007,0) [-180|180] "" Vector__XXX
+ SG_ IMU_Longitude : 39|32@0+ (1E-007,0) [0|0] "" Vector__XXX
+
+BO_ 264 Auto_Status: 8 Vector__XXX
+ SG_ ReqDecelerate : 48|16@1- (1,15000) [0|0] "" Vector__XXX
+ SG_ ReqEHPSSteerPos : 32|16@1- (1,10000) [0|0] "" Vector__XXX
+ SG_ ReqEngineTorqToCan : 24|8@1- (1,100) [0|0] "" Vector__XXX
+ SG_ AGV_state_schedule : 16|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ DRV_FollowPathMode : 8|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ ADV_st_AutoMode : 6|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ DRV_mode_Working : 0|4@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ DRV_bool_AutoWork : 7|1@1+ (1,0) [0|0] "" Vector__XXX
+
+BO_ 520 Auto_Request: 8 Vector__XXX
+ SG_ Auto_SelectGear : 16|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ Auto_Percent_Torque : 24|8@1+ (1,-100) [-100|100] "%" Vector__XXX
+ SG_ Auto_mps2_XBR_request : 48|16@1+ (0.001,-15) [-15|15] "ms2" Vector__XXX
+ SG_ Auto_Deg_steerangel : 32|16@1- (0.1,-1000) [-1000|1000] "deg" Vector__XXX
+
+BO_ 2566853712 EPB: 8 Vector__XXX
+ SG_ Authold_state : 4|2@1- (1,0) [0|3] "" Vector__XXX
+ SG_ Parking_Brake_state : 0|2@1- (1,0) [0|3] "" Vector__XXX
+
+BO_ 2365473073 LC: 8 Vector__XXX
+ SG_ LeftTurnSignalLightCmd : 14|2@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ RightTurnSignalLightCmd : 12|2@1+ (1,0) [0|3] "" Vector__XXX
+ SG_ HighBeamHeadLightCmd : 6|2@1- (1,0) [0|3] "" Vector__XXX
+
+BO_ 2349000211 EHPS_2: 8 Vector__XXX
+ SG_ Steering_wheel_torque1 : 40|8@1+ (0.07,-8.96) [0|0] "Nm" Vector__XXX
+ SG_ EHPS1_status_position : 48|4@1- (1,0) [0|16] "" Vector__XXX
+ SG_ Actual_steering_velocity1 : 32|8@1- (10,0) [0|0] "deg_s" Vector__XXX
+ SG_ Electric_machinery_wheel_torque1 : 16|16@1+ (0.000152,-5) [-5|5] "Nm" Vector__XXX
+ SG_ Actual_steering_angle1 : 0|16@1- (0.1,-1575) [-1575|1575] "deg" Vector__XXX
+
+BO_ 2565865513 ERC1_EXR: 2 Vector__XXX
+ SG_ RetarderTorqueMode : 0|4@1+ (1,0) [0|15] "" Vector__XXX
+ SG_ ActualRetarderPercentTorque : 8|8@1+ (1,-125) [-125|130] "%" Vector__XXX
+
+BO_ 2566868271 EHS_O1: 8 Vector__XXX
+ SG_ EHS_FaultDiagnosis_Relay : 24|6@1+ (1,0) [0|63] "" Vector__XXX
+ SG_ EHS_FaultDiagnosis_Sensor : 16|4@1+ (1,0) [0|15] "" Vector__XXX
+ SG_ EHS_CommandStatusFeedback : 10|4@1+ (1,0) [0|15] "" Vector__XXX
+ SG_ EHS_PavementMode : 8|2@1+ (1,0) [0|3] "" Vector__XXX
+ SG_ EHS_LatchingStatus : 6|2@1+ (1,0) [0|3] "" Vector__XXX
+ SG_ EHS_DampingStatus : 2|4@1+ (1,0) [0|15] "" Vector__XXX
+ SG_ EHS_VehiclePosture : 0|2@1+ (1,0) [0|3] "" Vector__XXX
+
+BO_ 2364541955 ETC8: 8 Vector__XXX
+ SG_ Torque_ratio : 0|16@1+ (0.001,0) [0|65.535] "" Vector__XXX
+
+BO_ 2566767627 EBC5: 8 Vector__XXX
+ SG_ ParkingMemoryValveStatus : 33|2@1+ (1,0) [0|3] "" Vector__XXX
+ SG_ ActivateEmergencyBrake : 26|2@1+ (1,0) [0|3] "" Vector__XXX
+ SG_ XBRAccelerationLimit : 16|8@1+ (0.1,-12.5) [-12.5|12.5] "m/s2" Vector__XXX
+ SG_ XBRActivateControlMode : 12|4@1+ (1,0) [0|15] "" Vector__XXX
+ SG_ XBRSystemStatus : 10|2@1+ (1,0) [0|3] "" Vector__XXX
+ SG_ BasicBrake : 8|2@1+ (1,0) [0|3] "" Vector__XXX
+
+BO_ 2365484055 TCO1: 8 Vector__XXX
+ SG_ TachographVehicleSpeed : 48|16@1+ (0.00390625,0) [0|255.99609375] "" Vector__XXX
+
+BO_ 2566873091 AMT_1: 8 Vector__XXX
+ SG_ TransmissionOilTemperatureAlarm : 60|2@1+ (1,0) [0|3] "" Vector__XXX
+ SG_ LightOrOverLoadSwitch : 59|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ TransmissionGearInformation : 56|3@1+ (1,0) [0|7] "" Vector__XXX
+ SG_ TransmissionAlarmBuzzer : 50|3@1+ (1,0) [0|7] "" Vector__XXX
+ SG_ TransmissionAlarmLight : 48|2@1+ (1,0) [0|3] "" Vector__XXX
+ SG_ TransmissionChineseDisplay : 32|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ TransmissionTargetGearFlashing : 28|2@1+ (1,0) [0|3] "" Vector__XXX
+ SG_ TransmissionTargetLowGearState : 26|2@1+ (1,0) [0|3] "" Vector__XXX
+ SG_ TransmissionTargetHighGearState : 24|2@1+ (1,0) [0|3] "" Vector__XXX
+ SG_ LimpSwitch : 22|2@1+ (1,0) [0|3] "" Vector__XXX
+ SG_ TransmissionShiftMode : 20|2@1+ (1,0) [0|3] "" Vector__XXX
+ SG_ TransmissionCurrentLowGearState : 18|2@1+ (1,0) [0|3] "" Vector__XXX
+ SG_ TransmissionCurrentHighGearState : 16|2@1+ (1,0) [0|3] "" Vector__XXX
+ SG_ TransmissionVehicleSpeed : 0|16@1+ (0.00390625,0) [0|255.99609375] "" Vector__XXX
+
+BO_ 2566833923 ETC3: 8 Vector__XXX
+ SG_ TransmissionLockupClutchActuator : 42|2@1+ (1,0) [0|3] "" Vector__XXX
+
+BO_ 2565866755 ETC2: 8 Vector__XXX
+ SG_ TransmissionCurrentGear : 24|8@1+ (1,-125) [-125|130] "" Vector__XXX
+ SG_ TransmissionActualGearRatio : 8|16@1+ (0.001,0) [0|65.535] "" Vector__XXX
+ SG_ TransmissionSelectedGear : 0|8@1+ (1,-125) [-125|130] "" Vector__XXX
+
+BO_ 2364539395 ETC1: 7 Vector__XXX
+ SG_ TransmissionInputShaftSpeed : 40|16@1+ (0.125,0) [0|8191.875] "" Vector__XXX
+ SG_ PercentClutchSlip : 24|8@1+ (0.004,0) [0|1.02] "" Vector__XXX
+ SG_ TransmissionOutputShaftSpeed : 8|16@1+ (0.125,0) [0|8191.875] "" Vector__XXX
+ SG_ TransmissionShiftInProcess : 4|2@1+ (1,0) [0|3] "" Vector__XXX
+ SG_ TransmissionDrivelineEngaged : 0|2@1+ (1,0) [0|3] "" Vector__XXX
+
+BO_ 2566831883 EBC2: 8 Vector__XXX
+ SG_ RelativeSpeed_RearAxle2RWheel : 56|8@1+ (0.0625,-7.8125) [-7.8125|8.125] "km/h" Vector__XXX
+ SG_ RelativeSpeed_RearAxle2LWheel : 48|8@1+ (0.0625,-7.8125) [-7.8125|8.125] "km/h" Vector__XXX
+ SG_ RelativeSpeed_RearAxle1RWheel : 40|8@1+ (0.0625,-7.8125) [-7.8125|8.125] "km/h" Vector__XXX
+ SG_ RelativeSpeed_RearAxle1LWheel : 32|8@1+ (0.0625,-7.8125) [-7.8125|8.125] "km/h" Vector__XXX
+ SG_ RelativeSpeed_FrontAxleRWheel : 24|8@1+ (0.0625,-7.8125) [0|15.9375] "km/h" Vector__XXX
+ SG_ RelativeSpeed_FrontAxleLWheel : 16|8@1+ (0.0625,-7.8125) [-7.8125|8.125] "km/h" Vector__XXX
+ SG_ FrontAxleSpeed : 0|16@1+ (0.00390625,0) [0|255.99609375] "km/h" Vector__XXX
+
+BO_ 2565865739 EBC1: 3 Vector__XXX
+ SG_ ASROffRoadSwitch : 18|2@1+ (1,0) [0|3] "" Vector__XXX
+ SG_ ABSOffRoadSwitch : 16|2@1+ (1,0) [0|3] "" Vector__XXX
+ SG_ AntiLockBrakingActive_ABS : 4|2@1+ (1,0) [0|3] "" Vector__XXX
+ SG_ ASRBrakeControlActive : 2|2@1+ (1,0) [0|3] "" Vector__XXX
+ SG_ ASREngineControlActive : 0|2@1+ (1,0) [0|3] "" Vector__XXX
+
+BO_ 2566844672 CCVS: 7 Vector__XXX
+ SG_ CruiseCtrlStates : 53|3@1+ (1,0) [0|7] "" Vector__XXX
+ SG_ CruiseCtrlActive : 24|2@1+ (1,0) [0|3] "" Vector__XXX
+ SG_ ClutchSwitch : 30|2@1+ (1,0) [0|3] "" Vector__XXX
+ SG_ BrakeSwitch : 28|2@1+ (1,0) [0|3] "" Vector__XXX
+ SG_ WheelBasedVehicleSpeed : 8|16@1+ (0.00390625,0) [0|255.99609375] "" Vector__XXX
+
+BO_ 2566840064 EEC3: 8 Vector__XXX
+ SG_ NominalFriction_PercentTorque : 0|8@1+ (0.01,-1.25) [-1.25|1.3] "" Vector__XXX
+
+BO_ 2364539648 EEC2: 8 Vector__XXX
+ SG_ AcceleratorPedalPosition1 : 8|8@1+ (0.004,0) [0|1.02] "" Vector__XXX
+ SG_ AcceleratorPedalKickdownSwitch : 2|2@1+ (1,0) [0|3] "" Vector__XXX
+ SG_ EnginePercentLoadAtCurrentSpeed : 16|8@1+ (0.01,0) [0|2.55] "" Vector__XXX
+
+BO_ 2364539904 EEC1: 8 Vector__XXX
+ SG_ DriverDemandEngine_PercentTorque : 8|8@1+ (1,-125) [-125|125] "%" Vector__XXX
+ SG_ EngineSpeed : 24|16@1+ (0.125,0) [0|8191.875] "" Vector__XXX
+ SG_ EngineTorqueMode : 0|4@1+ (1,0) [0|15] "" Vector__XXX
+ SG_ ActualEngine_PercentTorque : 16|8@1+ (1,-125) [-125|125] "%" Vector__XXX
+
+
+
+CM_ BO_ 3221225472 "This is a message for not used signals, created by Vector CANdb++ DBC OLE DB Provider.";
+CM_ BO_ 264 "无人系统控制指令";
+CM_ BO_ 520 "无人系统控制指令";
+CM_ BO_ 2566853712 "驻车制动状态";
+CM_ SG_ 2566853712 Parking_Brake_state "驻车制动状态";
+CM_ BO_ 2349000211 "转向控制器状态";
+CM_ SG_ 2349000211 Steering_wheel_torque1 "转向盘转矩信号";
+CM_ SG_ 2349000211 Actual_steering_velocity1 "方向盘实际角速度";
+CM_ SG_ 2349000211 Electric_machinery_wheel_torque1 " 电机助力扭矩
+-5Nm~0Nm 0~327680.000152Nm
+0Nm~5Nm  32768~65535  0.000152Nm
+Ymt = Xmt * 0.000152 - 5";
+CM_ SG_ 2349000211 Actual_steering_angle1 "实际方向盘转向角度";
+CM_ BO_ 2566868271 "油气弹簧状态";
+CM_ BO_ 2566767627 "制动电子控制器状态
+";
+CM_ SG_ 2566767627 XBRAccelerationLimit "XBR加速度限制
+制动系统可以暂时或一般地限制外部系统的最大制动性能。";
+CM_ SG_ 2365484055 TachographVehicleSpeed "指基于车辆的车轮或尾轴的转速计算出来的车速";
+CM_ BO_ 2566873091 "AMT系统状态（仪表、故障、报警）";
+CM_ SG_ 2565866755 TransmissionCurrentGear "指当前变速器工作的档位或在变速器换档到新的档位或选定档位过程中上一个工作档位";
+CM_ SG_ 2565866755 TransmissionSelectedGear "指选定档位指在变速器换档过程中变速器即将切换到的目标档位，或悬挂的下一个档位（例如，等待扭矩";
+CM_ BO_ 2364539395 "变速器状态";
+CM_ BO_ 2566831883 "轮速信息";
+CM_ SG_ 2566831883 RelativeSpeed_FrontAxleRWheel "右前轮相对速度";
+CM_ SG_ 2566831883 RelativeSpeed_FrontAxleLWheel "左前轮相对速度";
+CM_ SG_ 2566831883 FrontAxleSpeed "前轴速度";
+CM_ BO_ 2565865739 "制动电子控制器状态";
+CM_ BO_ 2566844672 "巡航信号/车速";
+CM_ SG_ 2566844672 ClutchSwitch "离合踏板状态";
+CM_ SG_ 2566844672 BrakeSwitch "制动踏板状态";
+CM_ SG_ 2566844672 WheelBasedVehicleSpeed "指基于车辆的车轮或尾轴的转速计算出来的车速。";
+CM_ SG_ 2566840064 NominalFriction_PercentTorque "额定的百分比摩擦扭矩";
+CM_ SG_ 2364539648 AcceleratorPedalPosition1 "加速踏板位置";
+CM_ SG_ 2364539648 EnginePercentLoadAtCurrentSpeed "当前转速下的百分比扭矩";
+CM_ SG_ 2364539904 EngineSpeed "发动机转速";
+CM_ SG_ 2364539904 ActualEngine_PercentTorque "实际发动机百分比扭矩";
+BA_DEF_ BO_  "TpJ1939VarDlc" ENUM  "No","Yes";
+BA_DEF_ SG_  "SigType" ENUM  "Default","Range","RangeSigned","ASCII","Discrete","Control","ReferencePGN","DTC","StringDelimiter","StringLength","StringLengthControl","MessageCounter","MessageChecksum";
+BA_DEF_ SG_  "GenSigEVName" STRING ;
+BA_DEF_ SG_  "GenSigILSupport" ENUM  "No","Yes";
+BA_DEF_ SG_  "GenSigSendType" ENUM  "Cyclic","OnWrite","OnWriteWithRepetition","OnChange","OnChangeWithRepetition","IfActive","IfActiveWithRepetition","NoSigSendType";
+BA_DEF_ BO_  "GenMsgFastOnStart" INT 0 100000;
+BA_DEF_ SG_  "GenSigInactiveValue" INT 0 0;
+BA_DEF_ BO_  "GenMsgCycleTimeFast" INT 0 3600000;
+BA_DEF_ BO_  "GenMsgNrOfRepetition" INT 0 1000000;
+BA_DEF_ SG_  "GenSigStartValue" INT 0 2147483647;
+BA_DEF_ BO_  "GenMsgDelayTime" INT 0 1000;
+BA_DEF_ BO_  "GenMsgILSupport" ENUM  "No","Yes";
+BA_DEF_ BO_  "GenMsgStartDelayTime" INT 0 100000;
+BA_DEF_ BU_  "NodeLayerModules" STRING ;
+BA_DEF_ BU_  "ECU" STRING ;
+BA_DEF_ BU_  "NmJ1939SystemInstance" INT 0 15;
+BA_DEF_ BU_  "NmJ1939System" INT 0 127;
+BA_DEF_ BU_  "NmJ1939ManufacturerCode" INT 0 2047;
+BA_DEF_ BU_  "NmJ1939IndustryGroup" INT 0 7;
+BA_DEF_ BU_  "NmJ1939IdentityNumber" INT 0 2097151;
+BA_DEF_ BU_  "NmJ1939FunctionInstance" INT 0 7;
+BA_DEF_ BU_  "NmJ1939Function" INT 0 255;
+BA_DEF_ BU_  "NmJ1939ECUInstance" INT 0 3;
+BA_DEF_ BU_  "NmJ1939AAC" INT 0 1;
+BA_DEF_ BU_  "NmStationAddress" INT 0 255;
+BA_DEF_ BO_  "GenMsgSendType" ENUM  "cyclic","NotUsed","IfActive","NotUsed","NotUsed","NotUsed","NotUsed","NotUsed","noMsgSendType";
+BA_DEF_ BO_  "GenMsgRequestable" INT 0 1;
+BA_DEF_ BO_  "GenMsgCycleTime" INT 0 3600000;
+BA_DEF_ SG_  "SPN" INT 0 524287;
+BA_DEF_  "DBName" STRING ;
+BA_DEF_  "BusType" STRING ;
+BA_DEF_  "ProtocolType" STRING ;
+BA_DEF_ BO_  "VFrameFormat" ENUM  "StandardCAN","ExtendedCAN","reserved","J1939PG";
+BA_DEF_DEF_  "TpJ1939VarDlc" "No";
+BA_DEF_DEF_  "SigType" "Default";
+BA_DEF_DEF_  "GenSigEVName" "Env@Nodename_@Signame";
+BA_DEF_DEF_  "GenSigILSupport" "Yes";
+BA_DEF_DEF_  "GenSigSendType" "NoSigSendType";
+BA_DEF_DEF_  "GenMsgFastOnStart" 0;
+BA_DEF_DEF_  "GenSigInactiveValue" 0;
+BA_DEF_DEF_  "GenMsgCycleTimeFast" 0;
+BA_DEF_DEF_  "GenMsgNrOfRepetition" 0;
+BA_DEF_DEF_  "GenSigStartValue" 0;
+BA_DEF_DEF_  "GenMsgDelayTime" 0;
+BA_DEF_DEF_  "GenMsgILSupport" "Yes";
+BA_DEF_DEF_  "GenMsgStartDelayTime" 0;
+BA_DEF_DEF_  "NodeLayerModules" "";
+BA_DEF_DEF_  "ECU" "";
+BA_DEF_DEF_  "NmJ1939SystemInstance" 0;
+BA_DEF_DEF_  "NmJ1939System" 0;
+BA_DEF_DEF_  "NmJ1939ManufacturerCode" 0;
+BA_DEF_DEF_  "NmJ1939IndustryGroup" 0;
+BA_DEF_DEF_  "NmJ1939IdentityNumber" 0;
+BA_DEF_DEF_  "NmJ1939FunctionInstance" 0;
+BA_DEF_DEF_  "NmJ1939Function" 0;
+BA_DEF_DEF_  "NmJ1939ECUInstance" 0;
+BA_DEF_DEF_  "NmJ1939AAC" 0;
+BA_DEF_DEF_  "NmStationAddress" 254;
+BA_DEF_DEF_  "GenMsgSendType" "noMsgSendType";
+BA_DEF_DEF_  "GenMsgRequestable" 1;
+BA_DEF_DEF_  "GenMsgCycleTime" 0;
+BA_DEF_DEF_  "SPN" 0;
+BA_DEF_DEF_  "DBName" "";
+BA_DEF_DEF_  "BusType" "CAN";
+BA_DEF_DEF_  "ProtocolType" "J1939";
+BA_DEF_DEF_  "VFrameFormat" "J1939PG";
+BA_ "DBName" "FAW_MV3";
+BA_ "VFrameFormat" BO_ 1035 0;
+BA_ "VFrameFormat" BO_ 779 0;
+BA_ "VFrameFormat" BO_ 267 0;
+BA_ "VFrameFormat" BO_ 523 0;
+BA_ "VFrameFormat" BO_ 264 0;
+BA_ "GenMsgCycleTime" BO_ 264 20;
+BA_ "GenMsgCycleTime" BO_ 520 20;
+BA_ "VFrameFormat" BO_ 520 0;
+BA_ "VFrameFormat" BO_ 2566853712 3;
+BA_ "GenMsgCycleTime" BO_ 2365473073 35;
+BA_ "VFrameFormat" BO_ 2365473073 3;
+BA_ "VFrameFormat" BO_ 2349000211 1;
+BA_ "GenMsgCycleTime" BO_ 2349000211 10;
+BA_ "GenMsgCycleTime" BO_ 2565865513 100;
+BA_ "VFrameFormat" BO_ 2565865513 1;
+BA_ "VFrameFormat" BO_ 2566868271 3;
+BA_ "VFrameFormat" BO_ 2364541955 3;
+BA_ "GenMsgCycleTime" BO_ 2566767627 100;
+BA_ "VFrameFormat" BO_ 2566767627 3;
+BA_ "GenMsgCycleTime" BO_ 2365484055 50;
+BA_ "VFrameFormat" BO_ 2365484055 3;
+BA_ "GenMsgCycleTime" BO_ 2566873091 50;
+BA_ "VFrameFormat" BO_ 2566873091 3;
+BA_ "GenMsgCycleTime" BO_ 2566833923 100;
+BA_ "VFrameFormat" BO_ 2566833923 3;
+BA_ "GenMsgCycleTime" BO_ 2565866755 100;
+BA_ "VFrameFormat" BO_ 2565866755 3;
+BA_ "GenMsgCycleTime" BO_ 2364539395 10;
+BA_ "VFrameFormat" BO_ 2364539395 3;
+BA_ "GenMsgCycleTime" BO_ 2566831883 100;
+BA_ "VFrameFormat" BO_ 2566831883 3;
+BA_ "GenMsgCycleTime" BO_ 2565865739 100;
+BA_ "VFrameFormat" BO_ 2565865739 3;
+BA_ "GenMsgCycleTime" BO_ 2566844672 100;
+BA_ "VFrameFormat" BO_ 2566844672 3;
+BA_ "GenMsgCycleTime" BO_ 2566840064 250;
+BA_ "VFrameFormat" BO_ 2566840064 3;
+BA_ "GenMsgCycleTime" BO_ 2364539648 50;
+BA_ "VFrameFormat" BO_ 2364539648 3;
+BA_ "GenMsgCycleTime" BO_ 2364539904 10;
+BA_ "VFrameFormat" BO_ 2364539904 3;
+BA_ "GenSigStartValue" SG_ 523 IMU_Lattitude 0;
+BA_ "GenSigStartValue" SG_ 523 IMU_Longitude 0;
+BA_ "GenSigStartValue" SG_ 264 ReqDecelerate 0;
+BA_ "GenSigStartValue" SG_ 264 ReqEHPSSteerPos 0;
+BA_ "GenSigStartValue" SG_ 264 ReqEngineTorqToCan 0;
+BA_ "GenSigStartValue" SG_ 520 Auto_Percent_Torque 0;
+BA_ "GenSigStartValue" SG_ 520 Auto_mps2_XBR_request 0;
+BA_ "GenSigStartValue" SG_ 520 Auto_Deg_steerangel 10000;
+BA_ "GenSigStartValue" SG_ 2349000211 Steering_wheel_torque1 128;
+BA_ "GenSigStartValue" SG_ 2349000211 Actual_steering_velocity1 5;
+BA_ "GenSigStartValue" SG_ 2349000211 Electric_machinery_wheel_torque1 32894.7368421053;
+BA_ "GenSigStartValue" SG_ 2349000211 Actual_steering_angle1 15750;
+BA_ "GenSigStartValue" SG_ 2565865513 ActualRetarderPercentTorque 125;
+BA_ "GenSigStartValue" SG_ 2566767627 XBRAccelerationLimit 125;
+BA_ "GenSigStartValue" SG_ 2565866755 TransmissionCurrentGear 125;
+BA_ "GenSigStartValue" SG_ 2565866755 TransmissionSelectedGear 125;
+BA_ "GenSigStartValue" SG_ 2566831883 RelativeSpeed_RearAxle2RWheel 125;
+BA_ "GenSigStartValue" SG_ 2566831883 RelativeSpeed_RearAxle2LWheel 125;
+BA_ "GenSigStartValue" SG_ 2566831883 RelativeSpeed_RearAxle1RWheel 125;
+BA_ "GenSigStartValue" SG_ 2566831883 RelativeSpeed_RearAxle1LWheel 125;
+BA_ "GenSigStartValue" SG_ 2566831883 RelativeSpeed_FrontAxleRWheel 125;
+BA_ "GenSigStartValue" SG_ 2566831883 RelativeSpeed_FrontAxleLWheel 125;
+BA_ "GenSigStartValue" SG_ 2566840064 NominalFriction_PercentTorque 125;
+BA_ "GenSigStartValue" SG_ 2364539904 DriverDemandEngine_PercentTorque 0;
+BA_ "GenSigStartValue" SG_ 2364539904 ActualEngine_PercentTorque 0;
+VAL_ 779 IMU_status_high 5 "RTK浮点解" 4 "RTK固定解" 3 "无效" 2 "双模" 1 "BD" 0 "GPS" ;
+VAL_ 779 IMU_status_low 15 "差分出错" 14 "无效" 13 "无效" 12 "动态对准" 11 "差分定向" 10 "VG模式" 9 "零速矫正" 8 "纯惯性" 7 "DMI标定" 6 "DMI组合" 5 "RTK" 4 "GPS定向" 3 "GPS定位" 2 "精对准" 1 "粗对准" 0 "初始化" ;
+VAL_ 520 Auto_SelectGear 2 "R" 1 "D" 0 "N" ;
+VAL_ 2566853712 Authold_state 2 "未定义" 1 "Authold激活" 0 "Authold未激活" ;
+VAL_ 2566853712 Parking_Brake_state 2 "未定义" 1 "P点亮" 0 "P灯熄灭" ;
+VAL_ 2365473073 LeftTurnSignalLightCmd 3 "DonTCare" 2 "Reserved" 1 "Activate" 0 "Deactivate" ;
+VAL_ 2365473073 RightTurnSignalLightCmd 3 "DonTCare" 2 "Reserved" 1 "Activate" 0 "Deactivate" ;
+VAL_ 2365473073 HighBeamHeadLightCmd 3 "DonTCare" 2 "Reserved" 1 "Activate" 0 "Deactivate" ;
+VAL_ 2349000211 EHPS1_status_position 18 "保留" 16 "保留" 14 "保留" 12 "保留" 11 "保留" 10 "保留" 9 "保留" 8 "保留" 7 "错误模式" 6 "警告模式" 5 "手动介入模式" 4 "手动模式（EPS助力模式）" 3 "保留" 2 "保留" 1 "自动驾驶模式" 0 "待机模式" ;
+VAL_ 2566868271 EHS_CommandStatusFeedback 15 "无效值" 4 "保留" 3 "驻坡调平完成" 2 "自动低位调整完成" 1 "自动中位调整完成" 0 "自动高位调整完成" ;
+VAL_ 2566868271 EHS_PavementMode 3 "保留" 2 "越野路面" 1 "砾石路面" 0 "铺装路面" ;
+VAL_ 2566868271 EHS_LatchingStatus 3 "无效值" 2 "保留" 1 "解锁状态" 0 "闭锁状态" ;
+VAL_ 2566868271 EHS_DampingStatus 15 "无效值" 14 "保留" 13 "保留" 12 "保留" 11 "保留" 10 "保留" 9 "保留" 8 "保留" 7 "保留" 6 "保留" 5 "越野路面空载" 4 "越野路面满载" 3 "土路面空载" 2 "土路面满载" 1 "良好路面空载" 0 "良好路面满载" ;
+VAL_ 2566868271 EHS_VehiclePosture 3 "保留" 2 "车姿状态低" 1 "车姿状态中" 0 "车姿状态高" ;
+VAL_ 2566767627 ParkingMemoryValveStatus 3 "保留" 2 "非驻车状态" 1 "驻车状态" 0 "保留" ;
+VAL_ 2566767627 ActivateEmergencyBrake 3 "不可用" 2 "保留" 1 "激活" 0 "未激活" ;
+VAL_ 2566767627 XBRActivateControlMode 15 "不可用" 3 "执行XBR加速控制的最大模式" 2 "执行XBR加速控制的附加模式" 1 "仅司机制动需求被执行" 0 "无制动需求执行(默认模式)" ;
+VAL_ 2566767627 XBRSystemStatus 3 "不可用" 2 "无外部制动需求被接受" 1 "只有最高优先级外部制动需求被接受" 0 "接受任何外部制动需求" ;
+VAL_ 2566767627 BasicBrake 3 "不可用" 2 "保留" 1 "使用" 0 "不使用" ;
+VAL_ 2566873091 TransmissionOilTemperatureAlarm 3 "无效" 2 "保留" 1 "油温过高报警(红)" 0 "无变速器油温过高报警" ;
+VAL_ 2566873091 LightOrOverLoadSwitch 1 "重载" 0 "轻载" ;
+VAL_ 2566873091 TransmissionGearInformation 7 "无效值" 6 "保留" 5 "保留" 4 "减档" 3 "加档" 2 "D" 1 "R" 0 "N" ;
+VAL_ 2566873091 TransmissionAlarmBuzzer 7 "无效值" 6 "保留" 5 "持续大声音蜂鸣" 4 "持续小声音蜂鸣" 3 "三次蜂鸣（小声/快速/柔和）" 2 "两次蜂鸣（小声/快速/柔和）" 1 "一次蜂鸣（小声/柔和）" 0 "无蜂鸣" ;
+VAL_ 2566873091 TransmissionAlarmLight 3 "红色" 2 "低速闪烁(黄色)" 1 "高速闪烁(黄色)" 0 "关" ;
+VAL_ 2566873091 TransmissionChineseDisplay 255 "无效值" 22 "请手动起车" 21 "请手动驾驶" 20 "变速器自学习取消" 19 "变速器自学习失败" 18 "变速器自学习成功" 17 "变速器需要自学习" 16 "变速器正在自学习" 15 "离合器过载" 14 "离合器踏板解锁" 13 "跛行回家" 12 "离合器需要更换" 11 "离合器自学习失败" 10 "离合器自学习成功" 9 "离合器需要自学习" 8 "系统气压不足" 7 "在线检测" 6 "请尽快维护" 5 "离合器正在自学习" 4 "系统故障" 3 "保留" 2 "请再次操作离合器" 1 "不合理的换挡请求" 0 "无显示，显示熄灭" ;
+VAL_ 2566873091 TransmissionTargetGearFlashing 3 "无效" 2 "保留" 1 "闪烁" 0 "无闪烁" ;
+VAL_ 2566873091 TransmissionTargetLowGearState 3 "无效" 2 "保留" 1 "开" 0 "关" ;
+VAL_ 2566873091 TransmissionTargetHighGearState 3 "无效" 2 "保留" 1 "开" 0 "关" ;
+VAL_ 2566873091 LimpSwitch 3 "无效" 2 "保留" 1 "开" 0 "关" ;
+VAL_ 2566873091 TransmissionShiftMode 3 "无效" 2 "保留" 1 "自动" 0 "手动" ;
+VAL_ 2566873091 TransmissionCurrentLowGearState 3 "无效" 2 "保留" 1 "开" 0 "关" ;
+VAL_ 2566873091 TransmissionCurrentHighGearState 3 "无效" 2 "保留" 1 "开" 0 "关" ;
+VAL_ 2566833923 TransmissionLockupClutchActuator 3 "无效" 2 "保留" 1 "开" 0 "关" ;
+VAL_ 2364539395 TransmissionShiftInProcess 3 "无效值" 2 "保留" 1 "换档进行中" 0 "非换档进行中" ;
+VAL_ 2364539395 TransmissionDrivelineEngaged 3 "无效值" 2 "保留" 1 "动力传动系齿轮啮合" 0 "动力传动系齿轮未啮合" ;
+VAL_ 2565865739 ASROffRoadSwitch 3 "无效值" 2 "保留" 1 "开" 0 "关" ;
+VAL_ 2565865739 ABSOffRoadSwitch 3 "无效值" 2 "保留" 1 "开" 0 "关" ;
+VAL_ 2565865739 AntiLockBrakingActive_ABS 3 "无效值" 2 "保留" 1 "ABS起作用" 0 "ABS已安装但未工作" ;
+VAL_ 2565865739 ASRBrakeControlActive 3 "无效值" 2 "保留" 1 "ASR制动控制已工作" 0 "ASR制动控制已安装但未工作" ;
+VAL_ 2565865739 ASREngineControlActive 3 "无效值" 2 "保留" 1 "ASR发动机控制已工作" 0 "ASR发动机控制已安装但未工作" ;
+VAL_ 2566844672 CruiseCtrlStates 7 "wuxiaozhi" 6 "jiasuqijieguan" 5 "shezhi" 4 "chongqi" 3 "jiansu" 2 "jiasu" 1 "baochi" 0 "guanbi" ;
+VAL_ 2566844672 CruiseCtrlActive 3 "NotAvailable" 2 "Error" 1 "CruiseCtrlSwitchedon" 0 "CruiseCtrlSwitchedoff" ;
+VAL_ 2566844672 ClutchSwitch 3 "不可用" 2 "错误" 1 "踩下离合器踏板" 0 "松开离合器踏板" ;
+VAL_ 2566844672 BrakeSwitch 3 "不可用" 2 "错误" 1 "踩下制动踏板" 0 "松开制动踏板" ;
+VAL_ 2364539648 AcceleratorPedalKickdownSwitch 3 "不可用" 2 "错误" 1 "kickdown开关打开" 0 "kickdown开关关闭" ;
+VAL_ 2364539904 EngineTorqueMode 9 "高速调速器" 8 "扭矩限制" 7 "ABS控制" 6 "变速器控制" 5 "ASR控制" 4 "道路速度调速器" 3 "PTO调速器" 2 "巡航控制" 1 "加速踏板/操作者选择" 0 "低怠速调速器" ;
+

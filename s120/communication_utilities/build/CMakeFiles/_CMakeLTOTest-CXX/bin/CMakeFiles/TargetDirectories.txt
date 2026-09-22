@@ -1,0 +1,4 @@
+/home/wan/autonomous/communication/s120/communication_utilities/build/CMakeFiles/_CMakeLTOTest-CXX/bin/CMakeFiles/foo.dir
+/home/wan/autonomous/communication/s120/communication_utilities/build/CMakeFiles/_CMakeLTOTest-CXX/bin/CMakeFiles/boo.dir
+/home/wan/autonomous/communication/s120/communication_utilities/build/CMakeFiles/_CMakeLTOTest-CXX/bin/CMakeFiles/edit_cache.dir
+/home/wan/autonomous/communication/s120/communication_utilities/build/CMakeFiles/_CMakeLTOTest-CXX/bin/CMakeFiles/rebuild_cache.dir

@@ -1,0 +1,7 @@
+cmake-build*
+.idea
+.vscode
+.catkin_tools
+.DS_Store
+build*
+include/version.hpp

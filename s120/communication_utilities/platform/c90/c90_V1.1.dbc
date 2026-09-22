@@ -1,0 +1,107 @@
+VERSION ""
+
+
+NS_ : 
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_:
+
+
+BO_ 546 VCU_CANnet2: 8 Vector__XXX
+ SG_ VCU_VehPark : 35|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ VCU_IPUPower : 40|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ VCU_BPS : 48|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ VCU_APS : 24|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ VCU_CrossSt : 4|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ VCU_PwrMode : 3|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ VCU_Life2 : 56|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ VCU_ChassisEnable : 36|2@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ VCU_Estop : 34|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ VCU_SteeringAngle : 16|8@1+ (1,-100) [0|0] "" Vector__XXX
+ SG_ VCU_VehSpdLimit : 8|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ VCU_Gear : 5|3@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ VCU_HighVoltSt : 2|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ VCU_ControlMode : 0|2@1+ (1,0) [0|0] "" Vector__XXX
+
+BO_ 545 VCU_CANnet1: 8 Vector__XXX
+ SG_ VCU_M2Speed : 16|16@1+ (1,-15000) [0|0] "" Vector__XXX
+ SG_ VCU_M1Speed : 0|16@1+ (1,-15000) [0|0] "" Vector__XXX
+ SG_ VCU_Life1 : 56|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ VCU_GPHErr : 55|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ VCU_CANnetErr : 54|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ VCU_EHBErr : 53|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ VCU_DCDCErr : 52|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ VCU_SPUErr : 51|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ VCU_BMSErr : 50|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ VCU_MCUErr : 49|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ VCU_IPUErr : 48|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ VCU_VehErrLv : 40|8@1+ (1,0) [0|0] "" Vector__XXX
+
+BO_ 275 CANnet2: 8 Vector__XXX
+ SG_ ACU_Life : 56|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ ACU_SteCurReq : 16|16@1+ (0.0001,-2) [0|0] "" Vector__XXX
+ SG_ ACU_VehSpdReq : 0|16@1+ (0.01,-100) [0|0] "" Vector__XXX
+
+BO_ 272 CANnet1: 8 Vector__XXX
+ SG_ OCU_OutLineLamp : 52|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ OCU_BPS : 32|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ OCU_APS : 24|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ OCU_Horn : 53|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ OCU_HeadLamp : 50|2@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ OCU_Cross : 4|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ OCU_Life1 : 56|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ OCU_ChassisEnable : 2|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ OCU_Estop : 48|2@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ OCU_SteeringAngle : 16|8@1+ (1,-100) [0|0] "" Vector__XXX
+ SG_ OCU_VehSpdLimit : 8|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ OCU_Gear : 5|3@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ OCU_IPUPower : 40|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ OCU_PowerMode : 3|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ OCU_ControlMode : 0|2@1+ (1,0) [0|0] "" Vector__XXX
+
+
+
+BA_DEF_  "BusType" STRING ;
+BA_DEF_ BU_  "NodeLayerModules" STRING ;
+BA_DEF_ BU_  "ECU" STRING ;
+BA_DEF_ BU_  "CANoeJitterMax" INT 0 0;
+BA_DEF_ BU_  "CANoeJitterMin" INT 0 0;
+BA_DEF_ BU_  "CANoeDrift" INT 0 0;
+BA_DEF_ BU_  "CANoeStartDelay" INT 0 0;
+BA_DEF_DEF_  "BusType" "";
+BA_DEF_DEF_  "NodeLayerModules" "";
+BA_DEF_DEF_  "ECU" "";
+BA_DEF_DEF_  "CANoeJitterMax" 0;
+BA_DEF_DEF_  "CANoeJitterMin" 0;
+BA_DEF_DEF_  "CANoeDrift" 0;
+BA_DEF_DEF_  "CANoeStartDelay" 0;
+

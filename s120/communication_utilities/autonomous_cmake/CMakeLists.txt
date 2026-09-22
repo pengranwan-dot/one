@@ -1,0 +1,27 @@
+if (NOT PROJECT_VERSION)
+    set(PROJECT_VERSION "0.0.0")
+    set(PROJECT_VERSION_MAJOR 0)
+    set(PROJECT_VERSION_MINOR 0)
+    set(PROJECT_VERSION_PATCH 0)
+    message(WARNING "PROJECT_VERSION not set, defaulting to 0.0.0")
+endif()
+set(PROJECT_VERSION_MAJOR ${PROJECT_VERSION_MAJOR} PARENT_SCOPE)
+set(PROJECT_VERSION_MINOR ${PROJECT_VERSION_MINOR} PARENT_SCOPE)
+set(PROJECT_VERSION_PATCH ${PROJECT_VERSION_PATCH} PARENT_SCOPE)
+set(PROJECT_VERSION ${PROJECT_VERSION} PARENT_SCOPE)
+message(STATUS "PROJECT_VERSION: ${PROJECT_VERSION}")
+
+string(TIMESTAMP BUILD_DATE "%Y-%m-%d %H:%M:%S")
+set(BUILD_DATE ${BUILD_DATE} PARENT_SCOPE)
+message(STATUS "BUILD_DATE: ${BUILD_DATE}")
+
+configure_file(
+        ${CMAKE_CURRENT_SOURCE_DIR}/include/version.hpp.in
+        ${CMAKE_CURRENT_SOURCE_DIR}/include/version.hpp
+        @ONLY
+)
+
+add_library(autonomous_version INTERFACE)
+target_include_directories(autonomous_version INTERFACE
+        ${CMAKE_CURRENT_SOURCE_DIR}/include
+)

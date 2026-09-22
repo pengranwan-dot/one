@@ -1,0 +1,33 @@
+#!/bin/bash
+
+set -e
+
+SCRIPT_DIR=$(dirname "${BASH_SOURCE[0]}")
+
+cd "$SCRIPT_DIR"
+cd ..
+
+cd autonomous_cmake
+git checkout main
+git pull
+cd ..
+
+cd communication_utilities_base/autonomous_proto
+git checkout main
+git pull
+cd ../..
+
+cd communication_utilities_base/autonomous_utilities
+git checkout main
+git pull
+cd ../..
+
+cd communication_utilities_base/mw_api
+git checkout macro
+git pull
+cd ../..
+
+cd communication_utilities_base/game_of_thrones
+git checkout main
+git pull
+cd ../..

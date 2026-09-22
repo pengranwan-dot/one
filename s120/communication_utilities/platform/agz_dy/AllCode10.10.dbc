@@ -1,0 +1,395 @@
+VERSION ""
+
+
+NS_ : 
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_:
+
+
+BO_ 3221225472 VECTOR__INDEPENDENT_SIG_MSG: 0 Vector__XXX
+ SG_ Relay4Ctrl : 0|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ Relay3Ctrl : 0|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ Relay2Ctrl : 0|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ Relay1Ctrl : 0|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ HydraulicCylinderControl : 0|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ HydraulicMotor : 0|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ PitchRodEnable : 0|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ AscendRodEnable : 0|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ TaxiLight : 0|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ SmokeSimulation : 0|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ BackupBuzzerStatus : 0|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ SmokeStatus : 0|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ New_Signal_225 : 0|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ New_Signal_253 : 0|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ HeartbeatSignal : 0|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ WorkStatus : 0|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ HighVoltWarning : 0|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ LowVoltWarning : 0|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ LowOilWarning : 0|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ HighWaterTempWarning : 0|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ ShutDownFailedWarning : 0|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ OvercurrentWarning : 0|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ FrequenceLossWarning : 0|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ OverSpeedShut : 0|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ LowSpeedShut : 0|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ HighVoltShut : 0|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ LowVoltShut : 0|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ SpeedLossShut : 0|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ OverclockShut : 0|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ UnderfrequencyShut : 0|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ OvercurrentShut : 0|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ HighWaterTempShut : 0|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ LowOilShut : 0|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ Power : 0|16@0+ (0.002289,0) [0|150.01] "kW" Vector__XXX
+ SG_ OilQuantity : 0|8@0+ (0.392157,0) [0|100] "%" Vector__XXX
+ SG_ New_Signal_277 : 0|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ New_Signal_276 : 0|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ New_Signal_275 : 0|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ New_Signal_254 : 0|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ SpdControlIValue : 0|8@0+ (1,-100) [-100|100] "" Vector__XXX
+ SG_ SpdControlKValue : 0|8@0+ (1,-100) [-100|100] "" Vector__XXX
+ SG_ VoltControlIValue : 0|16@0+ (1,-8000) [-8000|8000] "" Vector__XXX
+ SG_ VoltControlPValue : 0|16@0+ (1,-8000) [-8000|8000] "" Vector__XXX
+ SG_ DeltaTorque : 0|16@0+ (1,-8000) [-8000|8000] "" Vector__XXX
+ SG_ HeartBeat : 0|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ BeginOrStop : 0|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ SuddenStop : 0|1@0+ (1,0) [0|1] "" Vector__XXX
+
+BO_ 784 IPCToVCU_HeatCtrl: 8 Vector__XXX
+ SG_ IPCToVCU_Heat_HeartBeat : 48|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ TargetHeatTime : 40|8@1+ (1,0) [0|0] "min" Vector__XXX
+ SG_ Area4TargetTemp : 32|8@1+ (1,-40) [0|0] "¡æ" Vector__XXX
+ SG_ Area3TargetTemp : 24|8@1+ (1,-40) [0|0] "¡æ" Vector__XXX
+ SG_ Area2TargetTemp : 16|8@1+ (1,-40) [0|0] "¡æ" Vector__XXX
+ SG_ Area1TargetTemp : 8|8@1+ (1,-40) [0|0] "¡æ" Vector__XXX
+ SG_ Area4Ctrl : 3|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ Area3Ctrl : 2|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ Area2Ctrl : 1|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ Area1Ctrl : 0|1@1+ (1,0) [0|0] "" Vector__XXX
+
+BO_ 5 New_Message_32: 8 Vector__XXX
+ SG_ New_Signal_278 : 55|8@1+ (1,0) [0|0] "" Vector__XXX
+
+BO_ 800 VCUToIPC_Temperature: 8 Vector__XXX
+ SG_ Relay4Status : 43|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ Relay3Status : 42|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ Relay2Status : 41|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ Relay1Status : 40|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ TempCtrlToVCU_HeartBeat : 32|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Area4CurrentTemp : 24|8@1+ (1,-40) [-40|215] "" Vector__XXX
+ SG_ Area3CurrentTemp : 16|8@1+ (1,-40) [0|0] "" Vector__XXX
+ SG_ Area2CurrentTemp : 8|8@1+ (1,-40) [-40|215] "" Vector__XXX
+ SG_ Area1CurrentTemp : 0|8@1+ (1,-40) [0|255] "¡æ" Vector__XXX
+
+BO_ 352 Temp_LVBox: 8 Vector__XXX
+ SG_ Temp_LVBox_Relay3Ctrl : 4|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ Temp_LVBox_Relay5Ctrl : 3|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ Temp_LVBox_Relay4Ctrl : 2|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ Temp_LVBox_HeartBeat : 8|8@1- (1,0) [0|255] "" Vector__XXX
+ SG_ Temp_LVBox_Relay2Ctrl : 1|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ Temp_LVBox_Relay1Ctrl : 0|1@1+ (1,0) [0|1] "" Vector__XXX
+
+BO_ 497 LVBoltToTempCtrl: 8 Vector__XXX
+ SG_ Relay4Status : 11|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ Relay3Status : 10|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ Relay2Status : 9|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ Relay1Status : 8|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ LVBoltToTempCtrl_HeartBeat : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+
+BO_ 274 IPCToVCU2: 8 Vector__XXX
+ SG_ LiftRodAngle : 31|8@0+ (1,0) [0|45] "¡ã" Vector__XXX
+ SG_ PitchRodAngle : 23|8@0+ (1,0) [0|45] "¡ã" Vector__XXX
+ SG_ HyMotorAngle : 15|8@0+ (1,-90) [-90|90] "¡ã" Vector__XXX
+ SG_ HyCylinderAngle : 7|8@0+ (1,0) [0|45] "¡ã" Vector__XXX
+
+BO_ 1 VCUToGenerator: 8 Vector__XXX
+ SG_ New_Signal_226 : 23|8@1+ (1,0) [0|0] "" Vector__XXX
+
+BO_ 256 GeneratorToVCU: 8 Vector__XXX
+ SG_ ShutDownFailedWarning : 43|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ OvercurrentWarning : 42|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ LowOilWarning : 41|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ HighWaterTempWarning : 40|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ FrequenceLossWarning : 36|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ LowOilShut : 35|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ HighWaterTempShut : 34|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ OvercurrentShut : 32|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ LowVoltShut : 31|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ HighVoltShut : 30|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ UnderfrequencyShut : 29|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ OverclockShut : 28|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ SpeedLossShut : 27|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ LowSpeedShut : 26|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ OverSpeedShut : 25|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ EmergencyStop : 24|1@0+ (1,0) [0|1] "" Vector__XXX
+
+BO_ 736 TempCtrlTOVCU: 8 Vector__XXX
+ SG_ Area4Temperature : 48|16@1+ (0.1,-40) [-40|6513.5] "¡æ" Vector__XXX
+ SG_ Area3Temperature : 32|16@1+ (0.1,-40) [-40|6513.5] "¡æ" Vector__XXX
+ SG_ Area2Temperature : 16|16@1+ (0.1,-40) [-40|6513.5] "¡æ" Vector__XXX
+ SG_ Area1Temperature : 0|16@1+ (0.1,-40) [-40|6513.5] "¡æ" Vector__XXX
+
+BO_ 273 IPCToVCU: 8 Vector__XXX
+ SG_ TaxiLightControl : 49|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ NavigationLight : 48|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ EmergencyStop : 0|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ GeneratorControl : 1|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ BrakeEnable : 2|1@0+ (1,0) [0|3] "" Vector__XXX
+ SG_ Gear : 4|2@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ TargetSpeed : 15|16@0+ (0.01,0) [0|50] "km/h" Vector__XXX
+ SG_ SteeringAngle : 31|16@0+ (0.048828,-100) [-100|99.9995] "%" Vector__XXX
+ SG_ HeartBeat : 47|8@0+ (1,0) [0|255] "" Vector__XXX
+
+BO_ 2566848720 VCUToEBS: 8 Vector__XXX
+ SG_ VCULifeSign : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ VehicleSpeed : 8|16@1+ (0.1,0) [0|50] "km/h" Vector__XXX
+ SG_ Brk_Appliedtx : 24|16@1+ (0.1,0) [0|50] "km/h" Vector__XXX
+ SG_ EmergBraketx : 40|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ PB_Appliedtx : 41|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ PB_Releasedtx : 43|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ EBS_ok : 44|1@1+ (1,0) [0|1] "" Vector__XXX
+
+BO_ 2348863498 EBSToVCU: 8 Vector__XXX
+ SG_ EBS_LifeSign : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ EmergBraketx : 8|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ PB_Appliedtx : 9|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ PB_Releasedtx : 10|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ PB_Err : 11|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ PB_Applied : 12|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ PB_Release : 13|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ EBrake_Statustx : 14|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ EmergBraketxErr : 15|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ B1_Press_Currenttx : 16|16@1+ (1,0) [0|1000] "kPa" Vector__XXX
+ SG_ B1_Press_Objecttx : 32|16@1+ (1,0) [0|1000] "kPa" Vector__XXX
+ SG_ B1_Ctrl_Statustx : 48|3@1+ (1,0) [0|5] "" Vector__XXX
+ SG_ B1_Power_Errtx : 56|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ B1_Self_Testtx : 57|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ B1_Valve_In_Errtx : 58|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ B1_Valve_Out_Errtx : 59|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ B1_Valve_Back_Errtx : 60|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ B1_CAN : 61|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ B1_Sensor : 62|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ B1_Faulttx : 63|1@1+ (1,0) [0|1] "" Vector__XXX
+
+BO_ 304 VCUToHydraulic: 8 Vector__XXX
+ SG_ PWM_S1 : 0|16@1+ (0.048828125,0) [0|100] "%" Vector__XXX
+ SG_ PWM_S2 : 16|16@1+ (0.048828125,0) [0|100] "%" Vector__XXX
+ SG_ HeartBeat : 32|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ DO_Y1 : 49|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ DO_Y2 : 50|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ DO_Y3 : 51|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ DO_Y4 : 52|1@1+ (1,0) [0|1] "" Vector__XXX
+
+BO_ 384 HydraulicToVCU: 8 Vector__XXX
+ SG_ AccumulatorPressure : 0|16@1+ (1,0) [0|200] "Bar" Vector__XXX
+ SG_ HeartBeat : 16|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ SteeringAngle : 32|16@1+ (0.1,-180) [-180|180] "¡ã" Vector__XXX
+ SG_ AP_fault : 49|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ SA_fault : 51|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ Y1_Status : 52|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ Y2_Status : 53|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ Y3_Status : 54|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ Y4_Status : 55|1@1+ (1,0) [0|1] "" Vector__XXX
+
+BO_ 529 VCUToIPC1: 8 Vector__XXX
+ SG_ Gear : 1|2@0+ (1,0) [0|3] "" Vector__XXX
+ SG_ VehicleStatus1 : 3|2@0+ (1,0) [0|3] "" Vector__XXX
+ SG_ VehicleStatus2 : 4|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ FrontEleCtrlMalfunction : 8|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ RearEleCtrlMalfunction : 9|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ EBSMalfunctionStatus : 10|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ EPBStatus : 13|3@0+ (1,0) [0|5] "" Vector__XXX
+ SG_ VehicleSpeed : 23|16@0+ (0.01,0) [0|50] "km/h" Vector__XXX
+ SG_ SteeringAngle : 39|16@0+ (0.1,-180) [-180|180] "¡ã" Vector__XXX
+ SG_ NavigationLightStatus : 48|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ TaxiLightStatus : 49|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ SmokeStatus : 50|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CorneringLampStatus : 52|2@0+ (1,0) [0|2] "" Vector__XXX
+ SG_ BuzzerStatus : 53|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ BackLightStatus : 54|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ StopLightStatus : 55|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ HeartBeat : 63|8@0+ (1,0) [0|255] "" Vector__XXX
+
+BO_ 530 VCUToIPC2: 8 Vector__XXX
+ SG_ VCU_MalfunctionCode : 56|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ B1_Errtx : 0|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ B1_Power_Errtx : 1|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ B1_Self_Testtx : 2|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ B1_Valve_In_Errtx : 3|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ B1_Valve_Out_Errtx : 4|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ B1_Valve_Back_Errtx : 5|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ B1_CAN : 6|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ B1_Sensor : 7|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ B1_Faulttx : 8|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ OverSpeedShut : 9|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ HighVoltShut : 10|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ LowVoltShut : 11|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ SpeedLossShut : 12|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ OverclockShut : 13|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ UnderfrequencyShut : 14|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ OvercurrentShut : 15|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ HighWaterTempShut : 16|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ LowOilShut : 17|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ ShutDownFailedWarning : 18|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ AP_Fault : 19|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ SA_Fault : 20|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ FrequenceLossWarning : 21|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ MCUCommunicationFail : 22|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ EBSCommunicationFail : 23|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ IGBT1OverTemperature : 24|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ IGBT2OverTemperature : 25|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ IGBT3OverTemperature : 26|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ MotorOverTemperature : 27|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ MotorParameterAbnormal : 28|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ MotorUnderVolt : 29|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ ASensor1UpAbnormal : 30|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ ASensor1DownAbnormal : 31|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ ASensor2UpAbnormal : 32|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ ASensor2DownAbnormal : 33|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ BattHighVoltWarning : 34|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ BattLowVoltWarning : 35|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ GeneratorLowOilWarning : 36|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ GeneratorHighWaterTempWarn : 37|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ GeneratorOvercurrentWarning : 38|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ DCDCSystemAbnromal : 39|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ ADExchangeAbnormal : 40|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ IGBT1UpBridgeDriverProtection : 41|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ IGBT1DownBridgeDriverProtection : 42|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ IGBT2UpBridgeDriverProtection : 43|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ IGBT2DownBridgeDriverProtection : 44|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ IGBT3UpBridgeDriverProtection : 45|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ IGBT3DownBridgeDriverProtection : 46|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ MCUOverVoltProtection : 47|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ RotaryTransformerFaultProtection : 48|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ MotorOverSpeedProtection : 49|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ UPhaseOvercurrentProtectiion : 50|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ VPhaseOvercurrentProtectiion : 51|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ WPhaseOvercurrentProtectiion : 52|1@0+ (1,0) [0|1] "" Vector__XXX
+
+BO_ 531 VCUToIPC3: 8 Vector__XXX
+ SG_ FrontMotorSpeed : 7|16@0+ (1,-10000) [-10000|10000] "rpm" Vector__XXX
+ SG_ RearMotorSpeed : 23|16@0+ (1,-10000) [-10000|10000] "rpm" Vector__XXX
+ SG_ FrontMotorTorque : 39|16@0+ (1,-8000) [-8000|8000] "" Vector__XXX
+ SG_ RearMotorTorque : 55|16@0+ (1,-8000) [-8000|8000] "" Vector__XXX
+
+BO_ 533 VCUToIPC4: 8 Vector__XXX
+ SG_ B1_Press_Currenttx : 7|16@0+ (1,0) [0|1000] "" Vector__XXX
+ SG_ VCUStatus : 18|3@0+ (1,0) [0|6] "" Vector__XXX
+ SG_ VCUVolt : 39|8@0+ (0.2,0) [0|51] "V" Vector__XXX
+ SG_ WholeMototPower : 47|16@0+ (0.1,0) [0|150] "kW" Vector__XXX
+
+BO_ 534 VCUToIPC5: 8 Vector__XXX
+ SG_ LiftCylinderControl : 1|2@0+ (1,0) [0|2] "" Vector__XXX
+ SG_ HydraulicMotorControl : 3|2@0+ (1,0) [0|2] "" Vector__XXX
+ SG_ PitchRodControl : 5|2@0+ (1,0) [0|2] "" Vector__XXX
+ SG_ LiftRodControl : 7|2@0+ (1,0) [0|2] "" Vector__XXX
+ SG_ OilQuantity : 15|8@0+ (0.392157,0) [0|100.000035] "%" Vector__XXX
+ SG_ AccumulatedMileage : 23|16@0+ (0.1,0) [0|999.9] "km" Vector__XXX
+
+BO_ 336 VCUToLowVoltBox: 8 Vector__XXX
+ SG_ LeftSteerLightControl : 0|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ RightSteerLightControl : 1|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ BackupLightBuzzControl : 2|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ BrakeLight : 3|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ PreChargeOver : 4|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ GeneratorStatus : 5|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ NavigationLightControl : 6|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ TaxiLightControl : 7|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ LiftRodControl : 9|2@0+ (1,0) [0|2] "" Vector__XXX
+ SG_ PitchRodControl : 11|2@0+ (1,0) [0|2] "" Vector__XXX
+ SG_ HeartBeat : 23|8@0+ (1,0) [0|255] "" Vector__XXX
+
+BO_ 481 LowVoltBoxToVCU: 8 Vector__XXX
+ SG_ LeftSteerLightStatus : 0|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ RightSteerLightStatus : 1|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ BackupLightBuzzerStatus : 2|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ BrakeLightStatus : 3|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ NavigationLightStatus : 4|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ TaxiLightStatus : 5|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ LiftRodStatus : 9|2@0+ (1,0) [0|2] "" Vector__XXX
+ SG_ PitchRodStatus : 11|2@0+ (1,0) [0|2] "" Vector__XXX
+ SG_ HeartBeat : 23|8@0+ (1,0) [0|255] "" Vector__XXX
+
+BO_ 2281742591 VCUToMCU: 8 Vector__XXX
+ SG_ HeartBeat : 56|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ DCDCEnable : 52|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ Motor2Direction : 51|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ Motor2Enable : 50|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ Motor1Direction : 49|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ Motor1Enable : 48|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ Motor2Torque : 16|16@1+ (1,-10000) [-8000|8000] "" Vector__XXX
+ SG_ Motor1Toeque : 0|16@1+ (1,-10000) [-8000|8000] "" Vector__XXX
+
+BO_ 2348917152 MCU1ToVCU1: 8 Vector__XXX
+ SG_ HeartBeat : 56|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ MalfunctionByte : 48|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Volt : 32|16@1+ (1,0) [0|1500] "V" Vector__XXX
+ SG_ Current : 16|16@1+ (1,0) [0|2000] "A" Vector__XXX
+ SG_ Motor1Speed : 0|16@1+ (1,0) [0|20000] "rpm" Vector__XXX
+
+BO_ 2348982688 MCU1ToVCU2: 8 Vector__XXX
+ SG_ HeartBeat : 56|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ TestInformation : 32|24@1+ (1,0) [0|16777200] "" Vector__XXX
+ SG_ Motor1Temperature : 24|8@1+ (1,-40) [-40|215] "¡æ" Vector__XXX
+ SG_ IGBT3Temperature : 16|8@1+ (1,-15) [-15|215] "¡æ" Vector__XXX
+ SG_ IGBT2Temperature : 8|8@1+ (1,-15) [-15|215] "¡æ" Vector__XXX
+ SG_ IGBT1Temperature : 0|8@1+ (1,-15) [-15|215] "¡æ" Vector__XXX
+
+BO_ 2348917408 MCU2ToVCU1: 8 Vector__XXX
+ SG_ HeartBeat : 56|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ MalfunctionByte : 48|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Volt : 32|16@1+ (1,0) [0|1500] "V" Vector__XXX
+ SG_ Current : 16|16@1+ (1,0) [0|2000] "A" Vector__XXX
+ SG_ Motor2Speed : 0|16@1+ (1,0) [0|20000] "rpm" Vector__XXX
+
+BO_ 2348982944 MCU2ToVCU2: 8 Vector__XXX
+ SG_ HeartBeat : 56|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ TestInformation : 32|24@1+ (1,0) [0|16777200] "" Vector__XXX
+ SG_ MotorTemperature : 24|8@1+ (1,-40) [-40|215] "¡æ" Vector__XXX
+ SG_ IGBT3Temperature : 16|8@1+ (1,-15) [-15|215] "¡æ" Vector__XXX
+ SG_ IGBT2Temperature : 8|8@1+ (1,-15) [-15|215] "¡æ" Vector__XXX
+ SG_ IGBT1Temperature : 0|8@1+ (1,-15) [-15|215] "¡æ" Vector__XXX
+
+BO_ 2348917664 DCDCToVCU: 8 Vector__XXX
+ SG_ DCDCTemperature : 63|8@0+ (1,-40) [-40|215] "¡æ" Vector__XXX
+ SG_ DCDCStatus : 48|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ HighInputVolt : 47|8@0+ (5,0) [0|1275] "V" Vector__XXX
+ SG_ DutyRatio : 39|8@0+ (1,0) [0|255] "%" Vector__XXX
+ SG_ MalfunctionByte : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ LowVolt : 23|8@0+ (0.2,0) [0|51] "V" Vector__XXX
+ SG_ Current : 7|16@0+ (1,0) [0|500] "A" Vector__XXX
+
+
+
+CM_ BO_ 3221225472 "This is a message for not used signals, created by Vector CANdb++ DBC OLE DB Provider.";
+

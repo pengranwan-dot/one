@@ -1,0 +1,201 @@
+VERSION ""
+
+
+NS_ : 
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: IPC VCU MCU1 MCU2 DCDC EBS EPS Generator Columns38 Columns39 Columns40
+
+
+BO_ 528 VCUToIPC: 8 VCU
+ SG_ ActGear : 0|2@1+ (1,0) [0|3] ""  IPC
+ SG_ VcuVehModel : 2|2@1+ (1,0) [0|3] ""  IPC
+ SG_ VehHvSts : 5|2@1+ (1,0) [0|3] ""  IPC
+ SG_ BrakeSwitch : 8|2@1+ (1,0) [0|3] ""  IPC
+ SG_ HandBrakeSwitch : 10|2@1+ (1,0) [0|3] ""  IPC
+ SG_ AuxiliaryBoxGear : 16|2@1+ (1,0) [0|3] ""  IPC
+ SG_ EmergencyStopStatus : 18|2@1+ (1,0) [0|3] ""  IPC
+ SG_ EPSSupportEnable : 20|2@1+ (1,0) [0|3] ""  IPC
+ SG_ OilPumpStatus : 22|2@1+ (1,0) [0|3] ""  IPC
+ SG_ VehicleSpeed : 24|16@1+ (0.01,0) [0|50] "km/h"  IPC
+ SG_ AcltrPedalAPPosition : 40|8@1+ (0.4,0) [0|100] ""  IPC
+ SG_ BrakePedalPosition : 48|8@1+ (0.4,0) [0|100] ""  IPC
+ SG_ VCU_LifeSign : 56|8@1+ (1,0) [0|255] ""  IPC
+
+BO_ 529 VCUToIPC1: 8 VCU
+ SG_ RearMotorSpeed : 0|16@1+ (1,-10000) [-10000|10000] "rpm"  IPC
+ SG_ RearMotorTorque : 16|16@1+ (1,-8000) [-8000|8000] ""  IPC
+
+BO_ 530 EPSToIPC: 8 EPS
+ SG_ SteeringAngle : 0|16@1+ (0.1,-1575) [-1575|1575] "°"  IPC
+ SG_ EPS_LifeSign : 16|8@1+ (1,0) [0|255] ""  IPC
+ SG_ EPS_WorkMode : 24|4@1+ (1,0) [0|7] ""  IPC
+ SG_ EPS_HandTorq : 32|8@1+ (0.1,-12.8) [-12.8|12.7] "Nm"  IPC
+ SG_ EPS_MotorTorq : 40|8@1+ (0.1,-12.8) [-12.8|12.7] "Nm"  IPC
+ SG_ EPS_Errleve : 48|2@1+ (1,0) [0|3] ""  IPC
+ SG_ EPS_ErrCode : 50|6@1+ (1,0) [0|63] ""  IPC
+
+BO_ 531 EBSToIPC: 8 EBS
+ SG_ EmergBraketx : 0|1@1+ (1,0) [0|1] ""  IPC
+ SG_ PB_Appliedtx : 1|1@1+ (1,0) [0|1] ""  IPC
+ SG_ PB_Releasedtx : 2|1@1+ (1,0) [0|1] ""  IPC
+ SG_ PB_Applied : 3|1@1+ (1,0) [0|1] ""  IPC
+ SG_ PB_Release : 4|1@1+ (1,0) [0|1] ""  IPC
+ SG_ B1_Press_Currenttx : 8|16@1+ (1,0) [0|1000] ""  IPC
+ SG_ EBS_LifeSign : 24|8@1+ (1,0) [0|255] ""  IPC
+
+BO_ 532 IPCToVCU: 8 IPC
+ SG_ EmergencyStop : 0|1@1+ (1,0) [0|1] ""  VCU
+ SG_ GeneratorControl : 1|1@1+ (1,0) [0|1] ""  VCU
+ SG_ Gear : 2|2@1+ (1,0) [0|3] ""  VCU
+ SG_ GearBoxMode : 4|2@1+ (1,0) [0|3] ""  VCU
+ SG_ IPCVehModel : 6|2@1+ (1,0) [0|3] ""  VCU
+ SG_ TargetTorque : 8|16@1+ (1,-8000) [-8000|8000] ""  VCU
+ SG_ HeartBeat : 24|8@1+ (1,0) [0|255] ""  VCU
+
+BO_ 533 IPCToEPS: 8 IPC
+ SG_ SteeringAngle : 0|16@1+ (0.1,-1575) [-1575|1575] ""  EPS
+ SG_ EPSSupportEnable : 16|2@1+ (1,0) [0|3] ""  EPS
+ SG_ OilPumpStatus : 18|2@1+ (1,0) [0|3] ""  EPS
+ SG_ IPCVehModel : 20|2@1+ (1,0) [0|3] ""  VCU
+ SG_ HeartBeat : 24|8@1+ (1,0) [0|255] ""  EPS
+
+BO_ 534 IPCToEBS: 8 IPC
+ SG_ BrakePosition : 0|8@1+ (1,0) [0|100] ""  EBS
+ SG_ PB_Appliedtx : 8|1@1+ (1,0) [0|1] ""  EBS
+ SG_ PB_Releasedtx : 9|1@1+ (1,0) [0|1] ""  EBS
+ SG_ HeartBeat : 16|8@1+ (1,0) [0|255] ""  EBS
+
+
+
+CM_ SG_ 528 ActGear "挡位";
+CM_ SG_ 528 VcuVehModel "车辆模式";
+CM_ SG_ 528 VehHvSts "上电状态（高压）";
+CM_ SG_ 528 BrakeSwitch "制动开关（人工驾驶有效）";
+CM_ SG_ 528 HandBrakeSwitch "手刹开关（人工驾驶有效）";
+CM_ SG_ 528 AuxiliaryBoxGear "分动箱档位";
+CM_ SG_ 528 EmergencyStopStatus "急停状态";
+CM_ SG_ 528 EPSSupportEnable "EPS助力状态";
+CM_ SG_ 528 OilPumpStatus "高压油泵状态";
+CM_ SG_ 528 VehicleSpeed "车速";
+CM_ SG_ 528 AcltrPedalAPPosition "油门位置";
+CM_ SG_ 528 BrakePedalPosition "制动踏板位置";
+CM_ SG_ 528 VCU_LifeSign "VCU生命值";
+CM_ SG_ 529 RearMotorSpeed "后轴电机转速";
+CM_ SG_ 529 RearMotorTorque "后轴电机扭矩";
+CM_ SG_ 530 SteeringAngle "方向盘转向角度";
+CM_ SG_ 530 EPS_LifeSign "EPS生命值";
+CM_ SG_ 530 EPS_WorkMode "EPS工作模式";
+CM_ SG_ 530 EPS_HandTorq "手力扭矩";
+CM_ SG_ 530 EPS_MotorTorq "电机扭矩";
+CM_ SG_ 530 EPS_Errleve "EPS故障等级";
+CM_ SG_ 530 EPS_ErrCode "EPS故障码";
+CM_ SG_ 531 EmergBraketx "应急制动施加/缓解";
+CM_ SG_ 531 PB_Appliedtx "驻车制动已施加";
+CM_ SG_ 531 PB_Releasedtx "驻车制动已缓解";
+CM_ SG_ 531 PB_Applied "空气（紧急）制动已施加";
+CM_ SG_ 531 PB_Release "空气（紧急）制动已缓解";
+CM_ SG_ 531 B1_Press_Currenttx "气制动制动压力";
+CM_ SG_ 531 EBS_LifeSign "EBS生命值";
+CM_ SG_ 532 EmergencyStop "车辆急停";
+CM_ SG_ 532 GeneratorControl "点火指令";
+CM_ SG_ 532 Gear "目标挡位";
+CM_ SG_ 532 GearBoxMode "驱动模式";
+CM_ SG_ 532 IPCVehModel "车辆模式";
+CM_ SG_ 532 TargetTorque "扭矩请求";
+CM_ SG_ 532 HeartBeat "心跳信号";
+CM_ SG_ 533 SteeringAngle "方向盘目标转向角度";
+CM_ SG_ 533 EPSSupportEnable "EPS助力状态";
+CM_ SG_ 533 OilPumpStatus "高压油泵状态";
+CM_ SG_ 533 IPCVehModel "车辆模式";
+CM_ SG_ 533 HeartBeat "心跳信号";
+CM_ SG_ 534 BrakePosition "行车制动位置";
+CM_ SG_ 534 PB_Appliedtx "驻车施加";
+CM_ SG_ 534 PB_Releasedtx "驻车缓解";
+CM_ SG_ 534 HeartBeat "心跳信号";
+BA_DEF_  "BusType" STRING ;
+BA_DEF_ BO_  "GenMsgCycleTime" INT 0 65535;
+BA_DEF_ BO_  "GenMsgSendType" ENUM  "Cyclic","Event","IfActive","NoMsgSendType","NotUsed","vector_leerstring";
+BA_DEF_DEF_  "BusType" "";
+BA_DEF_DEF_  "GenMsgCycleTime" 2200;
+BA_DEF_DEF_  "GenMsgSendType" "";
+BA_ "BusType" "CAN";
+BA_ "GenMsgSendType" BO_ 528 0;
+BA_ "GenMsgCycleTime" BO_ 528 20;
+BA_ "GenMsgSendType" BO_ 529 0;
+BA_ "GenMsgCycleTime" BO_ 529 20;
+BA_ "GenMsgSendType" BO_ 530 0;
+BA_ "GenMsgCycleTime" BO_ 530 20;
+BA_ "GenMsgSendType" BO_ 531 0;
+BA_ "GenMsgCycleTime" BO_ 531 20;
+BA_ "GenMsgSendType" BO_ 532 0;
+BA_ "GenMsgCycleTime" BO_ 532 20;
+BA_ "GenMsgSendType" BO_ 533 0;
+BA_ "GenMsgCycleTime" BO_ 533 20;
+BA_ "GenMsgSendType" BO_ 534 0;
+BA_ "GenMsgCycleTime" BO_ 534 20;
+VAL_ 528 ActGear 0 "空挡；1前进挡；2倒车档； " ;
+VAL_ 528 VcuVehModel 0 "人工；1自动；2无效 " ;
+VAL_ 528 VehHvSts 0 "非高压；1高压 " ;
+VAL_ 528 BrakeSwitch 0 "断开；1闭合；2无效； " ;
+VAL_ 528 HandBrakeSwitch 0 "断开；1闭合；2无效； " ;
+VAL_ 528 AuxiliaryBoxGear 0 "二驱；1四驱；2无效 " ;
+VAL_ 528 EmergencyStopStatus 0 "急停未启动；1急停启动；2无效 " ;
+VAL_ 528 EPSSupportEnable 0 "无效；1有效； " ;
+VAL_ 528 OilPumpStatus 0 "停机；1运行；2故障 " ;
+VAL_ 529 RearMotorTorque 0 " " ;
+VAL_ 530 SteeringAngle 0 " " ;
+VAL_ 530 EPS_WorkMode 0 "待机； " 1 "线控模式； " 2 "预留； " 3 "预留； " 4 "助力模式； " 5 "人工介入模式； " 6 "预留； " 7 "故障模式； " 0 "预留； " ;
+VAL_ 531 EmergBraketx 0 " " ;
+VAL_ 531 PB_Appliedtx 0 " " ;
+VAL_ 531 PB_Releasedtx 0 " " ;
+VAL_ 531 PB_Applied 0 " " ;
+VAL_ 531 PB_Release 0 " " ;
+VAL_ 531 B1_Press_Currenttx 0 "0~1000，对应0~1000kPa " ;
+VAL_ 531 EBS_LifeSign 0 " " ;
+VAL_ 532 EmergencyStop 0 "正常行驶1急停 " ;
+VAL_ 532 GeneratorControl 0 "关闭1启动 " ;
+VAL_ 532 Gear 0 "空挡；1前进挡；2后退挡； " ;
+VAL_ 532 GearBoxMode 0 "二驱；1四驱；2无效；3无效 " ;
+VAL_ 532 IPCVehModel 0 "人工；1自动；2无效 " ;
+VAL_ 532 TargetTorque 0 " " ;
+VAL_ 532 HeartBeat 0 " " ;
+VAL_ 533 SteeringAngle 0 " " ;
+VAL_ 533 EPSSupportEnable 0 "无效；1有效； " ;
+VAL_ 533 OilPumpStatus 0 "停机；1运行；2故障 " ;
+VAL_ 533 IPCVehModel 0 "人工；1自动；2无效 " ;
+VAL_ 533 HeartBeat 0 " " ;
+VAL_ 534 BrakePosition 0 " " ;
+VAL_ 534 PB_Appliedtx 0 " " ;
+VAL_ 534 PB_Releasedtx 0 " " ;
+VAL_ 534 HeartBeat 0 " " ;
+

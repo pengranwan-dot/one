@@ -1,0 +1,334 @@
+VERSION ""
+
+
+NS_ : 
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: Remote_Driving Auto_Driving GW
+VAL_TABLE_ Gear_Status_Retroaction_table 4 "D" 3 "N" 2 "R" 1 "P" 0 "?痙" ;
+VAL_TABLE_ Driving_Mode 3 "?祘??" 2 "?" 1 "塚??" 0 "" ;
+VAL_TABLE_ Remote_Mode_Control 1 "ㄏ" 0 "ぃㄏ" ;
+VAL_TABLE_ Auto_Mode_Control 1 "ㄏ" 0 "ぃㄏ" ;
+VAL_TABLE_ Gear_Enable_Control 1 "ㄏ" 0 "ぃㄏ" ;
+VAL_TABLE_ FRS_Obj_Type 3 "PEDESTRAIN" 2 "TWO_WHEELER" 1 "FOUR_WHEELER" 0 "UNKNOWN" ;
+VAL_TABLE_ FRS_Obj_MeasFlag 1 "OBJECT_EXTRAPOLATED_THIS_CYCLE" 0 "OBJECT_MEASURED_INTHIS_CYCLE" ;
+VAL_TABLE_ FRS_ObjMotionPattern 7 "RESERVED" 6 "RESERVED" 5 "RESERVED" 4 "CROSSING" 3 "MOVING" 2 "STOPPED" 1 "STATIONARY" 0 "UNKNOWN" ;
+VAL_TABLE_ FRS_Obj_ValidFlag 1 "OBJECT_VALID" 0 "OBJECT_INVALID" ;
+VAL_TABLE_ FRS_Obj_UpdateFlag 1 "OBJECT_EXISTED_IN_PREVIOUS_CYCLE" 0 "NEW_OBJECT_INTHE_CYCLE" ;
+VAL_TABLE_ FRS_Obj_ID 255 "INVALID" ;
+VAL_TABLE_ FRS_Status_HWErr 1 "HE_IS_FAILED" 0 "HW_IS_NOT_FAILED" ;
+VAL_TABLE_ FRS_Status_BlkProg 1 "FRS_IS_BLOCKED" 0 "FRS_IS_NOT_BLOCKED" ;
+VAL_TABLE_ FRS_Status_MisAlign 7 "RESERVED" 6 "RESERVED" 5 "RESERVED" 4 "UNCALIBRATABLE" 3 "CALIBRATION_IN_PROGRESS" 2 "SENSOR_MISALIGNMENT_DETECTED" 1 "CALIBRATED" 0 "UNKNOWN" ;
+VAL_TABLE_ FRS_Fail 1 "FRS_RADAR_IS_WORKING" 0 "FRS_RADAR_ISNOT_WORKING" ;
+VAL_TABLE_ FRS_MeasEnabled 1 "MEASUREMENT_ENABLED" 0 "MEASUREMENT_DISABLED" ;
+
+
+BO_ 3221225472 VECTOR__INDEPENDENT_SIG_MSG: 0 Vector__XXX
+ SG_ Turn_Left_Light_Retroaction : 0|1@1+ (1,0) [0|1] "" Vector__XXX
+
+BO_ 51 BYWIRE_STEER_INFO: 8 GW
+ SG_ Steer_Speed_Retroaction : 32|8@1+ (1,0) [0|255] ""  Auto_Driving
+ SG_ Steer_Angle_Retroaction : 16|16@1- (0.1,-1000) [-1000|1000] "deg"  Auto_Driving
+ SG_ Steer_Torque_Retroaction : 0|8@1+ (0.1,-12.8) [-12.8|12.7] "Nm"  Auto_Driving
+
+BO_ 54 BYWIRE_STATE_INFO: 8 GW
+ SG_ Timeout_Retroaction : 27|1@1+ (1,0) [0|1] ""  Auto_Driving
+ SG_ Estop_Status_Retroaction : 32|1@1+ (1,0) [0|1] ""  Auto_Driving
+ SG_ Brake_Intervene_Retroaction : 26|1@1+ (1,0) [0|1] ""  Auto_Driving
+ SG_ Steer_Intervene_Retroaction : 25|1@1+ (1,0) [0|1] ""  Auto_Driving
+ SG_ Estop_Intervene_Retroaction : 24|1@1+ (1,0) [0|1] ""  Auto_Driving
+ SG_ Brake_Enable_Retroaction : 7|1@1+ (1,0) [0|1] ""  Auto_Driving
+ SG_ Throttle_Enable_Retroaction : 5|1@1+ (1,0) [0|1] ""  Auto_Driving
+ SG_ Steer_Enable_Retroaction : 6|1@1+ (1,0) [0|1] ""  Auto_Driving
+ SG_ Auto_Switch_Retroaction : 4|1@1+ (1,0) [0|0] ""  Auto_Driving
+ SG_ Driving_Mode_Retroaction : 2|2@1+ (1,0) [0|2] ""  Auto_Driving
+ SG_ System_Status_Retroaction : 0|2@1+ (1,0) [0|1] ""  Auto_Driving
+
+BO_ 842 BYWIRE_REAR_SPEED_INFO: 8 GW
+ SG_ Rear_RIght_Speed_Retroaction : 23|16@0+ (0.03125,0) [0|255] ""  Auto_Driving
+ SG_ Rear_Left_Speed_Retroaction : 7|16@0- (0.03125,0) [0|255] ""  Auto_Driving
+
+BO_ 226 BYWIRE_DRIVE_CONTROL: 8 Auto_Driving
+ SG_ Auto_Mode_Control : 3|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ Steer_Speed_Control : 56|8@1+ (1,0) [20|255] "/"  GW
+ SG_ Steer_Angle_Control : 24|16@1- (0.1,0) [-900|900] "deg/"  GW
+ SG_ Brake_Value_Control : 16|8@1+ (1,0) [0|100] ""  GW
+ SG_ Throttle_Value_Control : 8|8@1+ (1,0) [0|100] ""  GW
+ SG_ Brake_Enable_Control : 7|1@1+ (1,0) [0|1] ""  GW
+ SG_ Steer_Enable_Control : 6|1@1+ (1,0) [0|1] ""  GW
+ SG_ Throttle_Enable_Control : 5|1@1+ (1,0) [0|1] ""  GW
+ SG_ Gear_Enable_Control : 2|1@1+ (1,0) [0|1] ""  GW
+ SG_ Gear_Value_Control : 0|2@1+ (1,0) [0|3] ""  GW
+
+BO_ 224 BYWIRE_LAMP_CONTROL: 8 Auto_Driving
+ SG_ Wiper_Control : 8|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ Epb_Control : 0|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ Right_Light_Control : 55|1@1+ (1,0) [0|1] ""  GW
+ SG_ Left_Light_Control : 47|1@1+ (1,0) [0|1] ""  GW
+ SG_ High_Beam_Control : 39|1@1+ (1,0) [0|1] ""  GW
+ SG_ Low_Beam_Control : 31|1@1+ (1,0) [0|1] ""  GW
+ SG_ Warning_Light_Control : 7|1@1+ (1,0) [0|1] ""  GW
+
+BO_ 501 BYWIRE_GEAR_INFO: 8 GW
+ SG_ Gear_Status_Retroaction : 24|3@1+ (1,0) [0|4] ""  Auto_Driving
+
+BO_ 840 BYWIRE_FRONT_SPEED_INFO: 8 GW
+ SG_ Front_Right_Speed_Retroaction : 23|16@0+ (0.03125,0) [0|255] ""  Auto_Driving
+ SG_ Front_Left_Speed_Retroaction : 7|16@0+ (0.03125,0) [0|255] "km/h"  Auto_Driving
+
+BO_ 48 BYWIRE_BRAKE_INFO: 8 GW
+ SG_ Throttle_Raw_retroaction : 48|8@1+ (1,0) [0|100] "" Vector__XXX
+ SG_ Rear_Brake_Pressure_Retroaction : 16|16@1+ (1,0) [0|100] ""  Auto_Driving
+ SG_ Front_Brake_Pressure_Retroaction : 0|16@1+ (1,0) [0|100] ""  Auto_Driving
+
+
+
+CM_ BO_ 3221225472 "This is a message for not used signals, created by Vector CANdb++ DBC OLE DB Provider.";
+CM_ SG_ 3221225472 Turn_Left_Light_Retroaction "オ?嶘は?";
+CM_ SG_ 54 Estop_Status_Retroaction "氨???は?";
+CM_ SG_ 54 Brake_Intervene_Retroaction "?墊?は?";
+CM_ SG_ 54 Estop_Intervene_Retroaction "氨?は?";
+CM_ SG_ 54 Brake_Enable_Retroaction "?墊ㄏは?";
+CM_ SG_ 54 Auto_Switch_Retroaction "瞶家Α?????";
+CM_ SG_ 54 Driving_Mode_Retroaction "塚????は?";
+CM_ SG_ 54 System_Status_Retroaction "system statusmanual -auto ";
+CM_ SG_ 226 Auto_Mode_Control "塚??ㄏ";
+CM_ SG_ 226 Brake_Value_Control "?墊秖北";
+CM_ SG_ 226 Brake_Enable_Control "?墊ㄏ北";
+CM_ SG_ 226 Gear_Enable_Control "?ㄏ北";
+CM_ SG_ 226 Gear_Value_Control "?ヘ?北";
+CM_ SG_ 224 Wiper_Control "獴北";
+CM_ SG_ 224 Epb_Control "塵?墊北";
+CM_ SG_ 224 Right_Light_Control "right turn  signal";
+CM_ SG_ 224 Left_Light_Control "オ?嶘北";
+CM_ SG_ 224 High_Beam_Control "?嶘北";
+CM_ SG_ 224 Low_Beam_Control "嶘北";
+CM_ SG_ 501 Gear_Status_Retroaction "???は?";
+CM_ SG_ 840 Front_Right_Speed_Retroaction "玡墌硉は?";
+CM_ SG_ 840 Front_Left_Speed_Retroaction "オ玡墌硉は?";
+CM_ SG_ 48 Front_Brake_Pressure_Retroaction "玡??墊?は?";
+BA_DEF_  "BusType" STRING ;
+BA_DEF_  "Manufacturer" STRING ;
+BA_DEF_  "ILTxTimeout" INT 0 100000;
+BA_DEF_  "DBName" STRING ;
+BA_DEF_ BU_  "ILUsed" ENUM  "No","Yes";
+BA_DEF_ BU_  "NmNode" ENUM  "No","Yes";
+BA_DEF_ BO_  "GenMsgSendType" ENUM  "Cyclic","NotUsed","NotUsed","NotUsed","NotUsed","NotUsed","NotUsed","NotUsed","NoMsgSendType";
+BA_DEF_ BO_  "GenMsgCycleTime" INT 0 50000;
+BA_DEF_ BO_  "GenMsgDelayTime" INT 0 65535;
+BA_DEF_ BO_  "NmMessage" ENUM  "No","Yes";
+BA_DEF_ BO_  "GenMsgILSupport" ENUM  "No","Yes";
+BA_DEF_ BO_  "GenMsgTxConditionPlusBOn" ENUM  "No","Yes";
+BA_DEF_ BO_  "GenMsgTxConditionAccOn" ENUM  "No","Yes";
+BA_DEF_ BO_  "GenMsgTxConditionIg1On" ENUM  "No","Yes";
+BA_DEF_ BO_  "GenMsgTxConditionIg2On" ENUM  "No","Yes";
+BA_DEF_ BO_  "GenMsgTxConditionSpecialOn" ENUM  "No","Yes";
+BA_DEF_ SG_  "GenSigSendType" ENUM  "Cyclic","OnWrite","NotUsed","OnChange","NotUsed","NotUsed","NotUsed","NoSigSendType";
+BA_DEF_ SG_  "GenSigStartValue" FLOAT 0 1215752192;
+BA_DEF_ SG_  "GenSigFuncType" ENUM  "NoFunction","NotUsed","NotUsed","NotUsed","NotUsed","NotUsed","NotUsed","CHK";
+BA_DEF_ BU_  "NodeLayerModules" STRING ;
+BA_DEF_ SG_  "GenSigTimeoutValue" INT 0 100000;
+BA_DEF_ SG_  "GenSigInactiveValue" INT 0 100000;
+BA_DEF_ SG_  "GenSigTimeoutTime_BSR" INT 0 65535;
+BA_DEF_ SG_  "GenSigSuprvResp_BSR" ENUM  "None","Notify","Substitute","NotifySubstitute";
+BA_DEF_ SG_  "GenSigSuprvRespSubValue_BSR" INT 0 2147483647;
+BA_DEF_ SG_  "GenSigRxStartValue_BSR" STRING ;
+BA_DEF_ SG_  "GenSigTimeoutTime_CAA" INT 0 65535;
+BA_DEF_ SG_  "GenSigSuprvResp_CAA" ENUM  "None","Notify","Substitute","NotifySubstitute";
+BA_DEF_ SG_  "GenSigSuprvRespSubValue_CAA" INT 0 2147483647;
+BA_DEF_ SG_  "GenSigRxStartValue_CAA" STRING ;
+BA_DEF_ SG_  "GenSigTimeoutTime_CAA00" INT 0 65535;
+BA_DEF_ SG_  "GenSigSuprvResp_CAA00" ENUM  "None","Notify","Substitute","NotifySubstitute";
+BA_DEF_ SG_  "GenSigSuprvRespSubValue_CAA00" INT 0 2147483647;
+BA_DEF_ SG_  "GenSigRxStartValue_CAA00" STRING ;
+BA_DEF_ SG_  "GenSigTimeoutTime_CAA01" INT 0 65535;
+BA_DEF_ SG_  "GenSigSuprvResp_CAA01" ENUM  "None","Notify","Substitute","NotifySubstitute";
+BA_DEF_ SG_  "GenSigSuprvRespSubValue_CAA01" INT 0 2147483647;
+BA_DEF_ SG_  "GenSigRxStartValue_CAA01" STRING ;
+BA_DEF_ SG_  "GenSigTimeoutTime_CGW" INT 0 65535;
+BA_DEF_ SG_  "GenSigSuprvResp_CGW" ENUM  "None","Notify","Substitute","NotifySubstitute";
+BA_DEF_ SG_  "GenSigSuprvRespSubValue_CGW" INT 0 2147483647;
+BA_DEF_ SG_  "GenSigRxStartValue_CGW" STRING ;
+BA_DEF_ SG_  "GenSigTimeoutTime_CSR" INT 0 65535;
+BA_DEF_ SG_  "GenSigSuprvResp_CSR" ENUM  "None","Notify","Substitute","NotifySubstitute";
+BA_DEF_ SG_  "GenSigSuprvRespSubValue_CSR" INT 0 2147483647;
+BA_DEF_ SG_  "GenSigRxStartValue_CSR" STRING ;
+BA_DEF_ SG_  "GenSigTimeoutTime_DS1" INT 0 65535;
+BA_DEF_ SG_  "GenSigSuprvResp_DS1" ENUM  "None","Notify","Substitute","NotifySubstitute";
+BA_DEF_ SG_  "GenSigSuprvRespSubValue_DS1" INT 0 2147483647;
+BA_DEF_ SG_  "GenSigRxStartValue_DS1" STRING ;
+BA_DEF_ SG_  "GenSigTimeoutTime_FCC" INT 0 65535;
+BA_DEF_ SG_  "GenSigSuprvResp_FCC" ENUM  "None","Notify","Substitute","NotifySubstitute";
+BA_DEF_ SG_  "GenSigSuprvRespSubValue_FCC" INT 0 2147483647;
+BA_DEF_ SG_  "GenSigRxStartValue_FCC" STRING ;
+BA_DEF_ SG_  "GenSigTimeoutTime_FCM" INT 0 65535;
+BA_DEF_ SG_  "GenSigSuprvResp_FCM" ENUM  "None","Notify","Substitute","NotifySubstitute";
+BA_DEF_ SG_  "GenSigSuprvRespSubValue_FCM" INT 0 2147483647;
+BA_DEF_ SG_  "GenSigRxStartValue_FCM" STRING ;
+BA_DEF_ SG_  "GenSigTimeoutTime_FRD" INT 0 65535;
+BA_DEF_ SG_  "GenSigSuprvResp_FRD" ENUM  "None","Notify","Substitute","NotifySubstitute";
+BA_DEF_ SG_  "GenSigSuprvRespSubValue_FRD" INT 0 2147483647;
+BA_DEF_ SG_  "GenSigRxStartValue_FRD" STRING ;
+BA_DEF_ SG_  "GenSigTimeoutTime_ITS" INT 0 65535;
+BA_DEF_ SG_  "GenSigSuprvResp_ITS" ENUM  "None","Notify","Substitute","NotifySubstitute";
+BA_DEF_ SG_  "GenSigSuprvRespSubValue_ITS" INT 0 2147483647;
+BA_DEF_ SG_  "GenSigRxStartValue_ITS" STRING ;
+BA_DEF_ SG_  "GenSigTimeoutTime_LCC" INT 0 65535;
+BA_DEF_ SG_  "GenSigSuprvResp_LCC" ENUM  "None","Notify","Substitute","NotifySubstitute";
+BA_DEF_ SG_  "GenSigSuprvRespSubValue_LCC" INT 0 2147483647;
+BA_DEF_ SG_  "GenSigRxStartValue_LCC" STRING ;
+BA_DEF_ SG_  "GenSigTimeoutTime_MAV" INT 0 65535;
+BA_DEF_ SG_  "GenSigSuprvResp_MAV" ENUM  "None","Notify","Substitute","NotifySubstitute";
+BA_DEF_ SG_  "GenSigSuprvRespSubValue_MAV" INT 0 2147483647;
+BA_DEF_ SG_  "GenSigRxStartValue_MAV" STRING ;
+BA_DEF_ SG_  "GenSigTimeoutTime_MAV00" INT 0 65535;
+BA_DEF_ SG_  "GenSigSuprvResp_MAV00" ENUM  "None","Notify","Substitute","NotifySubstitute";
+BA_DEF_ SG_  "GenSigSuprvRespSubValue_MAV00" INT 0 2147483647;
+BA_DEF_ SG_  "GenSigRxStartValue_MAV00" STRING ;
+BA_DEF_ SG_  "GenSigTimeoutTime_MAV01" INT 0 65535;
+BA_DEF_ SG_  "GenSigSuprvResp_MAV01" ENUM  "None","Notify","Substitute","NotifySubstitute";
+BA_DEF_ SG_  "GenSigSuprvRespSubValue_MAV01" INT 0 2147483647;
+BA_DEF_ SG_  "GenSigRxStartValue_MAV01" STRING ;
+BA_DEF_ SG_  "GenSigTimeoutTime_RCC" INT 0 65535;
+BA_DEF_ SG_  "GenSigSuprvResp_RCC" ENUM  "None","Notify","Substitute","NotifySubstitute";
+BA_DEF_ SG_  "GenSigSuprvRespSubValue_RCC" INT 0 2147483647;
+BA_DEF_ SG_  "GenSigRxStartValue_RCC" STRING ;
+BA_DEF_DEF_  "BusType" "";
+BA_DEF_DEF_  "Manufacturer" "Toyota";
+BA_DEF_DEF_  "ILTxTimeout" 400;
+BA_DEF_DEF_  "DBName" "";
+BA_DEF_DEF_  "ILUsed" "No";
+BA_DEF_DEF_  "NmNode" "No";
+BA_DEF_DEF_  "GenMsgSendType" "Cyclic";
+BA_DEF_DEF_  "GenMsgCycleTime" 100;
+BA_DEF_DEF_  "GenMsgDelayTime" 0;
+BA_DEF_DEF_  "NmMessage" "No";
+BA_DEF_DEF_  "GenMsgILSupport" "Yes";
+BA_DEF_DEF_  "GenMsgTxConditionPlusBOn" "No";
+BA_DEF_DEF_  "GenMsgTxConditionAccOn" "No";
+BA_DEF_DEF_  "GenMsgTxConditionIg1On" "No";
+BA_DEF_DEF_  "GenMsgTxConditionIg2On" "No";
+BA_DEF_DEF_  "GenMsgTxConditionSpecialOn" "No";
+BA_DEF_DEF_  "GenSigSendType" "NoSigSendType";
+BA_DEF_DEF_  "GenSigStartValue" 0;
+BA_DEF_DEF_  "GenSigFuncType" "NoFunction";
+BA_DEF_DEF_  "NodeLayerModules" "CANoeILNLToyota.dll";
+BA_DEF_DEF_  "GenSigTimeoutValue" 0;
+BA_DEF_DEF_  "GenSigInactiveValue" 0;
+BA_DEF_DEF_  "GenSigTimeoutTime_BSR" 0;
+BA_DEF_DEF_  "GenSigSuprvResp_BSR" "None";
+BA_DEF_DEF_  "GenSigSuprvRespSubValue_BSR" 0;
+BA_DEF_DEF_  "GenSigRxStartValue_BSR" "";
+BA_DEF_DEF_  "GenSigTimeoutTime_CAA" 0;
+BA_DEF_DEF_  "GenSigSuprvResp_CAA" "None";
+BA_DEF_DEF_  "GenSigSuprvRespSubValue_CAA" 0;
+BA_DEF_DEF_  "GenSigRxStartValue_CAA" "";
+BA_DEF_DEF_  "GenSigTimeoutTime_CAA00" 0;
+BA_DEF_DEF_  "GenSigSuprvResp_CAA00" "None";
+BA_DEF_DEF_  "GenSigSuprvRespSubValue_CAA00" 0;
+BA_DEF_DEF_  "GenSigRxStartValue_CAA00" "";
+BA_DEF_DEF_  "GenSigTimeoutTime_CAA01" 0;
+BA_DEF_DEF_  "GenSigSuprvResp_CAA01" "None";
+BA_DEF_DEF_  "GenSigSuprvRespSubValue_CAA01" 0;
+BA_DEF_DEF_  "GenSigRxStartValue_CAA01" "";
+BA_DEF_DEF_  "GenSigTimeoutTime_CGW" 0;
+BA_DEF_DEF_  "GenSigSuprvResp_CGW" "None";
+BA_DEF_DEF_  "GenSigSuprvRespSubValue_CGW" 0;
+BA_DEF_DEF_  "GenSigRxStartValue_CGW" "";
+BA_DEF_DEF_  "GenSigTimeoutTime_CSR" 0;
+BA_DEF_DEF_  "GenSigSuprvResp_CSR" "None";
+BA_DEF_DEF_  "GenSigSuprvRespSubValue_CSR" 0;
+BA_DEF_DEF_  "GenSigRxStartValue_CSR" "";
+BA_DEF_DEF_  "GenSigTimeoutTime_DS1" 0;
+BA_DEF_DEF_  "GenSigSuprvResp_DS1" "None";
+BA_DEF_DEF_  "GenSigSuprvRespSubValue_DS1" 0;
+BA_DEF_DEF_  "GenSigRxStartValue_DS1" "";
+BA_DEF_DEF_  "GenSigTimeoutTime_FCC" 0;
+BA_DEF_DEF_  "GenSigSuprvResp_FCC" "None";
+BA_DEF_DEF_  "GenSigSuprvRespSubValue_FCC" 0;
+BA_DEF_DEF_  "GenSigRxStartValue_FCC" "";
+BA_DEF_DEF_  "GenSigTimeoutTime_FCM" 0;
+BA_DEF_DEF_  "GenSigSuprvResp_FCM" "None";
+BA_DEF_DEF_  "GenSigSuprvRespSubValue_FCM" 0;
+BA_DEF_DEF_  "GenSigRxStartValue_FCM" "";
+BA_DEF_DEF_  "GenSigTimeoutTime_FRD" 0;
+BA_DEF_DEF_  "GenSigSuprvResp_FRD" "None";
+BA_DEF_DEF_  "GenSigSuprvRespSubValue_FRD" 0;
+BA_DEF_DEF_  "GenSigRxStartValue_FRD" "";
+BA_DEF_DEF_  "GenSigTimeoutTime_ITS" 0;
+BA_DEF_DEF_  "GenSigSuprvResp_ITS" "None";
+BA_DEF_DEF_  "GenSigSuprvRespSubValue_ITS" 0;
+BA_DEF_DEF_  "GenSigRxStartValue_ITS" "";
+BA_DEF_DEF_  "GenSigTimeoutTime_LCC" 0;
+BA_DEF_DEF_  "GenSigSuprvResp_LCC" "None";
+BA_DEF_DEF_  "GenSigSuprvRespSubValue_LCC" 0;
+BA_DEF_DEF_  "GenSigRxStartValue_LCC" "";
+BA_DEF_DEF_  "GenSigTimeoutTime_MAV" 0;
+BA_DEF_DEF_  "GenSigSuprvResp_MAV" "None";
+BA_DEF_DEF_  "GenSigSuprvRespSubValue_MAV" 0;
+BA_DEF_DEF_  "GenSigRxStartValue_MAV" "";
+BA_DEF_DEF_  "GenSigTimeoutTime_MAV00" 0;
+BA_DEF_DEF_  "GenSigSuprvResp_MAV00" "None";
+BA_DEF_DEF_  "GenSigSuprvRespSubValue_MAV00" 0;
+BA_DEF_DEF_  "GenSigRxStartValue_MAV00" "";
+BA_DEF_DEF_  "GenSigTimeoutTime_MAV01" 0;
+BA_DEF_DEF_  "GenSigSuprvResp_MAV01" "None";
+BA_DEF_DEF_  "GenSigSuprvRespSubValue_MAV01" 0;
+BA_DEF_DEF_  "GenSigRxStartValue_MAV01" "";
+BA_DEF_DEF_  "GenSigTimeoutTime_RCC" 0;
+BA_DEF_DEF_  "GenSigSuprvResp_RCC" "None";
+BA_DEF_DEF_  "GenSigSuprvRespSubValue_RCC" 0;
+BA_DEF_DEF_  "GenSigRxStartValue_RCC" "";
+BA_ "BusType" "CAN";
+BA_ "DBName" "ARS410GY28_PrivateCAN";
+BA_ "GenMsgCycleTime" BO_ 51 20;
+BA_ "GenMsgCycleTime" BO_ 54 20;
+BA_ "GenMsgCycleTime" BO_ 842 20;
+BA_ "GenMsgCycleTime" BO_ 226 10;
+BA_ "GenMsgSendType" BO_ 224 8;
+BA_ "GenMsgCycleTime" BO_ 224 10;
+BA_ "GenMsgCycleTime" BO_ 501 20;
+BA_ "GenMsgCycleTime" BO_ 840 20;
+BA_ "GenMsgCycleTime" BO_ 48 20;
+BA_ "GenSigStartValue" SG_ 51 Steer_Angle_Retroaction 10000;
+BA_ "GenSigStartValue" SG_ 51 Steer_Torque_Retroaction 128;
+BA_ "GenSigStartValue" SG_ 226 Steer_Speed_Control 20;
+BA_ "GenSigSendType" SG_ 501 Gear_Status_Retroaction 0;
+BA_ "GenSigSendType" SG_ 840 Front_Right_Speed_Retroaction 0;
+BA_ "GenSigSendType" SG_ 840 Front_Left_Speed_Retroaction 0;
+BA_ "GenSigSendType" SG_ 48 Rear_Brake_Pressure_Retroaction 0;
+BA_ "GenSigSendType" SG_ 48 Front_Brake_Pressure_Retroaction 0;
+VAL_ 54 Driving_Mode_Retroaction 3 "?祘??" 2 "?" 1 "塚??" 0 "" ;
+VAL_ 226 Auto_Mode_Control 1 "ㄏ" 0 "ぃㄏ" ;
+VAL_ 226 Gear_Enable_Control 1 "ㄏ" 0 "ぃㄏ" ;
+VAL_ 501 Gear_Status_Retroaction 4 "D" 3 "N" 2 "R" 1 "P" 0 "?痙" ;
+

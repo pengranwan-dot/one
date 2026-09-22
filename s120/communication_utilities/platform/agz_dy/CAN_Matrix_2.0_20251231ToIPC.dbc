@@ -1,0 +1,673 @@
+VERSION ""
+
+
+NS_ : 
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: IPC VCU MCU1 MCU2 DCDC EBS Hydraulic Generator Columns38 Columns39 Columns40
+
+
+BO_ 529 VCUToIPC1: 8 VCU
+ SG_ Gear : 1|2@0+ (1,0) [0|3] ""  VCU
+ SG_ VehicleStatus1 : 3|2@0+ (1,0) [0|3] ""  VCU
+ SG_ VehicleStatus2 : 4|1@0+ (1,0) [0|1] ""  VCU
+ SG_ FrontEleCtrlMalfunction : 8|1@0+ (1,0) [0|1] ""  VCU
+ SG_ RearEleCtrlMalfunction : 9|1@0+ (1,0) [0|1] ""  VCU
+ SG_ EBSMalfunctionStatus : 10|1@0+ (1,0) [0|1] ""  VCU
+ SG_ EPBStatus : 13|3@0+ (1,0) [0|5] ""  VCU
+ SG_ VehicleSpeed : 23|16@0+ (0.01,0) [0|50] "km/h"  VCU
+ SG_ SteeringAngle : 39|16@0+ (0.1,-180) [-180|180] "°"  VCU
+ SG_ BuzzerStatus : 53|1@0+ (1,0) [0|1] ""  IPC
+ SG_ BackLightStatus : 54|1@0+ (1,0) [0|1] ""  IPC
+ SG_ StopLightStatus : 55|1@0+ (1,0) [0|1] ""  VCU
+ SG_ HeartBeat : 63|8@0+ (1,0) [0|255] ""  VCU
+
+BO_ 530 VCUToIPC2: 8 VCU
+ SG_ B1_Errtx : 0|1@0+ (1,0) [0|1] ""  IPC
+ SG_ B1_Power_Errtx : 1|1@0+ (1,0) [0|1] ""  IPC
+ SG_ B1_Self_Testtx : 2|1@0+ (1,0) [0|1] ""  IPC
+ SG_ B1_Valve_In_Errtx : 3|1@0+ (1,0) [0|1] ""  IPC
+ SG_ B1_Valve_Out_Errtx : 4|1@0+ (1,0) [0|1] ""  IPC
+ SG_ B1_Valve_Back_Errtx : 5|1@0+ (1,0) [0|1] ""  IPC
+ SG_ B1_CAN : 6|1@0+ (1,0) [0|1] ""  IPC
+ SG_ B1_Sensor : 7|1@0+ (1,0) [0|1] ""  IPC
+ SG_ B1_Faulttx : 8|1@0+ (1,0) [0|1] ""  IPC
+ SG_ OverSpeedShut : 9|1@0+ (1,0) [0|1] ""  IPC
+ SG_ HighVoltShut : 10|1@0+ (1,0) [0|1] ""  IPC
+ SG_ LowVoltShut : 11|1@0+ (1,0) [0|1] ""  IPC
+ SG_ SpeedLossShut : 12|1@0+ (1,0) [0|1] ""  IPC
+ SG_ OverclockShut : 13|1@0+ (1,0) [0|1] ""  IPC
+ SG_ UnderfrequencyShut : 14|1@0+ (1,0) [0|1] ""  IPC
+ SG_ OvercurrentShut : 15|1@0+ (1,0) [0|1] ""  IPC
+ SG_ HighWaterTempShut : 16|1@0+ (1,0) [0|1] ""  IPC
+ SG_ LowOilShut : 17|1@0+ (1,0) [0|1] ""  IPC
+ SG_ ShutDownFailedWarning : 18|1@0+ (1,0) [0|1] ""  IPC
+ SG_ AP_Fault : 19|1@0+ (1,0) [0|1] ""  IPC
+ SG_ SA_Fault : 20|1@0+ (1,0) [0|1] ""  IPC
+ SG_ FrequenceLossWarning : 21|1@0+ (1,0) [0|1] ""  IPC
+ SG_ MCUCommunicationFail : 22|1@0+ (1,0) [0|1] ""  IPC
+ SG_ EBSCommunicationFail : 23|1@0+ (1,0) [0|1] ""  IPC
+ SG_ IGBT1OverTemperature : 24|1@0+ (1,0) [0|1] ""  IPC
+ SG_ IGBT2OverTemperature : 25|1@0+ (1,0) [0|1] ""  IPC
+ SG_ IGBT3OverTemperature : 26|1@0+ (1,0) [0|1] ""  IPC
+ SG_ MotorOverTemperature : 27|1@0+ (1,0) [0|1] ""  IPC
+ SG_ MotorParameterAbnormal : 28|1@0+ (1,0) [0|1] ""  IPC
+ SG_ MotorUnderVolt : 29|1@0+ (1,0) [0|1] ""  IPC
+ SG_ ASensor1UpAbnormal : 30|1@0+ (1,0) [0|1] ""  IPC
+ SG_ ASensor1DownAbnormal : 31|1@0+ (1,0) [0|1] ""  IPC
+ SG_ ASensor2UpAbnormal : 32|1@0+ (1,0) [0|1] ""  IPC
+ SG_ ASensor2DownAbnormal : 33|1@0+ (1,0) [0|1] ""  IPC
+ SG_ BattHighVoltWarning : 34|1@0+ (1,0) [0|1] ""  IPC
+ SG_ BattLowVoltWarning : 35|1@0+ (1,0) [0|1] ""  IPC
+ SG_ GeneratorLowOilWarning : 36|1@0+ (1,0) [0|1] ""  IPC
+ SG_ GeneratorHighWaterTempWarn : 37|1@0+ (1,0) [0|1] ""  IPC
+ SG_ GeneratorOvercurrentWarning : 38|1@0+ (1,0) [0|1] ""  IPC
+ SG_ DCDCSystemAbnromal : 39|1@0+ (1,0) [0|1] ""  IPC
+ SG_ ADExchangeAbnormal : 40|1@0+ (1,0) [0|1] ""  IPC
+ SG_ IGBT1UpBridgeDriverProtection : 41|1@0+ (1,0) [0|1] ""  IPC
+ SG_ IGBT1DownBridgeDriverProtection : 42|1@0+ (1,0) [0|1] ""  IPC
+ SG_ IGBT2UpBridgeDriverProtection : 43|1@0+ (1,0) [0|1] ""  IPC
+ SG_ IGBT2DownBridgeDriverProtection : 44|1@0+ (1,0) [0|1] ""  IPC
+ SG_ IGBT3UpBridgeDriverProtection : 45|1@0+ (1,0) [0|1] ""  IPC
+ SG_ IGBT3DownBridgeDriverProtection : 46|1@0+ (1,0) [0|1] ""  IPC
+ SG_ MCUOverVoltProtection : 47|1@0+ (1,0) [0|1] ""  IPC
+ SG_ RotaryTransformerFaultProtection : 48|1@0+ (1,0) [0|1] ""  IPC
+ SG_ MotorOverSpeedProtection : 49|1@0+ (1,0) [0|1] ""  IPC
+ SG_ UPhaseOvercurrentProtectiion : 50|1@0+ (1,0) [0|1] ""  IPC
+ SG_ VPhaseOvercurrentProtectiion : 51|1@0+ (1,0) [0|1] ""  IPC
+ SG_ WPhaseOvercurrentProtectiion : 52|1@0+ (1,0) [0|1] ""  IPC
+ SG_ VCU_MalfunctionCode : 63|8@0+ (1,0) [0|255] ""  IPC
+
+BO_ 531 VCUToIPC3: 8 VCU
+ SG_ FrontMotorSpeed : 7|16@0+ (1,-10000) [-10000|10000] "rpm"  IPC
+ SG_ RearMotorSpeed : 23|16@0+ (1,-10000) [-10000|10000] "rpm"  IPC
+ SG_ FrontMotorTorque : 39|16@0+ (1,-8000) [-8000|8000] ""  IPC
+ SG_ RearMotorTorque : 55|16@0+ (1,-8000) [-8000|8000] ""  IPC
+
+BO_ 533 VCUToIPC4: 8 VCU
+ SG_ B1_Press_Currenttx : 7|16@0+ (1,0) [0|1000] ""  IPC
+ SG_ VCUStatus : 18|3@0+ (1,0) [0|6] ""  IPC
+ SG_ VCUVolt : 39|8@0+ (0.2,0) [0|51] ""  IPC
+ SG_ WholeMototPower : 47|16@0+ (0.1,0) [0|150] ""  IPC
+
+BO_ 273 IPCToVCU1: 8 IPC
+ SG_ EmergencyStop : 0|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ GeneratorControl : 1|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ BrakeEnable : 2|1@0+ (1,0) [0|3] "" Vector__XXX
+ SG_ Gear : 4|2@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ TargetSpeed : 15|16@0+ (0.01,0) [0|50] "" Vector__XXX
+ SG_ SteeringAngle : 31|16@0+ (0.048828,-2048) [-2048|2048] "" Vector__XXX
+ SG_ HeartBeat : 47|8@0+ (1,0) [0|255] "" Vector__XXX
+
+BO_ 2281742591 VCUToMCU: 8 Vector__XXX
+ SG_ Motor1Torque : 0|16@1+ (1,-10000) [-8000|8000] "" Vector__XXX
+ SG_ Motor2Torque : 16|16@1+ (1,-10000) [-8000|8000] "" Vector__XXX
+ SG_ Motor1Enable : 48|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ Motor1Direction : 49|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ Motor2Enable : 50|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ Motor2Direction : 51|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ DCDCEnable : 52|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ HeartBeat : 56|8@1+ (1,0) [0|1] "" Vector__XXX
+
+BO_ 2348917152 MCU1ToVCU1: 8 MCU1
+ SG_ Motor1Speed : 0|16@1+ (1,0) [0|12000] "" Vector__XXX
+ SG_ Current : 16|16@1+ (1,0) [0|2000] "" Vector__XXX
+ SG_ Volt : 32|16@1+ (1,0) [0|1500] "" Vector__XXX
+ SG_ MalfunctionByte : 48|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ HeartBeat : 56|8@1+ (1,0) [0|1] "" Vector__XXX
+
+BO_ 2348982688 MCU1ToVCU2: 8 MCU1
+ SG_ IGBT1Temperature : 0|8@1+ (1,-15) [-15|215] "" Vector__XXX
+ SG_ IGBT2Temperature : 8|8@1+ (1,-15) [-15|215] "" Vector__XXX
+ SG_ IGBT3Temperature : 16|8@1+ (1,-15) [-15|215] "" Vector__XXX
+ SG_ Motor1Temperature : 24|8@1+ (1,-40) [-40|215] "" Vector__XXX
+ SG_ HeartBeat : 56|8@1+ (1,0) [0|255] "" Vector__XXX
+
+BO_ 2348917408 MCU2ToVCU1: 8 MCU2
+ SG_ Motor2Speed : 0|16@1+ (1,0) [0|12000] "" Vector__XXX
+ SG_ Current : 16|16@1+ (1,0) [0|2000] "" Vector__XXX
+ SG_ Volt : 32|16@1+ (1,0) [0|1500] "" Vector__XXX
+ SG_ MalfunctionByte : 48|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ HeartBeat : 56|8@1+ (1,0) [0|1] "" Vector__XXX
+
+BO_ 2348982944 MCU2ToVCU2: 8 MCU2
+ SG_ IGBT1Temperature : 0|8@1+ (1,-15) [-15|215] "" Vector__XXX
+ SG_ IGBT2Temperature : 8|8@1+ (1,-15) [-15|215] "" Vector__XXX
+ SG_ IGBT3Temperature : 16|8@1+ (1,-15) [-15|215] "" Vector__XXX
+ SG_ Motor2Temperature : 24|8@1+ (1,-40) [-40|215] "" Vector__XXX
+ SG_ HeartBeat : 56|8@1+ (1,0) [0|255] "" Vector__XXX
+
+BO_ 2348917664 DCDCToVCU: 8 DCDC
+ SG_ Current : 7|16@0+ (1,0) [0|500] "A" Vector__XXX
+ SG_ LowVolt : 23|8@0+ (0.2,0) [0|51] "V" Vector__XXX
+ SG_ MalfunctionByte : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ DutyRatio : 39|8@0+ (1,0) [0|255] "%" Vector__XXX
+ SG_ HighInputVolt : 47|8@0+ (5,0) [0|1275] "V" Vector__XXX
+ SG_ DCDCStatus : 48|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ DCDCTemperature : 63|8@0+ (1,-40) [-40|215] "℃" Vector__XXX
+
+BO_ 2566848720 VCUToEBS: 8 VCU
+ SG_ VCULifeSign : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ VehicleSpeed : 8|16@1+ (0.1,0) [0|50] "" Vector__XXX
+ SG_ Brk_Appliedtx : 24|16@1+ (0.1,0) [0|50] "" Vector__XXX
+ SG_ EmergBraketx : 40|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ PB_Appliedtx : 41|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ PB_Releasedtx : 43|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ EBS_ok : 44|1@1+ (1,0) [0|1] "" Vector__XXX
+
+BO_ 2348863498 EBSToVCU: 8 EBS
+ SG_ EBS_LifeSign : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ EmergBraketx : 8|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ PB_Appliedtx : 9|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ PB_Releasedtx : 10|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ PB_Err : 11|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ PB_Applied : 12|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ PB_Release : 13|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ EBrake_Statustx : 14|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ EmergBraketxErr : 15|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ B1_Press_Currenttx : 16|16@1+ (1,0) [0|1000] "kPa" Vector__XXX
+ SG_ B1_Press_Objecttx : 32|16@1+ (1,0) [0|1000] "kPa" Vector__XXX
+ SG_ B1_Ctrl_Statustx : 48|3@1+ (1,0) [0|5] "" Vector__XXX
+ SG_ B1_Power_Errtx : 56|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ B1_Self_Testtx : 57|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ B1_Valve_In_Errtx : 58|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ B1_Valve_Out_Errtx : 59|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ B1_Valve_Back_Errtx : 60|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ B1_CAN : 61|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ B1_Sensor : 62|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ B1_Faulttx : 63|1@1+ (1,0) [0|1] "" Vector__XXX
+
+BO_ 304 VCUToHydraulic: 8 VCU
+ SG_ PWM_S1 : 0|16@1+ (0.048828125,0) [0|100] "" Vector__XXX
+ SG_ PWM_S2 : 16|16@1+ (0.048828125,0) [0|100] "" Vector__XXX
+ SG_ HeartBeat : 32|8@1+ (1,0) [0|255] "" Vector__XXX
+
+BO_ 384 HydraulicToVCU: 8 Hydraulic
+ SG_ HeartBeat : 16|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ SteeringAngle : 32|16@1+ (0.1,-180) [-180|180] "°" Vector__XXX
+
+BO_ 336 VCUToLowVoltBox: 8 VCU
+ SG_ LeftSteerLightControl : 0|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ RightSteerLightControl : 1|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ BackupLightBuzzControl : 2|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ BrakeLight : 3|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ PreChargeOver : 4|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ GeneratorStatus : 5|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ HeartBeat : 23|8@0+ (1,0) [0|255] "" Vector__XXX
+
+BO_ 481 LowVoltBoxToVCU: 8 VCU
+ SG_ LeftSteerLightStatus : 0|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ RightSteerLightStatus : 1|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ BackupLightBuzzerStatus : 2|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ BrakeLightStatus : 3|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ HeartBeat : 23|8@0+ (1,0) [0|255] "" Vector__XXX
+
+BO_ 784 IPCToVCU_HWJR: 8 IPC
+ SG_ Area1Ctrl : 0|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ Area2Ctrl : 1|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ Area3Ctrl : 2|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ Area4Ctrl : 3|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ Area1TargetTemperature : 8|8@1+ (1,-40) [-40|100] "" Vector__XXX
+ SG_ Area2TargetTemperature : 16|8@1+ (1,-40) [-40|100] "" Vector__XXX
+ SG_ Area3TargetTemperature : 24|8@1+ (1,-40) [-40|100] "" Vector__XXX
+ SG_ Area4TargetTemperature : 32|8@1+ (1,-40) [-40|100] "" Vector__XXX
+ SG_ HeartBeat : 48|8@1+ (1,0) [0|255] "" Vector__XXX
+
+BO_ 800 VCUToIPC_HWJR: 8 VCU
+ SG_ Area1CurrentTemperature : 0|8@1+ (1,-40) [-40|100] "" Vector__XXX
+ SG_ Area2CurrentTemperature : 8|8@1+ (1,-40) [-40|100] "" Vector__XXX
+ SG_ Area3CurrentTemperature : 16|8@1+ (1,-40) [-40|100] "" Vector__XXX
+ SG_ Area4CurrentTemperature : 24|8@1+ (1,-40) [-40|100] "" Vector__XXX
+ SG_ HeartBeat : 32|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Area1Status : 40|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ Area2Status : 41|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ Area3Status : 42|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ Area4Status : 43|1@1+ (1,0) [0|1] "" Vector__XXX
+
+BO_ 352 VCUToLVBOX_HWJR: 8 VCU
+ SG_ Relay1Ctrl : 0|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ Relay2Ctrl : 1|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ Relay3Ctrl : 2|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ Relay4Ctrl : 3|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ HeartBeat : 8|8@1+ (1,0) [0|255] "" Vector__XXX
+
+BO_ 497 LVBOXToVCU_HWJR: 8 Vector__XXX
+ SG_ HeartBeat : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Relay1Status : 8|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ Relay2Status : 9|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ Relay3Status : 10|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ Relay4Status : 11|1@1+ (1,0) [0|1] "" Vector__XXX
+
+
+
+CM_ SG_ 529 Gear "挡位";
+CM_ SG_ 529 VehicleStatus1 "车辆状态1";
+CM_ SG_ 529 VehicleStatus2 "车辆状态2";
+CM_ SG_ 529 FrontEleCtrlMalfunction "前轴电控故障";
+CM_ SG_ 529 RearEleCtrlMalfunction "后轴电控故障";
+CM_ SG_ 529 EBSMalfunctionStatus "EBS故障状态";
+CM_ SG_ 529 EPBStatus "EPB状态";
+CM_ SG_ 529 VehicleSpeed "车速";
+CM_ SG_ 529 SteeringAngle "转向角度";
+CM_ SG_ 529 BuzzerStatus "蜂鸣器状态";
+CM_ SG_ 529 BackLightStatus "倒车灯状态";
+CM_ SG_ 529 StopLightStatus "刹车灯状态";
+CM_ SG_ 529 HeartBeat "心跳信号";
+CM_ SG_ 530 B1_Errtx "制动压力调节模块故障位";
+CM_ SG_ 530 B1_Power_Errtx "制动压力调节模块电源故障位";
+CM_ SG_ 530 B1_Self_Testtx "制动压力调节模块上电自检故障位";
+CM_ SG_ 530 B1_Valve_In_Errtx "制动压力调节模块进气阀故障位";
+CM_ SG_ 530 B1_Valve_Out_Errtx "制动压力调节模块排气阀故障位";
+CM_ SG_ 530 B1_Valve_Back_Errtx "制动压力调节模块背压阀故障位";
+CM_ SG_ 530 B1_CAN "制动压力调节模块CAN总线故障位";
+CM_ SG_ 530 B1_Sensor "制动压力调节模块气压传感器故障位";
+CM_ SG_ 530 B1_Faulttx "制动压力调节模块总故障位";
+CM_ SG_ 530 OverSpeedShut "发电机超速报警停机";
+CM_ SG_ 530 HighVoltShut "发电机过压报警停机";
+CM_ SG_ 530 LowVoltShut "发电机欠压报警停机";
+CM_ SG_ 530 SpeedLossShut "发电机速度信号丢失停机";
+CM_ SG_ 530 OverclockShut "发电机超频报警停机";
+CM_ SG_ 530 UnderfrequencyShut "发电机欠频报警停机";
+CM_ SG_ 530 OvercurrentShut "发电机发电过流停机";
+CM_ SG_ 530 HighWaterTempShut "发电机组水温高报警停机";
+CM_ SG_ 530 LowOilShut "发电机组油位低报警停机";
+CM_ SG_ 530 ShutDownFailedWarning "发电机组停机失败警告报警";
+CM_ SG_ 530 AP_Fault "液压系统蓄能器压力传感器故障";
+CM_ SG_ 530 SA_Fault "液压系统转向角度传感器故障";
+CM_ SG_ 530 FrequenceLossWarning "发电机组频率丢失报警";
+CM_ SG_ 530 MCUCommunicationFail "MCU通讯故障";
+CM_ SG_ 530 EBSCommunicationFail "EBS通讯故障";
+CM_ SG_ 530 IGBT1OverTemperature "IGBT（1）过温";
+CM_ SG_ 530 IGBT2OverTemperature "IGBT（2）过温";
+CM_ SG_ 530 IGBT3OverTemperature "IGBT（3）过温";
+CM_ SG_ 530 MotorOverTemperature "电机过温";
+CM_ SG_ 530 MotorParameterAbnormal "电机系统参数异常";
+CM_ SG_ 530 MotorUnderVolt "电机欠压";
+CM_ SG_ 530 ASensor1UpAbnormal "电流传感器1零点上漂异常";
+CM_ SG_ 530 ASensor1DownAbnormal "电流传感器1零点下漂异常";
+CM_ SG_ 530 ASensor2UpAbnormal "电流传感器2零点上漂异常";
+CM_ SG_ 530 ASensor2DownAbnormal "电流传感器2零点下漂异常";
+CM_ SG_ 530 BattHighVoltWarning "蓄电池电压过高报警";
+CM_ SG_ 530 BattLowVoltWarning "蓄电池电压过低报警";
+CM_ SG_ 530 GeneratorLowOilWarning "发电机组油位低警告报警";
+CM_ SG_ 530 GeneratorHighWaterTempWarn "发电机组水温高警告报警";
+CM_ SG_ 530 GeneratorOvercurrentWarning "发电机组发电过流警告报警";
+CM_ SG_ 530 DCDCSystemAbnromal "DCDC系统参数异常";
+CM_ SG_ 530 ADExchangeAbnormal "AD转换异常";
+CM_ SG_ 530 IGBT1UpBridgeDriverProtection "IGBT(1)上桥臂驱动保护";
+CM_ SG_ 530 IGBT1DownBridgeDriverProtection "IGBT(1)下桥臂驱动保护";
+CM_ SG_ 530 IGBT2UpBridgeDriverProtection "IGBT(2)上桥臂驱动保护";
+CM_ SG_ 530 IGBT2DownBridgeDriverProtection "IGBT(2)下桥臂驱动保护";
+CM_ SG_ 530 IGBT3UpBridgeDriverProtection "IGBT(3)上桥臂驱动保护";
+CM_ SG_ 530 IGBT3DownBridgeDriverProtection "IGBT(3)下桥臂驱动保护";
+CM_ SG_ 530 MCUOverVoltProtection "过压保护";
+CM_ SG_ 530 RotaryTransformerFaultProtection "旋变故障保护";
+CM_ SG_ 530 MotorOverSpeedProtection "超速保护";
+CM_ SG_ 530 UPhaseOvercurrentProtectiion "U相过流保护";
+CM_ SG_ 530 VPhaseOvercurrentProtectiion "V相过流保护";
+CM_ SG_ 530 WPhaseOvercurrentProtectiion "W相过流保护";
+CM_ SG_ 530 VCU_MalfunctionCode "VCU故障码";
+CM_ SG_ 531 FrontMotorSpeed "前轴电机转速";
+CM_ SG_ 531 RearMotorSpeed "后轴电机转速";
+CM_ SG_ 531 FrontMotorTorque "前轴电机扭矩";
+CM_ SG_ 531 RearMotorTorque "后轴电机扭矩";
+CM_ SG_ 533 B1_Press_Currenttx "气制动制动压力";
+CM_ SG_ 533 VCUStatus "VCU状态";
+CM_ SG_ 533 VCUVolt "VCU供电电压";
+CM_ SG_ 533 WholeMototPower "前后电机总功率";
+CM_ SG_ 273 EmergencyStop "车辆急停";
+CM_ SG_ 273 GeneratorControl "发动机开关";
+CM_ SG_ 273 BrakeEnable "行车制动使能";
+CM_ SG_ 273 Gear "挡位";
+CM_ SG_ 273 TargetSpeed "目标车速";
+CM_ SG_ 273 SteeringAngle "目标转向角度";
+CM_ SG_ 273 HeartBeat "心跳信号";
+CM_ SG_ 2281742591 Motor1Torque "电机1转矩控制";
+CM_ SG_ 2281742591 Motor2Torque "电机2转矩控制";
+CM_ SG_ 2281742591 Motor1Enable "电机1使能控制";
+CM_ SG_ 2281742591 Motor1Direction "电机1转向控制";
+CM_ SG_ 2281742591 Motor2Enable "电机2使能控制";
+CM_ SG_ 2281742591 Motor2Direction "电机2转向控制";
+CM_ SG_ 2281742591 DCDCEnable "DCDC使能控制";
+CM_ SG_ 2281742591 HeartBeat "心跳信号";
+CM_ SG_ 2348917152 Motor1Speed "电机1转速";
+CM_ SG_ 2348917152 Current "电机1电流";
+CM_ SG_ 2348917152 Volt "电机1电压";
+CM_ SG_ 2348917152 MalfunctionByte "电机1故障代码";
+CM_ SG_ 2348917152 HeartBeat "心跳信号";
+CM_ SG_ 2348982688 IGBT1Temperature "IGBT1Temperature";
+CM_ SG_ 2348982688 IGBT2Temperature "IGBT2Temperature";
+CM_ SG_ 2348982688 IGBT3Temperature "IGBT3Temperature";
+CM_ SG_ 2348982688 Motor1Temperature "Motor1Temperature";
+CM_ SG_ 2348982688 HeartBeat "HeartBeat";
+CM_ SG_ 2348917408 Motor2Speed "电机2转速";
+CM_ SG_ 2348917408 Current "电机2电流";
+CM_ SG_ 2348917408 Volt "电机2电压";
+CM_ SG_ 2348917408 MalfunctionByte "电机2故障代码";
+CM_ SG_ 2348917408 HeartBeat "心跳信号";
+CM_ SG_ 2348982944 IGBT1Temperature "IGBT1Temperature";
+CM_ SG_ 2348982944 IGBT2Temperature "IGBT2Temperature";
+CM_ SG_ 2348982944 IGBT3Temperature "IGBT3Temperature";
+CM_ SG_ 2348982944 Motor2Temperature "Motor2Temperature";
+CM_ SG_ 2348982944 HeartBeat "HeartBeat";
+CM_ SG_ 2348917664 Current "低压电流";
+CM_ SG_ 2348917664 LowVolt "低压电压";
+CM_ SG_ 2348917664 MalfunctionByte "故障代码";
+CM_ SG_ 2348917664 DutyRatio "占空比";
+CM_ SG_ 2348917664 HighInputVolt "高压输入电压";
+CM_ SG_ 2348917664 DCDCStatus "DCDC状态";
+CM_ SG_ 2348917664 DCDCTemperature "DCDC温度";
+CM_ SG_ 2566848720 VCULifeSign "VCU心跳";
+CM_ SG_ 2566848720 VehicleSpeed "实际车速";
+CM_ SG_ 2566848720 Brk_Appliedtx "目标车速";
+CM_ SG_ 2566848720 EmergBraketx "制动请求";
+CM_ SG_ 2566848720 PB_Appliedtx "驻车施加";
+CM_ SG_ 2566848720 PB_Releasedtx "驻车缓解";
+CM_ SG_ 2566848720 EBS_ok "EBS正常";
+CM_ SG_ 2348863498 EBS_LifeSign "EBS生命值";
+CM_ SG_ 2348863498 EmergBraketx "应急制动施加/缓解";
+CM_ SG_ 2348863498 PB_Appliedtx "驻车制动已施加";
+CM_ SG_ 2348863498 PB_Releasedtx "驻车制动已缓解";
+CM_ SG_ 2348863498 PB_Err "制动压力调节模块故障";
+CM_ SG_ 2348863498 PB_Applied "空气（紧急）制动已施加";
+CM_ SG_ 2348863498 PB_Release "空气（紧急）制动已缓解";
+CM_ SG_ 2348863498 EBrake_Statustx "本车电控气制动正常";
+CM_ SG_ 2348863498 EmergBraketxErr "应急制动施加故障";
+CM_ SG_ 2348863498 B1_Press_Currenttx "1轴制动压力调节模块当前压力值";
+CM_ SG_ 2348863498 B1_Press_Objecttx "1轴制动压力调节模块设置压力值";
+CM_ SG_ 2348863498 B1_Ctrl_Statustx "制动压力调节模块控制状态";
+CM_ SG_ 2348863498 B1_Power_Errtx "制动压力调节模块电源故障位";
+CM_ SG_ 2348863498 B1_Self_Testtx "制动压力调节模块上电自检故障位";
+CM_ SG_ 2348863498 B1_Valve_In_Errtx "制动压力调节模块排气阀故障位";
+CM_ SG_ 2348863498 B1_Valve_Out_Errtx "制动压力调节模块进气阀故障位";
+CM_ SG_ 2348863498 B1_Valve_Back_Errtx "制动压力调节模块背压阀故障位";
+CM_ SG_ 2348863498 B1_CAN "制动压力调节模块CAN总线故障位";
+CM_ SG_ 2348863498 B1_Sensor "制动压力调节模块气压传感器故障位";
+CM_ SG_ 2348863498 B1_Faulttx "制动压力调节模块总故障位";
+CM_ SG_ 304 PWM_S1 "左转电磁阀控制";
+CM_ SG_ 304 PWM_S2 "右转电磁阀控制";
+CM_ SG_ 304 HeartBeat "心跳信号";
+CM_ SG_ 384 HeartBeat "心跳信号";
+CM_ SG_ 384 SteeringAngle "转向角度";
+CM_ SG_ 336 LeftSteerLightControl "左转向灯控制";
+CM_ SG_ 336 RightSteerLightControl "右转向灯控制";
+CM_ SG_ 336 BackupLightBuzzControl "倒车灯及倒车蜂鸣器控制";
+CM_ SG_ 336 BrakeLight "刹车灯控制";
+CM_ SG_ 336 PreChargeOver "预充完成";
+CM_ SG_ 336 GeneratorStatus "发电机状态";
+CM_ SG_ 336 HeartBeat "心跳信号";
+CM_ SG_ 481 LeftSteerLightStatus "左转向灯状态";
+CM_ SG_ 481 RightSteerLightStatus "右转向灯状态";
+CM_ SG_ 481 BackupLightBuzzerStatus "倒车灯及蜂鸣器状态";
+CM_ SG_ 481 BrakeLightStatus "刹车灯状态";
+CM_ SG_ 481 HeartBeat "心跳信号";
+CM_ SG_ 784 Area1Ctrl "区域1加热开关控制";
+CM_ SG_ 784 Area2Ctrl "区域2加热开关控制";
+CM_ SG_ 784 Area3Ctrl "区域3加热开关控制";
+CM_ SG_ 784 Area4Ctrl "区域4加热开关控制";
+CM_ SG_ 784 Area1TargetTemperature "区域1加热目标温度";
+CM_ SG_ 784 Area2TargetTemperature "区域2加热目标温度";
+CM_ SG_ 784 Area3TargetTemperature "区域3加热目标温度";
+CM_ SG_ 784 Area4TargetTemperature "区域4加热目标温度";
+CM_ SG_ 784 HeartBeat "心跳信号";
+CM_ SG_ 800 Area1CurrentTemperature "区域1加热当前温度";
+CM_ SG_ 800 Area2CurrentTemperature "区域2加热当前温度";
+CM_ SG_ 800 Area3CurrentTemperature "区域3加热当前温度";
+CM_ SG_ 800 Area4CurrentTemperature "区域4加热当前温度";
+CM_ SG_ 800 HeartBeat "心跳信号";
+CM_ SG_ 800 Area1Status "区域1加热开关状态反馈";
+CM_ SG_ 800 Area2Status "区域2加热开关状态反馈";
+CM_ SG_ 800 Area3Status "区域3加热开关状态反馈";
+CM_ SG_ 800 Area4Status "区域4加热开关状态反馈";
+CM_ SG_ 352 Relay1Ctrl "加热区域1继电器开关控制";
+CM_ SG_ 352 Relay2Ctrl "加热区域2继电器开关控制";
+CM_ SG_ 352 Relay3Ctrl "加热区域3继电器开关控制";
+CM_ SG_ 352 Relay4Ctrl "加热区域4继电器开关控制";
+CM_ SG_ 352 HeartBeat "心跳信号";
+CM_ SG_ 497 HeartBeat "心跳信号";
+CM_ SG_ 497 Relay1Status "加热区域1继电器状态反馈";
+CM_ SG_ 497 Relay2Status "加热区域2继电器状态反馈";
+CM_ SG_ 497 Relay3Status "加热区域3继电器状态反馈";
+CM_ SG_ 497 Relay4Status "加热区域4继电器状态反馈";
+BA_DEF_ BO_  "GenMsgCycleTime" INT 0 65535;
+BA_DEF_ BO_  "GenMsgSendType" ENUM  "Cyclic","Event","IfActive","NoMsgSendType","NotUsed","vector_leerstring";
+BA_DEF_DEF_  "GenMsgCycleTime" 2200;
+BA_DEF_DEF_  "GenMsgSendType" "";
+BA_ "GenMsgSendType" BO_ 529 0;
+BA_ "GenMsgCycleTime" BO_ 529 100;
+BA_ "GenMsgSendType" BO_ 530 0;
+BA_ "GenMsgCycleTime" BO_ 530 100;
+BA_ "GenMsgSendType" BO_ 531 0;
+BA_ "GenMsgCycleTime" BO_ 531 100;
+BA_ "GenMsgSendType" BO_ 533 0;
+BA_ "GenMsgCycleTime" BO_ 533 100;
+BA_ "GenMsgSendType" BO_ 273 0;
+BA_ "GenMsgCycleTime" BO_ 273 20;
+BA_ "GenMsgSendType" BO_ 2281742591 0;
+BA_ "GenMsgCycleTime" BO_ 2281742591 20;
+BA_ "GenMsgSendType" BO_ 2348917152 0;
+BA_ "GenMsgCycleTime" BO_ 2348917152 20;
+BA_ "GenMsgSendType" BO_ 2348982688 0;
+BA_ "GenMsgCycleTime" BO_ 2348982688 20;
+BA_ "GenMsgSendType" BO_ 2348917408 0;
+BA_ "GenMsgCycleTime" BO_ 2348917408 20;
+BA_ "GenMsgSendType" BO_ 2348982944 0;
+BA_ "GenMsgCycleTime" BO_ 2348982944 20;
+BA_ "GenMsgSendType" BO_ 2348917664 0;
+BA_ "GenMsgCycleTime" BO_ 2348917664 20;
+BA_ "GenMsgSendType" BO_ 2566848720 0;
+BA_ "GenMsgCycleTime" BO_ 2566848720 100;
+BA_ "GenMsgSendType" BO_ 2348863498 0;
+BA_ "GenMsgCycleTime" BO_ 2348863498 100;
+BA_ "GenMsgSendType" BO_ 304 0;
+BA_ "GenMsgCycleTime" BO_ 304 50;
+BA_ "GenMsgSendType" BO_ 384 0;
+BA_ "GenMsgCycleTime" BO_ 384 50;
+BA_ "GenMsgSendType" BO_ 336 0;
+BA_ "GenMsgCycleTime" BO_ 336 100;
+BA_ "GenMsgSendType" BO_ 481 0;
+BA_ "GenMsgCycleTime" BO_ 481 100;
+BA_ "GenMsgSendType" BO_ 784 0;
+BA_ "GenMsgCycleTime" BO_ 784 100;
+BA_ "GenMsgSendType" BO_ 800 0;
+BA_ "GenMsgCycleTime" BO_ 800 100;
+BA_ "GenMsgSendType" BO_ 352 0;
+BA_ "GenMsgCycleTime" BO_ 352 100;
+BA_ "GenMsgSendType" BO_ 497 0;
+BA_ "GenMsgCycleTime" BO_ 497 100;
+VAL_ 529 Gear 0 "空挡；0x01前进挡；0x10倒车档；0x11驻车档 " ;
+VAL_ 529 VehicleStatus1 0 "正常；0x01一级报警；0x10二级报警；0x11三级报警 " ;
+VAL_ 529 VehicleStatus2 0 "正常；1急停状态 " ;
+VAL_ 529 FrontEleCtrlMalfunction 0 "正常1故障 " ;
+VAL_ 529 RearEleCtrlMalfunction 0 "正常1故障 " ;
+VAL_ 529 EBSMalfunctionStatus 0 "正常1故障 " ;
+VAL_ 529 EPBStatus 0 "驻车制动已缓解1驻车制动已施加2驻车制动故障 " ;
+VAL_ 529 BuzzerStatus 0 "关闭1打开 " ;
+VAL_ 529 BackLightStatus 0 "关闭1打开 " ;
+VAL_ 529 StopLightStatus 0 "关闭1打开 " ;
+VAL_ 529 HeartBeat 0 "关闭1打开 " ;
+VAL_ 530 B1_Errtx 0 "正常1故障 " ;
+VAL_ 530 B1_Power_Errtx 0 "正常1故障 " ;
+VAL_ 530 B1_Self_Testtx 0 "正常1故障 " ;
+VAL_ 530 B1_Valve_In_Errtx 0 "正常1故障 " ;
+VAL_ 530 B1_Valve_Out_Errtx 0 "正常1故障 " ;
+VAL_ 530 B1_Valve_Back_Errtx 0 "正常1故障 " ;
+VAL_ 530 B1_CAN 0 "正常1故障 " ;
+VAL_ 530 B1_Sensor 0 "正常1故障 " ;
+VAL_ 530 B1_Faulttx 0 "正常1故障 " ;
+VAL_ 530 OverSpeedShut 0 "正常1故障 " ;
+VAL_ 530 HighVoltShut 0 "正常1故障 " ;
+VAL_ 530 LowVoltShut 0 "正常1故障 " ;
+VAL_ 530 SpeedLossShut 0 "正常1故障 " ;
+VAL_ 530 OverclockShut 0 "正常1故障 " ;
+VAL_ 530 UnderfrequencyShut 0 "正常1故障 " ;
+VAL_ 530 OvercurrentShut 0 "正常1故障 " ;
+VAL_ 530 HighWaterTempShut 0 "正常1故障 " ;
+VAL_ 530 LowOilShut 0 "正常1故障 " ;
+VAL_ 530 ShutDownFailedWarning 0 "正常1故障 " ;
+VAL_ 530 AP_Fault 0 "正常1故障 " ;
+VAL_ 530 SA_Fault 0 "正常1故障 " ;
+VAL_ 530 FrequenceLossWarning 0 "正常1故障 " ;
+VAL_ 530 MCUCommunicationFail 0 "正常1故障 " ;
+VAL_ 530 EBSCommunicationFail 0 "正常1故障 " ;
+VAL_ 530 IGBT1OverTemperature 0 "正常1故障 " ;
+VAL_ 530 IGBT2OverTemperature 0 "正常1故障 " ;
+VAL_ 530 IGBT3OverTemperature 0 "正常1故障 " ;
+VAL_ 530 MotorOverTemperature 0 "正常1故障 " ;
+VAL_ 530 MotorParameterAbnormal 0 "正常1故障 " ;
+VAL_ 530 MotorUnderVolt 0 "正常1故障 " ;
+VAL_ 530 ASensor1UpAbnormal 0 "正常1故障 " ;
+VAL_ 530 ASensor1DownAbnormal 0 "正常1故障 " ;
+VAL_ 530 ASensor2UpAbnormal 0 "正常1故障 " ;
+VAL_ 530 ASensor2DownAbnormal 0 "正常1故障 " ;
+VAL_ 530 BattHighVoltWarning 0 "正常1故障 " ;
+VAL_ 530 BattLowVoltWarning 0 "正常1故障 " ;
+VAL_ 530 GeneratorLowOilWarning 0 "正常1故障 " ;
+VAL_ 530 GeneratorHighWaterTempWarn 0 "正常1故障 " ;
+VAL_ 530 GeneratorOvercurrentWarning 0 "正常1故障 " ;
+VAL_ 530 DCDCSystemAbnromal 0 "正常1故障 " ;
+VAL_ 530 ADExchangeAbnormal 0 "正常1故障 " ;
+VAL_ 530 IGBT1UpBridgeDriverProtection 0 "正常1故障 " ;
+VAL_ 530 IGBT1DownBridgeDriverProtection 0 "正常1故障 " ;
+VAL_ 530 IGBT2UpBridgeDriverProtection 0 "正常1故障 " ;
+VAL_ 530 IGBT2DownBridgeDriverProtection 0 "正常1故障 " ;
+VAL_ 530 IGBT3UpBridgeDriverProtection 0 "正常1故障 " ;
+VAL_ 530 IGBT3DownBridgeDriverProtection 0 "正常1故障 " ;
+VAL_ 530 MCUOverVoltProtection 0 "正常1故障 " ;
+VAL_ 530 RotaryTransformerFaultProtection 0 "正常1故障 " ;
+VAL_ 530 MotorOverSpeedProtection 0 "正常1故障 " ;
+VAL_ 530 UPhaseOvercurrentProtectiion 0 "正常1故障 " ;
+VAL_ 530 VPhaseOvercurrentProtectiion 0 "正常1故障 " ;
+VAL_ 530 WPhaseOvercurrentProtectiion 0 "正常1故障 " ;
+VAL_ 530 VCU_MalfunctionCode 0 "正常1故障 " ;
+VAL_ 531 FrontMotorTorque 0 " " ;
+VAL_ 531 RearMotorTorque 0 " " ;
+VAL_ 533 B1_Press_Currenttx 0 "0~1000，对应0~1000kPa " ;
+VAL_ 533 VCUStatus 0 " " 16 "底盘准备就绪0x011关机流程 " 256 "急停流程0x101故障流程 " ;
+VAL_ 533 VCUVolt 0 "V " ;
+VAL_ 533 WholeMototPower 0 "0~1500，对应0~150kW，精度0.1kW " ;
+VAL_ 273 EmergencyStop 0 "正常行驶1急停 " ;
+VAL_ 273 GeneratorControl 0 "关闭1启动 " ;
+VAL_ 273 BrakeEnable 0 "未使能1使能 " ;
+VAL_ 273 Gear 0 "空挡；0x01前进挡；0x10后退挡；0x11驻车挡 " ;
+VAL_ 273 TargetSpeed 0 "0～5000（表示0km/h～50km/h） " ;
+VAL_ 273 SteeringAngle 0 " " ;
+VAL_ 273 HeartBeat 0 " " ;
+VAL_ 2281742591 Motor1Enable 0 " " ;
+VAL_ 2281742591 Motor1Direction 0 " " ;
+VAL_ 2281742591 Motor2Enable 0 " " ;
+VAL_ 2281742591 Motor2Direction 0 " " ;
+VAL_ 2281742591 DCDCEnable 0 " " ;
+VAL_ 2348917152 Motor1Speed 0 "0～10000rpm " 0 "0bits " 0 " " ;
+VAL_ 2348917152 Current 0 "0～2000A， " 0 " " ;
+VAL_ 2348917152 Volt 0 "0～1500V， " 1 "V/bit " ;
+VAL_ 2348982688 IGBT1Temperature 0 "-15～215度，1度/bits，偏移量15bits " ;
+VAL_ 2348982688 IGBT2Temperature 0 "-15～215度，1度/bits，偏移量15bits " ;
+VAL_ 2348982688 IGBT3Temperature 0 "-15～215度，1度/bits，偏移量15bits " ;
+VAL_ 2348982688 Motor1Temperature 0 "-40～215度，1度/bits，偏移量40bits " ;
+VAL_ 2348917408 Motor2Speed 0 "0～10000rpm " 0 "0bits " 0 " " ;
+VAL_ 2348917408 Current 0 "0～2000A， " 0 " " ;
+VAL_ 2348917408 Volt 0 "0～1500V， " 1 "V/bit " ;
+VAL_ 2348982944 IGBT1Temperature 0 "-15～215度，1度/bits，偏移量15bits " ;
+VAL_ 2348982944 IGBT2Temperature 0 "-15～215度，1度/bits，偏移量15bits " ;
+VAL_ 2348982944 IGBT3Temperature 0 "-15～215度，1度/bits，偏移量15bits " ;
+VAL_ 2348982944 Motor2Temperature 0 "-40～215度，1度/bits，偏移量40bits " ;
+VAL_ 2348917664 LowVolt 0 "V " ;
+VAL_ 2348917664 DCDCStatus 0 "停止工作1开始工作 " ;
+VAL_ 2348917664 DCDCTemperature 0 "℃ " ;
+VAL_ 2566848720 VehicleSpeed 0 "偏移0 " ;
+VAL_ 2566848720 Brk_Appliedtx 0 "偏移0 " ;
+VAL_ 2566848720 EmergBraketx 0 " " ;
+VAL_ 2566848720 PB_Appliedtx 0 " " ;
+VAL_ 2566848720 PB_Releasedtx 0 " " ;
+VAL_ 2566848720 EBS_ok 0 " " ;
+VAL_ 2348863498 EBS_LifeSign 0 " " ;
+VAL_ 2348863498 EmergBraketx 0 " " ;
+VAL_ 2348863498 PB_Appliedtx 0 " " ;
+VAL_ 2348863498 PB_Releasedtx 0 " " ;
+VAL_ 2348863498 PB_Err 0 " " ;
+VAL_ 2348863498 PB_Applied 0 " " ;
+VAL_ 2348863498 PB_Release 0 " " ;
+VAL_ 2348863498 EBrake_Statustx 0 " " ;
+VAL_ 2348863498 EmergBraketxErr 0 " " ;
+VAL_ 2348863498 B1_Press_Currenttx 0 " " ;
+VAL_ 2348863498 B1_Press_Objecttx 0 " " ;
+VAL_ 2348863498 B1_Ctrl_Statustx 0 "stop（所有阀断电）1adjust（调节到目标气压）2back_value（备压阀通电）5set_std（设置传感器零点）6~255预留 " ;
+VAL_ 2348863498 B1_Power_Errtx 0 " " ;
+VAL_ 2348863498 B1_Self_Testtx 0 " " ;
+VAL_ 2348863498 B1_Valve_In_Errtx 0 " " ;
+VAL_ 2348863498 B1_Valve_Out_Errtx 0 " " ;
+VAL_ 2348863498 B1_Valve_Back_Errtx 0 " " ;
+VAL_ 2348863498 B1_CAN 0 " " ;
+VAL_ 2348863498 B1_Sensor 0 " " ;
+VAL_ 2348863498 B1_Faulttx 0 " " ;
+VAL_ 304 PWM_S1 0 " " ;
+VAL_ 304 PWM_S2 0 " " ;
+VAL_ 336 LeftSteerLightControl 0 "关；1开 " ;
+VAL_ 336 RightSteerLightControl 0 "关；1开 " ;
+VAL_ 336 BackupLightBuzzControl 0 "关；1开 " ;
+VAL_ 336 BrakeLight 0 "关；1开 " ;
+VAL_ 336 PreChargeOver 0 "预充未完成；1预充完成 " ;
+VAL_ 336 GeneratorStatus 0 "发电机关；1发电机开 " ;
+VAL_ 481 LeftSteerLightStatus 0 "关；1开 " ;
+VAL_ 481 RightSteerLightStatus 0 "关；1开 " ;
+VAL_ 481 BackupLightBuzzerStatus 0 "关；1开 " ;
+VAL_ 481 BrakeLightStatus 0 "关；1开 " ;
+VAL_ 784 Area1Ctrl 0 "红外关闭；1红外开启 " ;
+VAL_ 784 Area2Ctrl 0 "红外关闭；1红外开启 " ;
+VAL_ 784 Area3Ctrl 0 "红外关闭；1红外开启 " ;
+VAL_ 784 Area4Ctrl 0 "红外关闭；1红外开启 " ;
+VAL_ 784 Area1TargetTemperature 0 " " ;
+VAL_ 784 Area2TargetTemperature 0 " " ;
+VAL_ 784 Area3TargetTemperature 0 " " ;
+VAL_ 784 Area4TargetTemperature 0 " " ;
+VAL_ 784 HeartBeat 0 " " ;
+VAL_ 800 Area1CurrentTemperature 0 " " ;
+VAL_ 800 Area2CurrentTemperature 0 " " ;
+VAL_ 800 Area3CurrentTemperature 0 " " ;
+VAL_ 800 Area4CurrentTemperature 0 " " ;
+VAL_ 800 HeartBeat 0 " " ;
+VAL_ 800 Area1Status 0 "红外关闭；1红外开启 " ;
+VAL_ 800 Area2Status 0 "红外关闭；1红外开启 " ;
+VAL_ 800 Area3Status 0 "红外关闭；1红外开启 " ;
+VAL_ 800 Area4Status 0 "红外关闭；1红外开启 " ;
+VAL_ 352 Relay1Ctrl 0 "红外关闭；1红外开启 " ;
+VAL_ 352 Relay2Ctrl 0 "红外关闭；1红外开启 " ;
+VAL_ 352 Relay3Ctrl 0 "红外关闭；1红外开启 " ;
+VAL_ 352 Relay4Ctrl 0 "红外关闭；1红外开启 " ;
+VAL_ 352 HeartBeat 0 " " ;
+VAL_ 497 HeartBeat 0 " " ;
+VAL_ 497 Relay1Status 0 "红外关闭；1红外开启 " ;
+VAL_ 497 Relay2Status 0 "红外关闭；1红外开启 " ;
+VAL_ 497 Relay3Status 0 "红外关闭；1红外开启 " ;
+VAL_ 497 Relay4Status 0 "红外关闭；1红外开启 " ;
+

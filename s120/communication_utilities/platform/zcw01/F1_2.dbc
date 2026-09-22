@@ -1,0 +1,613 @@
+VERSION ""
+
+
+NS_ : 
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_:
+
+
+BO_ 3221225472 VECTOR__INDEPENDENT_SIG_MSG: 0 Vector__XXX
+ SG_ APU_ScaleSerialnumber : 0|8@1+ (1,0) [1|255] "" Vector__XXX
+ SG_ APU_Voltage : 0|16@1+ (1,0) [280|360] "" Vector__XXX
+ SG_ APU_DemPower : 0|8@1+ (0.1,0) [0|15] "" Vector__XXX
+ SG_ APU_Engine_off : 0|2@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ APU_Engine_Start : 0|2@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ APU_OilTemp : 0|8@1+ (1,-50) [-50|200] "" Vector__XXX
+ SG_ APU_Engine_Speed : 0|16@1+ (1,0) [0|3500] "" Vector__XXX
+ SG_ APU_Engine_Oilpressure : 0|8@1+ (4,0) [0|1000] "" Vector__XXX
+ SG_ APU_Engine_Error : 0|16@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ MotorR_SpdReq : 0|16@1+ (1,-15000) [-15000|50535] "" Vector__XXX
+ SG_ MotorL_SpdReq : 0|16@1+ (1,-15000) [-15000|50535] "" Vector__XXX
+ SG_ Steering_CurReq : 0|16@1+ (0.001,-30) [-30|35.535] "" Vector__XXX
+ SG_ Vehicle_SpdReq : 0|8@1+ (0.5,-60) [-60|67.5] "" Vector__XXX
+ SG_ Shift_Cmd : 0|2@1+ (1,0) [0|3] "" Vector__XXX
+ SG_ ACU_Status : 0|2@1+ (1,0) [0|3] "" Vector__XXX
+ SG_ ACU_Life : 0|4@1+ (1,0) [0|15] "" Vector__XXX
+ SG_ Switch4 : 0|2@1+ (1,0) [0|3] "" Vector__XXX
+ SG_ Switch3 : 0|2@1+ (1,0) [0|3] "" Vector__XXX
+ SG_ Switch2 : 0|2@1+ (1,0) [0|3] "" Vector__XXX
+ SG_ Switch1 : 0|2@1+ (1,0) [0|3] "" Vector__XXX
+ SG_ Software_Version : 0|24@1+ (1,0) [0|4294967295] "" Vector__XXX
+ SG_ GoRe_Status : 0|2@1+ (1,0) [0|3] "" Vector__XXX
+ SG_ Controler_Status : 0|4@1+ (1,0) [0|15] "" Vector__XXX
+ SG_ AD_Switch : 0|2@1+ (1,0) [0|3] "" Vector__XXX
+ SG_ OBC_SystemStatus : 0|4@1+ (1,0) [0|15] "" Vector__XXX
+ SG_ Pack_Voltage : 0|16@1+ (0.1,0) [0|6553.5] "" Vector__XXX
+
+BO_ 288 VCU_Remote: 8 Vector__XXX
+ SG_ VCU_Remote_Volt : 8|8@1+ (1,250) [0|0] "" Vector__XXX
+ SG_ VCU_Remote_Vehicle : 0|8@1+ (1,-100) [0|0] "" Vector__XXX
+ SG_ VCU_Remote_SOC : 24|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ VCU_Remote_Reserve : 48|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ VCU_Remote_Life : 56|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ VCU_Remote_FaultGrade : 32|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ VCU_Remote_FaultCode : 40|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ VCU_Remote_Current : 16|8@1+ (1,-50) [0|0] "" Vector__XXX
+
+BO_ 775 ECB5: 8 Vector__XXX
+ SG_ SPU_Horn : 56|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ SPU_Sound : 24|8@1+ (1,0) [0|0] "" Vector__XXX
+
+BO_ 2365522342 VCU_APU: 8 Vector__XXX
+ SG_ APU_Hot : 17|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ APU_Fan : 16|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ VCU_APU_Life : 56|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ VCU_APU_Power_Require : 8|8@1+ (1,0) [0|255] "kw" Vector__XXX
+ SG_ VCU_APU_Work_Mode : 0|2@1+ (1,0) [0|0] "" Vector__XXX
+
+BO_ 2499740407 APU2: 8 Vector__XXX
+ SG_ APU_PowerRequire : 48|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ APU_GenetatorOilFault : 61|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ APU_GenetatorTempFault : 62|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ APU_EngineCANFault : 59|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ APU_CANFault : 60|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ APU_ISG_CANFault : 58|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ APU_Voltage_24V : 32|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ APU_Mode : 40|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ APU_ISG_StateFault : 57|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ APU_ISGFault : 56|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ APU_ISG_Current : 16|16@1+ (1,-1000) [-1000|1000] "" Vector__XXX
+ SG_ APU_ISG_Voltage : 0|16@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ APU_Errorlevel : 41|2@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ APU_Condition : 43|3@1+ (1,0) [0|0] "" Vector__XXX
+
+BO_ 2499740151 APU1: 8 Vector__XXX
+ SG_ APU_Life : 56|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ APU_ISG_Temperature : 40|8@1+ (1,-40) [-40|210] "" Vector__XXX
+ SG_ APU_ISG_ControllerTemperature : 48|8@1+ (1,-40) [-40|210] "" Vector__XXX
+ SG_ APU_ICE_OilPressure : 32|8@1+ (4,0) [0|1000] "" Vector__XXX
+ SG_ APU_ICE_OilVolume : 16|8@1+ (0.1,0) [0|25] "" Vector__XXX
+ SG_ APU_ICE_WaterTemperature : 24|8@1+ (1,-40) [-40|210] "" Vector__XXX
+ SG_ APU_ICE_Speed : 0|16@1+ (0.125,0) [0|0] "" Vector__XXX
+
+BO_ 1028 VCU_Status5: 8 Vector__XXX
+ SG_ Software_Version : 40|24@1+ (1,0) [0|4294967295] "" Vector__XXX
+ SG_ SingleMile : 0|16@1+ (0.001,0) [0|65.535] "" Vector__XXX
+ SG_ TotalMile : 16|24@1+ (0.001,0) [0|16777.215] "" Vector__XXX
+
+BO_ 1027 VCU_Status4: 8 Vector__XXX
+ SG_ SteeringCurve_Demand : 16|16@1+ (0.01,-30) [-30|625.35] "" Vector__XXX
+ SG_ SteeringCurve_Act : 48|16@1+ (0.01,-30) [-30|625.35] "" Vector__XXX
+ SG_ VehicleSpeed_Act : 32|16@1+ (0.01,-60) [-60|595.35] "" Vector__XXX
+ SG_ VehicleSpeed_Demand : 0|16@1+ (0.01,-60) [-60|595.35] "" Vector__XXX
+
+BO_ 1026 VCU_Status3: 7 Vector__XXX
+ SG_ Sub_Mode : 12|4@1+ (1,0) [0|15] "" Vector__XXX
+
+BO_ 1025 VCU_Status2: 8 Vector__XXX
+ SG_ MCUDet : 40|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ MCUbrake : 32|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ Drive_Allowed : 24|2@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ Sub_Mode : 20|4@1+ (1,0) [0|15] "" Vector__XXX
+ SG_ CANET_Error : 14|2@1+ (1,0) [0|15] "" Vector__XXX
+ SG_ Remote_Error : 12|2@1+ (1,0) [0|127.5] "" Vector__XXX
+ SG_ MCU_ErrorLevel : 10|2@1+ (1,0) [0|4553.5] "" Vector__XXX
+ SG_ ECB_Error : 8|2@1+ (1,0) [0|3] "" Vector__XXX
+ SG_ DCDC_Error : 6|2@1+ (1,0) [0|15] "" Vector__XXX
+ SG_ Brakes_Error : 4|2@1+ (1,0) [0|3] "" Vector__XXX
+ SG_ BMS_ErrorLevel : 2|2@1+ (1,0) [0|15] "" Vector__XXX
+ SG_ APU_Error : 0|2@1+ (1,0) [0|15] "" Vector__XXX
+
+BO_ 1024 VCU_Status1: 8 Vector__XXX
+ SG_ Vehicle_Speed : 16|8@1+ (1,-30) [-30|225] "" Vector__XXX
+ SG_ Vehicle_Error : 8|4@1+ (1,0) [0|15] "" Vector__XXX
+ SG_ VCU_Mode : 12|4@1+ (1,0) [0|15] "" Vector__XXX
+ SG_ VCU_Life : 0|4@1+ (1,0) [0|15] "" Vector__XXX
+ SG_ Controler_Status : 24|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ Shift_Status : 6|2@1+ (1,0) [0|3] "" Vector__XXX
+ SG_ Motor_Speed_R : 48|16@1+ (1,-15000) [-15000|50535] "" Vector__XXX
+ SG_ Motor_Speed_L : 32|16@1+ (1,-15000) [-15000|50535] "" Vector__XXX
+ SG_ Key_Status : 4|2@1+ (1,0) [0|3] "" Vector__XXX
+
+BO_ 514 VCU_ECB: 8 Vector__XXX
+ SG_ VCU_SPU_BrakeController : 46|2@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ VCU_SPU_Horn : 44|2@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ VCU_SPU_WarningLamp_Yellow : 52|2@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ VCU_SPU_WarningLamp_Red : 54|2@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ VCU_SPU_WarningLamp_Blue : 50|2@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ VCU_SPU_ProtectionShield : 56|2@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ VCU_SPU_PowerUnit : 62|2@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ VCU_SPU_Lidar : 60|2@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ VCU_SPU_FaultReset : 40|2@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ VCU_SPU_Camera : 58|2@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ VCU_SPU_12V_CompositePMU : 48|2@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ VCU_SPU_MotorPump : 36|2@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ VCU_SPU_MotorFan : 34|2@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ VCU_SPU_MCU : 32|2@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ VCU_SPU_Sound : 42|2@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ VCU_SPU_RemoteVideoUnit : 20|2@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ VCU_SPU_RemoteReception : 30|2@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ VCU_SPU_RadioStation : 28|2@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ VCU_SPU_NetworkSwitch : 22|2@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ VCU_SPU_NavigationComputer : 24|2@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ VCU_SPU_IMU : 16|2@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ VCU_SPU_Encoder : 26|2@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ VCU_SPU_BrakePump : 18|2@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ VCU_SPU_TaskLoad : 8|2@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ VCU_SPU_InformationRecording : 2|2@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ VCU_SPU_Headlamp_Weak : 4|2@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ VCU_SPU_Headlamp_Strong : 6|2@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ VCU_SPU_TurnLamp_Right : 12|2@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ VCU_SPU_TurnLamp_Left : 14|2@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ VCU_SPU_BrakeLight : 0|2@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ VCU_SPU_BackupLight : 10|2@1+ (1,0) [0|0] "" Vector__XXX
+
+BO_ 787 VCU_DCDC2: 8 Vector__XXX
+ SG_ VCU_DCDC_Switch2 : 48|1@1+ (1,0) [0|0] "" Vector__XXX
+
+BO_ 786 VCU_DCDC1: 8 Vector__XXX
+ SG_ VCU_DCDC_Switch1 : 48|1@1+ (1,0) [0|0] "" Vector__XXX
+
+BO_ 774 ECB4: 8 Vector__XXX
+ SG_ SPU_WarningLamp_Yellow : 8|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ SPU_WarningLamp_Red : 0|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ SPU_WarningLamp_Blue : 16|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ SPU_PowerUnit : 32|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ SPU_Lidar : 40|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ SPU_CardTemp : 56|8@1+ (1,-50) [0|0] "" Vector__XXX
+ SG_ SPU_Camera : 48|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ SPU_12V_CompositePMU : 24|8@1+ (1,0) [0|0] "" Vector__XXX
+
+BO_ 773 ECB3: 8 Vector__XXX
+ SG_ SPU_Life : 56|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ SPU_Vehicle_Estop : 48|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ SPU_MotorPump : 8|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ SPU_MotorFan : 16|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ SPU_InputVolt : 32|16@1+ (0.1,0) [0|0] "v" Vector__XXX
+ SG_ SPU_HighVolt_PowerOn : 55|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ SPU_MCU : 24|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ SPU_ChassisControlUnit : 0|8@1+ (1,0) [0|0] "" Vector__XXX
+
+BO_ 772 ECB2: 8 Vector__XXX
+ SG_ SPU_RemoteVideoUnit : 8|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ SPU_RemoteReception : 32|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ SPU_RadioStation : 40|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ SPU_NetworkSwitch : 0|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ SPU_NavigationComputer : 56|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ SPU_IMU : 24|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ SPU_Encoder : 48|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ SPU_BMS : 16|8@1+ (1,0) [0|0] "" Vector__XXX
+
+BO_ 771 ECB1: 8 Vector__XXX
+ SG_ SPU_TaskLoad : 56|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ SPU_InformationRecording : 16|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ SPU_Headlamp_Weak : 8|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ SPU_Headlamp_Strong : 0|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ SPU_TurnLamp_Right : 40|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ SPU_TurnLamp_Left : 32|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ SPU_BrakeLight : 24|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ SPU_BackupLight : 48|8@1+ (1,0) [0|0] "" Vector__XXX
+
+BO_ 790 DCDC3: 8 Vector__XXX
+ SG_ DCDC_Waring_Shutdown2 : 54|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ DCDC_SwitchState : 56|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ DCDC_SwitchResponse2 : 61|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ DCDC_Mode2 : 59|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ DCDC_AutoControl_Response2 : 60|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ DCDC_12VBranch4State : 63|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ DCDC_12VBranch3State : 62|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ DCDC_12VBranch2State : 58|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ DCDC_12VBranch1State : 57|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ DCDC_Warning_OverTemp2 : 53|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ DCDC_Warning_OutputOverVolgate2 : 50|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ DCDC_Warning_OutputOverCurrent2 : 52|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ DCDC_Warning_OutputLow_Voltage2 : 51|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ DCDC_Warning_InputLowVoltage2 : 49|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ DCDC_Warning_InputOverVolgate2 : 48|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ DCDC_Input_Voltage2 : 0|16@1+ (0.1,0) [0|0] "" Vector__XXX
+ SG_ DCDC_Output_Current2 : 32|16@1+ (0.1,0) [0|0] "" Vector__XXX
+ SG_ DCDC_Output_Voltage2 : 16|16@1+ (0.01,0) [0|0] "" Vector__XXX
+
+BO_ 789 DCDC2: 8 Vector__XXX
+ SG_ DCDC_FanSwitch_Response : 39|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ DCDC_PowerUnit2Output_Current : 16|16@1+ (0.1,0) [0|0] "" Vector__XXX
+ SG_ DCDC_PowUnit2_Waring_Shutdown : 46|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ DCDC_PowUnit2_Waring_OverTemp : 45|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ DCDC_PowUnit2_Waring_OutOverVol : 42|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ DCDC_PowUnit2_Waring_OutOverCur : 44|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ DCDC_PowUnit2_Waring_OutLowVol : 43|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ DCDC_PowUnit2_Waring_InpLowVol : 41|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ DCDC_PowUnit2_Warning_InpOverVol : 40|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ DCDC_PowerUnit1Output_Current : 0|16@1+ (0.1,0) [0|0] "" Vector__XXX
+ SG_ DCDC_PowUnit1_Waring_Shutdown : 38|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ DCDC_PowUnit1_Waring_OverTemp : 37|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ DCDC_PowUnit1_Waring_OutOverVol : 34|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ DCDC_PowUnit1_Waring_OutOverCur : 36|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ DCDC_PowUnit1_Waring_OutLowVol : 35|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ DCDC_PowUnit1_Waring_InpLowVol : 33|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ DCDC_PowUnit1_Warning_InpOverVol : 32|1@1+ (1,0) [0|0] "" Vector__XXX
+
+BO_ 788 DCDC1: 8 Vector__XXX
+ SG_ DCDC_Waring_Shutdown1 : 54|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ DCDC_PowerUnit2SwitcheState : 58|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ DCDC_PowerUnit1SwitcheState : 57|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ DCDC_28VSwitchState : 56|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ DCDC_12VSwitchState : 55|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ DCDC_Warning_OverTemp1 : 53|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ DCDC_Warning_OutputOverVolgate1 : 50|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ DCDC_Warning_OutputOverCurrent1 : 52|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ DCDC_Warning_OutputLowVoltage1 : 51|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ DCDC_Warning_InputLowVoltage1 : 49|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ DCDC_Warning_InputOverVolgate1 : 48|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ DCDC_SwitchResponse1 : 61|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ DCDC_Output_Voltage1 : 16|16@1+ (0.01,0) [0|0] "" Vector__XXX
+ SG_ DCDC_Output_Current1 : 32|16@1+ (0.1,0) [0|0] "" Vector__XXX
+ SG_ DCDC_Mode1 : 59|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ DCDC_Input_Voltage1 : 0|16@1+ (0.1,0) [0|0] "" Vector__XXX
+ SG_ DCDC_AutoControl_Response1 : 60|1@1+ (1,0) [0|0] "" Vector__XXX
+
+BO_ 2364545539 VCU_BMS: 8 Vector__XXX
+ SG_ VCU_BMS_HighVoltagePower : 2|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ VCU_BMS_Error : 0|2@1+ (1,0) [0|0] "" Vector__XXX
+
+BO_ 257 Remote: 8 Vector__XXX
+ SG_ Remote_DPXS : 48|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ Remote_CableLink : 10|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ Remote_Spare2 : 8|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ Remote_Spare1 : 9|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ Remote_WirelessLink : 11|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ Remote_Gear : 1|3@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ Remote_OutlineLamp : 13|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ Remote_Horn : 0|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ Remote_Estop : 7|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ Remote_Control_authority : 6|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ Remote_Power : 4|2@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ Remote_Headlamp : 14|2@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ Remote_Throttle : 16|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ Remote_TurnRight : 40|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ Remote_Life : 56|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ Remote_TurnLeft : 32|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ Remote_BrakeControl : 24|8@1+ (1,0) [0|0] "" Vector__XXX
+
+BO_ 769 Brake: 8 Vector__XXX
+ SG_ Brakes_State : 0|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ Brakes_PumpErr : 2|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ Brakes_PumpControl : 1|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ Brakes_FrontBrakePressure : 24|8@1+ (0.1,0) [0|0] "" Vector__XXX
+ SG_ Brakes_Percentage : 8|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ Brakes_Life : 56|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ Brakes_FrontBrakeSensor : 5|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ Brakes_FrontAccumulatorSensor : 4|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ Brakes_FrontAccumulatorPressure : 16|8@1+ (0.1,0) [0|0] "" Vector__XXX
+
+BO_ 513 VCU_Brake: 8 Vector__XXX
+ SG_ VCU_Brakes_Percentage : 8|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ VCU_Brakes_ParkingCommand : 0|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ VCU_Brakes_Life : 56|8@1+ (1,0) [0|0] "" Vector__XXX
+
+BO_ 2349072880 MCU4: 8 Vector__XXX
+ SG_ M2TqLimit : 32|16@1+ (0.125,0) [0|185] "" Vector__XXX
+ SG_ M2Temp : 0|8@1+ (1,-50) [-50|200] "" Vector__XXX
+ SG_ M2IGBTTemp : 8|8@1+ (1,-50) [-50|200] "" Vector__XXX
+ SG_ M2FaultGrade : 48|4@1+ (1,0) [0|3] "" Vector__XXX
+ SG_ M2FaultCode : 52|12@1+ (1,0) [0|4095] "" Vector__XXX
+ SG_ M2DeltaAngle : 16|16@1+ (0.25,-7200) [-7200|9183.75] "" Vector__XXX
+
+BO_ 2349007344 MCU3: 8 Vector__XXX
+ SG_ M2Torque : 0|12@1+ (0.25,-300) [-300|723.75] "" Vector__XXX
+ SG_ M2State : 28|2@1+ (1,0) [0|3] "" Vector__XXX
+ SG_ M2Speed : 32|16@1+ (5,-10000) [-10000|7500] "" Vector__XXX
+ SG_ M2InputVolt : 48|12@1+ (0.25,0) [0|800] "" Vector__XXX
+ SG_ M2HeratBeat : 24|4@1+ (1,0) [0|15] "" Vector__XXX
+ SG_ M2Direction : 30|2@1+ (1,0) [0|2] "" Vector__XXX
+ SG_ M2Current : 12|12@1+ (0.5,-600) [-600|1447.5] "" Vector__XXX
+
+BO_ 2348941808 MCU2: 8 Vector__XXX
+ SG_ M1TqLimit : 32|16@1+ (0.125,0) [0|185] "" Vector__XXX
+ SG_ M1Temp : 0|8@1+ (1,-50) [-50|200] "" Vector__XXX
+ SG_ M1IGBTTemp : 8|8@1+ (1,-50) [-50|205] "" Vector__XXX
+ SG_ M1FaultGrade : 48|4@1+ (1,0) [0|3] "" Vector__XXX
+ SG_ M1FaultCode : 52|12@1+ (1,0) [0|4095] "" Vector__XXX
+ SG_ M1DeltaAngle : 16|16@1+ (0.25,-7200) [-7200|9183.75] "" Vector__XXX
+
+BO_ 2348876272 MCU1: 8 Vector__XXX
+ SG_ M1Torque : 0|12@1+ (0.25,-300) [-300|723.75] "" Vector__XXX
+ SG_ M1State : 28|2@1+ (1,0) [0|3] "" Vector__XXX
+ SG_ M1Speed : 32|16@1+ (5,-10000) [-10000|7500] "" Vector__XXX
+ SG_ M1InputVolt : 48|12@1+ (0.25,0) [0|800] "" Vector__XXX
+ SG_ M1HeartBeat : 24|4@1+ (1,0) [0|15] "" Vector__XXX
+ SG_ M1Direction : 30|2@1+ (1,0) [0|2] "" Vector__XXX
+ SG_ M1Current : 12|12@1+ (0.5,-600) [-600|1447.5] "" Vector__XXX
+
+BO_ 2348937217 VCU_MCU: 8 Vector__XXX
+ SG_ M2SpeedSet : 36|12@1+ (5,-5000) [-5000|15475] "" Vector__XXX
+ SG_ M2SpeedLimit : 48|12@1+ (5,0) [0|5000] "" Vector__XXX
+ SG_ M2Mode : 32|2@1+ (1,0) [0|3] "" Vector__XXX
+ SG_ M2Enable : 30|2@1+ (1,0) [0|3] "" Vector__XXX
+ SG_ M2Drive : 34|2@1+ (1,0) [0|3] "" Vector__XXX
+ SG_ M1SpeedSet : 6|12@1+ (5,-5000) [-5000|15475] "" Vector__XXX
+ SG_ M1SpeedLimit : 18|12@1+ (5,0) [0|5000] "" Vector__XXX
+ SG_ M1Mode : 2|2@1+ (1,0) [0|3] "" Vector__XXX
+ SG_ MCU1HeartBeat : 60|4@1+ (1,0) [0|15] "" Vector__XXX
+ SG_ M1Enable : 0|2@1+ (1,0) [0|3] "" Vector__XXX
+ SG_ M1Drive : 4|2@1+ (1,0) [0|3] "" Vector__XXX
+
+BO_ 2365486836 BMS3: 8 Vector__XXX
+ SG_ BMS_VoltageLow : 10|2@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ BMS_VoltageHigh : 8|2@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ BMS_CellVoltageLow : 14|2@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ BMS_CellVoltageHigh : 12|2@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ BMS_TempHigh : 16|2@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ BMS_TempLow : 18|2@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ BMS_precharge_state : 7|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ BMS_counter3 : 56|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ BMS_quickChargeRelayState : 3|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ BMS_workmode : 0|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ BMS_warming_relay_status : 5|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ BMS_DCDC_Relay_Status : 4|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ BMS_Main_Relay_Status : 2|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ BMS_PreChg_Relay_Status : 1|1@1+ (1,0) [0|0] "" Vector__XXX
+
+BO_ 2365482740 BMS2: 8 Vector__XXX
+ SG_ BMS_LowestCellVoltage : 0|16@1+ (0.001,0) [0|0] "V" Vector__XXX
+ SG_ BMS_HigestCellVoltage : 16|16@1+ (0.001,0) [0|0] "V" Vector__XXX
+ SG_ BMS_counter2 : 56|8@1+ (1,0) [0|0] "" Vector__XXX
+
+BO_ 2365477108 BMS1: 8 Vector__XXX
+ SG_ BMS_Voltage : 0|16@1+ (0.01,0) [0|0] "" Vector__XXX
+ SG_ BMS_Current : 16|16@1+ (0.01,-300) [0|0] "" Vector__XXX
+ SG_ BMS_LowestTemp : 48|8@1+ (1,-50) [0|0] "" Vector__XXX
+ SG_ BMS_HighestTemp : 40|8@1+ (1,-50) [0|0] "" Vector__XXX
+ SG_ BMS_counter1 : 56|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ BMS_SOC : 32|8@1+ (0.4,0) [0|0] "" Vector__XXX
+
+BO_ 554 VCU_OCU_CANET11: 8 Vector__XXX
+ SG_ VCU_CANET_Status2 : 0|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ VCU_CANET_Life10 : 56|8@1+ (1,0) [0|0] "" Vector__XXX
+
+BO_ 553 VCU_OCU_CANET10: 8 Vector__XXX
+ SG_ VCU_CANET_Life9 : 56|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ VCU_CANET_Status1 : 48|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ VCU_CANET_InputVoltage : 0|16@1+ (0.1,0) [0|0] "" Vector__XXX
+ SG_ VCU_CANET_DCDCOutputVoltage : 16|16@1+ (0.01,0) [0|0] "" Vector__XXX
+ SG_ VCU_CANET_DCDCOutputCurrent : 32|16@1+ (0.1,0) [0|0] "" Vector__XXX
+
+BO_ 552 VCU_OCU_CANET9: 8 Vector__XXX
+ SG_ VCU_CANET_Life8 : 56|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ VCU_CANET_AccumulatorSensor : 44|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ VCU_CANET_BrakeSensor : 45|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ VCU_CANET_BrakePressure : 32|8@1+ (0.1,0) [0|0] "" Vector__XXX
+ SG_ VCU_CANET_AccumulatorPressure : 24|8@1+ (0.1,0) [0|0] "" Vector__XXX
+ SG_ VCU_CANET_BrakeFeedback : 16|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ VCU_CANET_MotorTem : 8|8@1+ (1,-50) [0|0] "" Vector__XXX
+ SG_ VCU_CANET_MotorControllerTem : 0|8@1+ (1,-50) [0|0] "" Vector__XXX
+
+BO_ 551 VCU_OCU_CANET8: 8 Vector__XXX
+ SG_ VCU_CANET_Life7 : 56|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ VCU_CANET_M2Tor : 24|8@1+ (1,-125) [0|0] "" Vector__XXX
+ SG_ VCU_CANET_M1Tor : 16|8@1+ (1,-125) [0|0] "" Vector__XXX
+ SG_ VCU_CANET_MCU2Cur : 8|8@1+ (1,-125) [0|0] "" Vector__XXX
+ SG_ VCU_CANET_M1RotationError : 54|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ VCU_CANET_M1VoltageOvervoltage : 53|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ VCU_CANET_M1CurrentOvercurrent : 52|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ VCU_CANET_M1MotorSpeedlimits : 51|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ VCU_CANET_M1CanTimeout : 50|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ VCU_CANET_M1VoltageLow : 49|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ VCU_CANET_M1OverTemperature : 48|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ VCU_CANET_MCU1Cur : 0|8@1+ (1,-125) [0|0] "" Vector__XXX
+
+BO_ 550 VCU_OCU_CANET7: 8 Vector__XXX
+ SG_ VCU_CANET_M5MotorStateCurrent : 48|8@1+ (1,-125) [0|0] "" Vector__XXX
+ SG_ VCU_CANET_M4MotorStateCurrent : 40|8@1+ (1,-125) [0|0] "" Vector__XXX
+ SG_ VCU_CANET_M3MotorStateCurrent : 32|8@1+ (1,-125) [0|0] "" Vector__XXX
+ SG_ VCU_CANET_M2MotorStateCurrent : 24|8@1+ (1,-125) [0|0] "" Vector__XXX
+ SG_ VCU_CANET_M1MotorStateCurrent : 16|8@1+ (1,-125) [0|0] "" Vector__XXX
+ SG_ VCU_CANET_M6MotorStateSpeed : 0|16@1- (3,0) [0|0] "" Vector__XXX
+ SG_ VCU_CANET_Life6 : 56|8@1+ (1,0) [0|0] "" Vector__XXX
+
+BO_ 549 VCU_OCU_CANET6: 8 Vector__XXX
+ SG_ VCU_CANET_Life5 : 56|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ VCU_CANET_M4MotorStateSpeed : 16|16@1- (3,0) [0|0] "" Vector__XXX
+ SG_ VCU_CANET_M3MotorStateSpeed : 0|16@1- (3,0) [0|0] "" Vector__XXX
+ SG_ VCU_CANET_M5MotorStateSpeed : 32|16@1- (3,0) [0|0] "" Vector__XXX
+
+BO_ 528 VCU_CANET1_ZZJS: 8 Vector__XXX
+ SG_ VCU_CANET_Life11 : 56|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ VCU_CANET_CurrentCurvature : 24|16@1- (0.0001,0) [0|0] "" Vector__XXX
+ SG_ VCU_CANET_CurrentSpeed : 8|16@1- (0.1,0) [0|0] "" Vector__XXX
+
+BO_ 275 ZZJS_CANET1_VCU: 8 Vector__XXX
+ SG_ CANET_Life3 : 56|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ CANET1_ExpectedCurvature : 24|16@1- (0.0001,0) [0|0] "" Vector__XXX
+ SG_ CANET1_ExpectedSpeed : 8|16@1- (0.01,0) [0|0] "" Vector__XXX
+
+BO_ 548 VCU_OCU_CANET5: 8 Vector__XXX
+ SG_ VCU_CANET_Life4 : 56|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ VCU_CANET_EngineOilPreFailure : 14|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ VCU_CANET_EngineTemperatureFai : 13|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ VCU_CANET_APUCommunicationFail : 12|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ VCU_CANET_EngineCommunicationFai : 11|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ VCU_CANET_GenCommunicationFai : 10|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ VCU_CANET_GeneratorStateFailure : 9|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ VCU_CANET_GeneratorFailure : 8|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ VCU_CANET_APUCondition : 3|3@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ VCU_CANET_APUFaultLevel : 1|2@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ VCU_CANET_HybridMode : 0|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ VCU_CANET_M2MotorStateSpeed : 32|16@1- (3,0) [0|0] "" Vector__XXX
+ SG_ VCU_CANET_M1MotorStateSpeed : 16|16@1- (3,0) [0|0] "" Vector__XXX
+
+BO_ 547 VCU_OCU_CANET4: 8 Vector__XXX
+ SG_ VCU_CANET_Life3 : 56|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ VCU_CANET_PrechargeStatus : 7|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ VCU_CANET_TotalRelayStatus : 2|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ VCU_CANET_HeatingRelayStatus : 5|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ VCU_CANET_DCDCRelayStatus : 4|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ VCU_CANET_FastRelayStatus : 3|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ VCU_CANET_PrechargeRelayStatus : 1|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ VCU_CANET_BatteryWorkingMode : 0|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ VCU_CANET_GeneratorDCvoltage : 48|8@1+ (2,0) [0|0] "" Vector__XXX
+ SG_ VCU_CANET_GeneratorTem : 40|8@1+ (1,-50) [0|0] "" Vector__XXX
+ SG_ VCU_CANET_GeneratorControllerTem : 32|8@1+ (1,-50) [0|0] "" Vector__XXX
+ SG_ VCU_CANET_EngineWaterTem : 24|8@1+ (1,-50) [0|0] "" Vector__XXX
+ SG_ VCU_CANET_MinimumTemLow : 18|2@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ VCU_CANET_HighestTemHigh : 16|2@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ VCU_CANET_CellVolOverdischarge : 14|2@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ VCU_CANET_CellVoltageOvercharge : 12|2@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ VCU_CANET_VoltageOverdischarge : 10|2@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ VCU_CANET_VoltageOvercharge : 8|2@1+ (1,0) [0|0] "" Vector__XXX
+
+BO_ 546 VCU_OCU_CANET3: 8 Vector__XXX
+ SG_ VCU_CANET_Life2 : 56|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ VCU_CANET_BatteryTemperature : 48|8@1+ (1,-50) [0|0] "" Vector__XXX
+ SG_ VCU_CANET_HighestCellPressure : 40|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ VCU_CANET_MinimumCellVoltage : 32|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ VCU_CANET_DrivenDistance : 16|16@1+ (0.1,0) [0|0] "" Vector__XXX
+ SG_ VCU_CANET_ThrottleBrakeControl : 8|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ VCU_CANET_DirectionControl : 0|8@1- (1,0) [0|0] "" Vector__XXX
+
+BO_ 545 VCU_OCU_CANET2: 8 Vector__XXX
+ SG_ VCU_CANET_EPB : 47|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ VCU_CANET_MCU_Mode : 31|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ VCU_CANET_Life1 : 56|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ VCU_CANET_Powermodel : 18|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ VCU_CANET_Ele : 46|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ VCU_CANET_Net : 45|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ VCU_CANET_Motor : 44|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ VCU_CANET_Brake : 43|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ VCU_CANET_APU : 42|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ VCU_CANET_BMS : 41|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ VCU_CANET_CAN : 40|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ VCU_CANET_ChassisStatusLevel : 32|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ VCU_CANET_Video : 30|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ VCU_CANET_LndividualSoldier : 29|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ VCU_CANET_Loudspeaker : 28|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ VCU_CANET_Horn : 27|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ VCU_CANET_TwoflashLamp : 26|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ VCU_CANET_Headlamp_Near : 25|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ VCU_CANET_Headlamp_Far : 24|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ VCU_CANET_GPS : 23|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ VCU_CANET_Camera : 22|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ VCU_CANET_Radar : 21|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ VCU_CANET_AutonomousComputer : 20|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ VCU_CANET_WeaponSystem : 19|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ VCU_CANET_Driver : 17|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ VCU_CANET_HighVoltageState : 16|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ VCU_CANET_EngineSpeed : 8|8@1+ (20,0) [0|0] "" Vector__XXX
+ SG_ VCU_CANET_GeneratorCurrent : 0|8@1+ (1,-100) [0|0] "" Vector__XXX
+
+BO_ 544 VCU_OCU_CANET1: 8 Vector__XXX
+ SG_ VCU_CANET_BatteryCurrent : 48|16@1- (1,0) [0|0] "" Vector__XXX
+ SG_ VCU_CANET_OilQuantity : 40|8@1+ (0.1,0) [0|0] "" Vector__XXX
+ SG_ VCU_CANET_SOC : 32|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ VCU_CANET_Voltage : 24|8@1+ (1,150) [0|0] "" Vector__XXX
+ SG_ VCU_CANET_Speed : 8|16@1- (0.1,0) [0|0] "" Vector__XXX
+ SG_ VCU_CANET_DrivingMode : 5|3@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ VCU_CANET_EStop : 4|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ VCU_CANET_Gear : 1|3@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ VCU_CANET_Parking : 0|1@1+ (1,0) [0|0] "" Vector__XXX
+
+BO_ 273 OCU_CANET2_VCU: 8 Vector__XXX
+ SG_ CENT_Reserve2 : 31|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ CENT_Reserve1 : 30|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ CANET_LightControl : 13|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ CANET_EBControl : 14|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ CANET_Acceptchassisinformation : 12|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ CANET_MCU_Mode : 7|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ CANET_Life2 : 56|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ CANET_BatterytendchargeEnable : 29|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ CANET_Power2SwitchControl : 28|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ CANET_Power1SwitchControl : 27|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ CANET_DCDC_ControlMode : 26|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ CANET_ProtectiveShield : 25|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ CANET_FaultReset : 24|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ CANET_DataDestruction : 16|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ CANET_Horn : 11|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ CANET_TwoflashLamp : 10|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ CANET_Headlamp_Near : 9|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ CANET_Headlamp_Far : 8|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ CANET_Video : 6|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ CANET_LndividualSoldier : 5|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ CANET_Loudspeaker : 4|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ CANET_Power_GPS : 3|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ CANET_Power_Lidar : 1|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ CANET_AutonomousComputerEnable : 0|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ CANET_Power_Camera : 2|1@1+ (1,0) [0|0] "" Vector__XXX
+
+BO_ 272 OCU_CANET1_VCU: 8 Vector__XXX
+ SG_ CANET_WeaponSystemEnable : 55|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ CANET_PowerModuleEnable : 54|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ CANET_DriveEnable : 53|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ CANET_Enable : 52|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ CANET_Parking : 50|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ CANET_EStop : 49|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ CANET_Life1 : 56|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ CANET_BatteryControl : 48|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ CANET_Gear : 40|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ CANET_RockerVerticalDirectio : 32|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ CANET_RockerHorizontal : 24|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ CANET_SpeedLimit : 16|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ CANET_ControlModeSwitching : 8|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ CANET_PowerControl : 0|8@1+ (1,0) [0|0] "" Vector__XXX
+
+
+
+EV_ M2TorqueSet: 0 [0|0] "" 0 1 DUMMY_NODE_VECTOR0 Vector__XXX;
+
+EV_ M1TorqueSet: 0 [0|0] "" 0 2 DUMMY_NODE_VECTOR0 Vector__XXX;
+
+CM_ BO_ 3221225472 "This is a message for not used signals, created by Vector CANdb++ DBC OLE DB Provider.";
+BA_DEF_  "BusType" STRING ;
+BA_DEF_ BU_  "NodeLayerModules" STRING ;
+BA_DEF_ BU_  "ECU" STRING ;
+BA_DEF_ BU_  "CANoeJitterMax" INT 0 0;
+BA_DEF_ BU_  "CANoeJitterMin" INT 0 0;
+BA_DEF_ BU_  "CANoeDrift" INT 0 0;
+BA_DEF_ BU_  "CANoeStartDelay" INT 0 0;
+BA_DEF_DEF_  "BusType" "";
+BA_DEF_DEF_  "NodeLayerModules" "";
+BA_DEF_DEF_  "ECU" "";
+BA_DEF_DEF_  "CANoeJitterMax" 0;
+BA_DEF_DEF_  "CANoeJitterMin" 0;
+BA_DEF_DEF_  "CANoeDrift" 0;
+BA_DEF_DEF_  "CANoeStartDelay" 0;
+

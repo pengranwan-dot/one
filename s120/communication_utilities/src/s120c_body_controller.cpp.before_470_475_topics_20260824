@@ -1,0 +1,437 @@
+#include <algorithm>
+#include <array>
+#include <atomic>
+#include <chrono>
+#include <cmath>
+#include <cstdint>
+#include <cstring>
+#include <functional>
+#include <iomanip>
+#include <iostream>
+#include <linux/can.h>
+#include <linux/can/raw.h>
+#include <mutex>
+#include <net/if.h>
+#include <string>
+#include <sys/ioctl.h>
+#include <sys/socket.h>
+#include <thread>
+#include <unistd.h>
+
+#include "autonomous_config.hpp"
+#include "config.hpp"
+#include "mw_api.hpp"
+#include "ucan_dbc_v3_21.h"
+
+namespace {
+
+constexpr uint32_t kVehicleStateId = 0x240;
+constexpr uint32_t kBodyCommandId = 0x115;
+constexpr uint32_t kUpperCommandId = 0x158;
+constexpr int64_t kVehicleStateTimeoutNs = 200'000'000;
+constexpr int64_t kCommandTimeoutNs = 500'000'000;
+
+uint8_t checksum(const uint8_t *data) {
+    uint8_t sum = 0;
+    for (size_t i = 0; i < 7; ++i) {
+        sum = static_cast<uint8_t>(sum + data[i]);
+    }
+    return static_cast<uint8_t>(sum ^ 0xffu);
+}
+
+void print_frame(const char *name, uint32_t id, const uint8_t *data) {
+    std::cerr << "[s120c_body_controller] TX " << name
+              << " id=0x" << std::hex << id << std::dec << " data=";
+    for (int i = 0; i < 8; ++i) {
+        std::cerr << std::hex << std::setw(2) << std::setfill('0')
+                  << static_cast<unsigned>(data[i]) << (i == 7 ? "" : " ");
+    }
+    std::cerr << std::dec << std::setfill(' ') << '\n';
+}
+
+bool checksum_valid(const can_frame &frame) {
+    return frame.can_dlc == 8 && frame.data[7] == checksum(frame.data);
+}
+
+int64_t now_ns() {
+    return std::chrono::duration_cast<std::chrono::nanoseconds>(
+        std::chrono::steady_clock::now().time_since_epoch()).count();
+}
+
+template<typename T>
+T clamp_value(const T value, const T low, const T high) {
+    return std::clamp(value, low, high);
+}
+
+uint8_t rpm_encode(const double rpm) {
+    const auto raw = std::lround((clamp_value(rpm, 2000.0, 3500.0) - 2000.0) / 10.0);
+    return static_cast<uint8_t>(clamp_value<long>(raw, 0, 255));
+}
+
+class CanSocket {
+public:
+    ~CanSocket() { Stop(); }
+
+    bool Init(const std::string &name, const std::function<void(const can_frame &)> &recv) {
+        fd_ = socket(PF_CAN, SOCK_RAW, CAN_RAW);
+        if (fd_ < 0) {
+            return false;
+        }
+        struct ifreq ifr{};
+        std::strncpy(ifr.ifr_name, name.c_str(), IFNAMSIZ - 1);
+        if (ioctl(fd_, SIOCGIFINDEX, &ifr) < 0) {
+            Stop();
+            return false;
+        }
+        struct sockaddr_can addr{};
+        addr.can_family = AF_CAN;
+        addr.can_ifindex = ifr.ifr_ifindex;
+        if (bind(fd_, reinterpret_cast<struct sockaddr *>(&addr), sizeof(addr)) < 0) {
+            Stop();
+            return false;
+        }
+        recv_ = recv;
+        running_ = true;
+        receiver_ = std::thread([this] {
+            while (running_) {
+                can_frame frame{};
+                const auto size = read(fd_, &frame, sizeof(frame));
+                if (size != static_cast<ssize_t>(sizeof(frame))) {
+                    if (running_) {
+                        continue;
+                    }
+                    break;
+                }
+                if (recv_) {
+                    recv_(frame);
+                }
+            }
+        });
+        return true;
+    }
+
+    bool Send(const uint32_t id, const uint8_t *data) const {
+        if (fd_ < 0) {
+            return false;
+        }
+        can_frame frame{};
+        frame.can_id = id;
+        frame.can_dlc = 8;
+        std::memcpy(frame.data, data, 8);
+        return write(fd_, &frame, sizeof(frame)) == static_cast<ssize_t>(sizeof(frame));
+    }
+
+    void Stop() {
+        if (fd_ < 0) {
+            return;
+        }
+        running_ = false;
+        shutdown(fd_, SHUT_RDWR);
+        close(fd_);
+        fd_ = -1;
+        if (receiver_.joinable()) {
+            receiver_.join();
+        }
+    }
+
+private:
+    int fd_{-1};
+    std::atomic_bool running_{false};
+    std::thread receiver_{};
+    std::function<void(const can_frame &)> recv_{};
+};
+
+struct BodyCommand {
+    std::array<uint8_t, 13> values{};
+    int64_t update_ns{0};
+};
+
+struct UpperCommand {
+    std::array<double, 12> values{};
+    int64_t update_ns{0};
+};
+
+class S120CBodyController {
+public:
+    bool Init() {
+        if (!Config::Load()) {
+            std::cerr << "[s120c_body_controller] Config::Load failed\n";
+            return false;
+        }
+        std::cerr << "[s120c_body_controller] CAN interface: " << Config::can_name << '\n';
+        if (!can_.Init(Config::can_name, [this](const can_frame &frame) { OnCan(frame); })) {
+            std::cerr << "[s120c_body_controller] CAN init failed\n";
+            return false;
+        }
+
+        mw_init("s120c_body_controller", autonomous_config.domain_id);
+        mw_master_check
+        nh = mw_nh("s120c_body_controller");
+
+        const auto body_topic = autonomous_config.communication["body_command_topic"].as<std::string>(
+            "/s120c/body_command");
+        const auto upper_topic = autonomous_config.communication["upper_command_topic"].as<std::string>(
+            "/s120c/upper_command");
+
+        std::cerr << "[s120c_body_controller] body topic: " << body_topic << '\n'
+                  << "[s120c_body_controller] upper topic: " << upper_topic << '\n'
+                  << "[s120c_body_controller] waiting for valid autonomous status 0x240\n";
+
+        body_sub_ = mw_subscribe(Float64MultiArrayT, body_topic,
+            std::bind(&S120CBodyController::OnBodyCommand, this, std::placeholders::_1));
+        upper_sub_ = mw_subscribe(Float64MultiArrayT, upper_topic,
+            std::bind(&S120CBodyController::OnUpperCommand, this, std::placeholders::_1));
+
+        // DBC specifies a 100 ms period for both messages. Offset the two frames
+        // by 50 ms so they do not always occupy the same CAN scheduling window.
+        timer_ = mw_create_timer(0.01, [this] { Tick(); });
+        return true;
+    }
+
+    void Run() {
+        mw_spin;
+        timer_stop(timer_);
+        mw_shutdown;
+    }
+
+private:
+    void OnCan(const can_frame &frame) {
+        if ((frame.can_id & CAN_EFF_MASK) != kVehicleStateId || !checksum_valid(frame)) {
+            return;
+        }
+        const bool severe_fault =
+            (frame.data[0] & 0x03u) >= 3u ||
+            (frame.data[1] & 0xe0u) != 0u ||
+            (frame.data[3] & 0x03u) != 0u ||
+            (frame.data[4] & 0x08u) != 0u;
+        const bool new_autonomous_mode =
+            ((frame.data[0] >> 4u) & 0x0fu) == 3u && !severe_fault;
+        const bool old_autonomous_mode = autonomous_mode_.exchange(new_autonomous_mode);
+        if (old_autonomous_mode != new_autonomous_mode) {
+            std::cerr << "[s120c_body_controller] auto permission "
+                      << (new_autonomous_mode ? "ENABLED" : "DISABLED")
+                      << " (0x240 byte0=0x" << std::hex
+                      << static_cast<unsigned>(frame.data[0]) << std::dec
+                      << (severe_fault ? ", severe_fault" : "") << ")\n";
+        }
+        last_vehicle_state_ns_ = now_ns();
+    }
+
+    void OnBodyCommand(const Float64MultiArrayConstPtrT &msg) {
+        if (msg->data.size() != body_.values.size()) {
+            return;
+        }
+        BodyCommand next{};
+        for (size_t i = 0; i < 12; ++i) {
+            next.values[i] = static_cast<uint8_t>(clamp_value(std::lround(msg->data[i]), 0L, 1L));
+        }
+        next.values[12] = static_cast<uint8_t>(clamp_value(std::lround(msg->data[12]), 0L, 2L));
+        next.update_ns = now_ns();
+        std::lock_guard lock(mutex_);
+        body_ = next;
+        std::cerr << "[s120c_body_controller] body topic received:";
+        for (const auto value : next.values) {
+            std::cerr << ' ' << static_cast<unsigned>(value);
+        }
+        std::cerr << '\n';
+    }
+
+    void OnUpperCommand(const Float64MultiArrayConstPtrT &msg) {
+        if (msg->data.size() != upper_.values.size()) {
+            return;
+        }
+        UpperCommand next{};
+        for (size_t i = 0; i < next.values.size(); ++i) {
+            next.values[i] = msg->data[i];
+        }
+        next.update_ns = now_ns();
+        std::lock_guard lock(mutex_);
+        upper_ = next;
+        std::cerr << "[s120c_body_controller] upper topic received:";
+        for (const auto value : next.values) {
+            std::cerr << ' ' << value;
+        }
+        std::cerr << '\n';
+    }
+
+    bool SendAllowed() const {
+        return autonomous_mode_ && now_ns() - last_vehicle_state_ns_.load() < kVehicleStateTimeoutNs;
+    }
+
+    void Tick() {
+        ++tick_;
+        const bool allowed = SendAllowed();
+        if (!allowed) {
+            if (was_allowed_) {
+                std::cerr << "[s120c_body_controller] permission lost, sending safe stop\n";
+                SendSafeStop();
+                was_allowed_ = false;
+            } else if (tick_ % 100 == 0) {
+                std::cerr << "[s120c_body_controller] CAN TX blocked: not autonomous or 0x240 timeout\n";
+            }
+            return;
+        }
+        was_allowed_ = true;
+        if (tick_ % 10 == 0) {
+            SendBody();
+        }
+        if (tick_ % 10 == 5) {
+            SendUpper();
+        }
+    }
+
+    void SendBody(const bool active = true) {
+        BodyCommand command{};
+        {
+            std::lock_guard lock(mutex_);
+            command = body_;
+        }
+        if (now_ns() - command.update_ns >= kCommandTimeoutNs) {
+            command.values.fill(0);
+        }
+
+        ucan_dbc_v3_21_adcu_body_cmd_t msg{};
+        msg.adcu_lamp_cmd_active = active ? 1 : 0;
+        msg.adcu_head_lamp_cmd = command.values[0];
+        msg.adcu_dbl_flash_lamp_cmd = command.values[1];
+        msg.adcu_turn_l_lamp_cmd = command.values[2];
+        msg.adcu_turn_r_lamp_cmd = command.values[3];
+        msg.adcu_back_lamp_cmd = command.values[4];
+        msg.adcu_buzzer_cmd = command.values[5];
+        msg.adcu_horn_cmd = command.values[6];
+        msg.adcu_run_lamp_cmd = command.values[7];
+        msg.adcu_brk_lamp_cmd = command.values[8];
+        msg.adcu_fog_lamp_cmd = command.values[9];
+        msg.adcu_width_lamp_cmd = command.values[10];
+        msg.adcu_wiper_cmd = command.values[11];
+        msg.adcu_charge_cover_cmd = command.values[12];
+        msg.adcu_lamp_cmd_roll_cnt = body_counter_++ & 0x0fu;
+        msg.adcu_lamp_cmd_checksum = 0;
+
+        std::array<uint8_t, 8> data{};
+        ucan_dbc_v3_21_adcu_body_cmd_pack(data.data(), &msg, data.size());
+        data[7] = checksum(data.data());
+        can_.Send(kBodyCommandId, data.data());
+        if (!active || now_ns() - last_body_log_ns_ >= kLogPeriodNs) {
+            print_frame("body", kBodyCommandId, data.data());
+            last_body_log_ns_ = now_ns();
+        }
+    }
+
+    void SendUpper() {
+        UpperCommand command{};
+        {
+            std::lock_guard lock(mutex_);
+            command = upper_;
+        }
+        if (now_ns() - command.update_ns >= kCommandTimeoutNs) {
+            command.values.fill(0);
+            command.values[0] = command.values[4] = command.values[8] = 2; // OFF
+            command.values[1] = command.values[5] = command.values[9] = 2; // DISABLE
+            command.values[2] = command.values[6] = command.values[10] = 3; // disabled gear
+        }
+
+        ucan_dbc_v3_21_cbcu_sweep_cmd2_t msg{};
+        msg.cbcu_fan_open_cmd = clamp_switch(command.values[0]);
+        msg.cbcu_fan_ctrl_mode_sel_cmd = clamp_mode(command.values[1]);
+        msg.cbcu_fan_spd_gear_sel_cmd = clamp_gear(command.values[2]);
+        msg.cbcu_tgt_fan_spd_cmd = rpm_encode(command.values[3]);
+        msg.cbcu_water_pump_open_cmd = clamp_switch(command.values[4]);
+        msg.cbcu_water_pump_ctrl_mode_sel_cmd = clamp_mode(command.values[5]);
+        msg.cbcu_water_pump_spd_gear_sel_cmd = clamp_gear(command.values[6]);
+        msg.cbcu_water_pump_tgt_spd_cmd = rpm_encode(command.values[7]);
+        msg.cbcu_oil_pump_open_cmd = clamp_switch(command.values[8]);
+        msg.cbcu_oil_pump_ctrl_mode_sel_cmd = clamp_mode(command.values[9]);
+        msg.cbcu_oil_pump_spd_gear_sel_cmd = clamp_gear(command.values[10]);
+        msg.cbcu_oil_pump_tgt_spd_cmd = rpm_encode(command.values[11]);
+        msg.cbcu_sweep_cmd_roll_cnt = upper_counter_++ & 0x0fu;
+        msg.cbcu_sweep_cmd_checksum = 0;
+
+        std::array<uint8_t, 8> data{};
+        ucan_dbc_v3_21_cbcu_sweep_cmd2_pack(data.data(), &msg, data.size());
+        data[7] = checksum(data.data());
+        can_.Send(kUpperCommandId, data.data());
+        if (now_ns() - last_upper_log_ns_ >= kLogPeriodNs) {
+            print_frame("upper", kUpperCommandId, data.data());
+            last_upper_log_ns_ = now_ns();
+        }
+    }
+
+    void SendSafeStop() {
+        BodyCommand body{};
+        body.values.fill(0);
+        body.update_ns = now_ns();
+        BodyCommand old_body{};
+        {
+            std::lock_guard lock(mutex_);
+            old_body = body_;
+            body_ = body;
+        }
+        SendBody(false);
+        {
+            std::lock_guard lock(mutex_);
+            body_ = old_body;
+        }
+
+        UpperCommand upper{};
+        upper.values.fill(0);
+        upper.values[0] = upper.values[4] = upper.values[8] = 2;
+        upper.values[1] = upper.values[5] = upper.values[9] = 2;
+        upper.values[2] = upper.values[6] = upper.values[10] = 3;
+        upper.update_ns = now_ns();
+        UpperCommand old_upper{};
+        {
+            std::lock_guard lock(mutex_);
+            old_upper = upper_;
+            upper_ = upper;
+        }
+        SendUpper();
+        {
+            std::lock_guard lock(mutex_);
+            upper_ = old_upper;
+        }
+    }
+
+    static uint8_t clamp_switch(const double value) {
+        return static_cast<uint8_t>(clamp_value<long>(std::lround(value), 0, 2));
+    }
+
+    static uint8_t clamp_mode(const double value) {
+        return static_cast<uint8_t>(clamp_value<long>(std::lround(value), 0, 2));
+    }
+
+    static uint8_t clamp_gear(const double value) {
+        return static_cast<uint8_t>(clamp_value<long>(std::lround(value), 0, 3));
+    }
+
+    static constexpr int64_t kLogPeriodNs = 1'000'000'000;
+
+    mw_nh_type nh{};
+    mw_sub_type(Float64MultiArrayT) body_sub_{};
+    mw_sub_type(Float64MultiArrayT) upper_sub_{};
+    mw_timer_type timer_{};
+    CanSocket can_{};
+    std::mutex mutex_{};
+    BodyCommand body_{};
+    UpperCommand upper_{};
+    std::atomic_bool autonomous_mode_{false};
+    std::atomic_int64_t last_vehicle_state_ns_{0};
+    bool was_allowed_{false};
+    uint64_t tick_{0};
+    uint8_t body_counter_{0};
+    uint8_t upper_counter_{0};
+    int64_t last_body_log_ns_{0};
+    int64_t last_upper_log_ns_{0};
+};
+
+} // namespace
+
+int main(int argc, char **argv) {
+    autonomous_config.Init(argc, argv, AutonomousConfig::Module::communication_utilities);
+    S120CBodyController controller{};
+    if (!controller.Init()) {
+        return 1;
+    }
+    controller.Run();
+    return 0;
+}

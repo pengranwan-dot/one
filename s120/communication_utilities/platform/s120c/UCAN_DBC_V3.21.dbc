@@ -1,0 +1,2281 @@
+VERSION ""
+
+
+NS_ : 
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: CDCU ADCU
+
+
+BO_ 279 ADCU_PowerCmd: 8 ADCU
+ SG_ ADCU_ADVehPwrup_Cmd : 7|2@0+ (1,0) [0|3] "N/A"  CDCU
+ SG_ ADCU_ADChasPwrup_Cmd : 5|2@0+ (1,0) [0|3] "N/A"  CDCU
+ SG_ ADCU_AD12VMCPwrup_Cmd : 3|2@0+ (1,0) [0|3] "N/A"  CDCU
+ SG_ ADCU_AD12VRCPwrup_Cmd : 1|2@0+ (1,0) [0|3] "N/A"  CDCU
+ SG_ ADCU_AD24VMCPwrup_Cmd : 15|2@0+ (1,0) [0|3] "N/A"  CDCU
+ SG_ ADCU_ADPA12VPwrup_Cmd : 13|2@0+ (1,0) [0|3] "N/A"  CDCU
+ SG_ ADCU_ADPA24VPwrup_Cmd : 11|2@0+ (1,0) [0|3] "N/A"  CDCU
+ SG_ ADCU_AD12VSC1Pwrup_Cmd : 9|2@0+ (1,0) [0|3] "N/A"  CDCU
+ SG_ ADCU_AD12VSC2Pwrup_Cmd : 23|2@0+ (1,0) [0|3] "N/A"  CDCU
+ SG_ ADCU_AD12VSC3Pwrup_Cmd : 21|2@0+ (1,0) [0|3] "N/A"  CDCU
+ SG_ ADCU_AD12VSC4Pwrup_Cmd : 19|2@0+ (1,0) [0|3] "N/A"  CDCU
+ SG_ ADCU_AD12VSC5Pwrup_Cmd : 17|2@0+ (1,0) [0|3] "N/A"  CDCU
+ SG_ ADCU_AD12VSC6Pwrup_Cmd : 31|2@0+ (1,0) [0|3] "N/A"  CDCU
+ SG_ ADCU_AD12VMCPwrdownCnfm_Cmd : 39|1@0+ (1,0) [0|1] "N/A"  CDCU
+ SG_ ADCU_AD12VRCPwrdownCnfm_Cmd : 38|1@0+ (1,0) [0|1] "N/A"  CDCU
+ SG_ ADCU_AD24VMCPwrdownCnfm_Cmd : 37|1@0+ (1,0) [0|1] "N/A"  CDCU
+ SG_ ADCU_ADPA12VPwrdownCnfm_Cmd : 36|1@0+ (1,0) [0|1] "N/A"  CDCU
+ SG_ ADCU_ADPA24VPwrdownCnfm_Cmd : 35|1@0+ (1,0) [0|1] "N/A"  CDCU
+ SG_ ADCU_ADPwrdownInhibit_Cmd : 34|1@0+ (1,0) [0|1] "N/A"  CDCU
+ SG_ ADCU_ADChasLP_Cmd : 33|1@0+ (1,0) [0|1] "N/A"  CDCU
+ SG_ ADCU_WLChgStop_Cmd : 32|1@0+ (1,0) [0|1] "N/A"  CDCU
+ SG_ ADCU_PwrCmd_RollCnt : 51|4@0+ (1,0) [0|15] "N/A"  CDCU
+ SG_ ADCU_PwrCmd_Checksum : 63|8@0+ (1,0) [0|255] "N/A"  CDCU
+
+BO_ 273 ADCU_BrakeCmd: 8 ADCU
+ SG_ ADCU_Brk_Active : 7|1@0+ (1,0) [0|1] "N/A"  CDCU
+ SG_ ADCU_Brk_CtrlMode : 6|2@0+ (1,0) [0|3] "N/A"  CDCU
+ SG_ ADCU_Brk_TgtPedpos : 15|8@0+ (0.4,0) [0|102] "%"  CDCU
+ SG_ ADCU_Brk_TgtPress : 23|16@0+ (0.01,0) [0|655.35] "bar"  CDCU
+ SG_ ADCU_Brk_TgtAccSpd : 39|16@0+ (0.01,-20) [-20|635.35] "mps2"  CDCU
+ SG_ ADCU_SlowStop_Cmd : 55|2@0+ (1,0) [0|3] "N/A"  CDCU
+ SG_ ADCU_BrkCmd_RollCnt : 51|4@0+ (1,0) [0|15] "N/A"  CDCU
+ SG_ ADCU_BrkCmd_Checksum : 63|8@0+ (1,0) [0|255] "N/A"  CDCU
+
+BO_ 274 ADCU_ParkCmd: 8 ADCU
+ SG_ ADCU_Prk_Active : 7|1@0+ (1,0) [0|1] "N/A"  CDCU
+ SG_ ADCU_Prk_Enable : 6|1@0+ (1,0) [0|1] "N/A"  CDCU
+ SG_ ADCU_PrkCmd_RollCnt : 51|4@0+ (1,0) [0|15] "N/A"  CDCU
+ SG_ ADCU_PrkCmd_Checksum : 63|8@0+ (1,0) [0|255] "N/A"  CDCU
+
+BO_ 275 ADCU_SteerCmd: 8 ADCU
+ SG_ ADCU_Str_Active : 7|1@0+ (1,0) [0|1] "N/A"  CDCU
+ SG_ ADCU_Str_CtrlMode : 6|2@0+ (1,0) [0|3] "N/A"  CDCU
+ SG_ ADCU_Str_TgtAngle : 15|16@0+ (0.005,-90) [-90|237.675] "deg"  CDCU
+ SG_ ADCU_Str_TgtCurvature : 31|16@0+ (0.0001,-3) [-3|3.5535] "1pm"  CDCU
+ SG_ ADCU_Str_TgtAngleSpd : 47|8@0+ (0.2,0) [0|51] "degps"  CDCU
+ SG_ ADCU_StrCmd_RollCnt : 51|4@0+ (1,0) [0|15] "N/A"  CDCU
+ SG_ ADCU_StrCmd_Checksum : 63|8@0+ (1,0) [0|255] "N/A"  CDCU
+
+BO_ 276 ADCU_DriveCmd0: 8 ADCU
+ SG_ ADCU_Drv_Active : 7|1@0+ (1,0) [0|1] "N/A"  CDCU
+ SG_ ADCU_Drv_CtrlMode : 6|2@0+ (1,0) [0|3] "N/A"  CDCU
+ SG_ ADCU_Drv_TgtGear : 1|2@0+ (1,0) [0|3] "N/A"  CDCU
+ SG_ ADCU_Drv_TgtPedpos : 15|8@0+ (1,-100) [-100|155] "%"  CDCU
+ SG_ ADCU_Drv_TgtVehSpd0 : 23|16@0+ (0.01,-100) [-100|555.35] "Kmph"  CDCU
+ SG_ ADCU_Drv_TgtVehAccSpd : 39|8@0+ (0.1,-15) [-15|10.5] "mps2"  CDCU
+ SG_ ADCU_Drv_VehSpdLimit : 47|8@0+ (0.4,0) [0|102] "Kmph"  CDCU
+ SG_ ADCU_USR_Cmd : 53|2@0+ (1,0) [0|3] "N/A"  CDCU
+ SG_ ADCU_Drive_TakeoverConfirm : 55|1@0+ (1,0) [0|1] "N/A"  CDCU
+ SG_ ADCU_DrvCmd0_RollCnt : 51|4@0+ (1,0) [0|15] "N/A"  CDCU
+ SG_ ADCU_DrvCmd0_Checksum : 63|8@0+ (1,0) [0|255] "N/A"  CDCU
+
+BO_ 292 ADCU_DriveCmd1: 8 ADCU
+ SG_ ADCU_Drv_Force : 7|16@0+ (1,-30000) [-30000|30000] "N"  CDCU
+
+BO_ 277 ADCU_BodyCmd: 8 ADCU
+ SG_ ADCU_LampCmd_Active : 7|1@0+ (1,0) [0|1] "N/A"  CDCU
+ SG_ ADCU_HeadLamp_Cmd : 15|1@0+ (1,0) [0|1] "N/A"  CDCU
+ SG_ ADCU_DblFlashLamp_Cmd : 14|1@0+ (1,0) [0|1] "N/A"  CDCU
+ SG_ ADCU_TurnLLamp_Cmd : 13|1@0+ (1,0) [0|1] "N/A"  CDCU
+ SG_ ADCU_TurnRLamp_Cmd : 12|1@0+ (1,0) [0|1] "N/A"  CDCU
+ SG_ ADCU_BackLamp_Cmd : 11|1@0+ (1,0) [0|1] "N/A"  CDCU
+ SG_ ADCU_Buzzer_Cmd : 10|1@0+ (1,0) [0|1] "N/A"  CDCU
+ SG_ ADCU_Horn_Cmd : 9|1@0+ (1,0) [0|1] "N/A"  CDCU
+ SG_ ADCU_RunLamp_Cmd : 8|1@0+ (1,0) [0|1] "N/A"  CDCU
+ SG_ ADCU_BrkLamp_Cmd : 23|1@0+ (1,0) [0|1] "N/A"  CDCU
+ SG_ ADCU_FogLamp_Cmd : 22|1@0+ (1,0) [0|1] "N/A"  CDCU
+ SG_ ADCU_WidthLamp_Cmd : 21|1@0+ (1,0) [0|1] "N/A"  CDCU
+ SG_ ADCU_Wiper_Cmd : 20|1@0+ (1,0) [0|1] "N/A"  CDCU
+ SG_ ADCU_ChargeCover_Cmd : 17|2@0+ (1,0) [0|3] "N/A"  CDCU
+ SG_ ADCU_LampCmd_RollCnt : 51|4@0+ (1,0) [0|15] "N/A"  CDCU
+ SG_ ADCU_LampCmd_Checksum : 63|8@0+ (1,0) [0|255] "N/A"  CDCU
+
+BO_ 344 CBCU_SweepCmd2: 8 ADCU
+ SG_ CBCU_FanOpen_Cmd : 13|2@0+ (1,0) [0|3] "N/A"  CDCU
+ SG_ CBCU_WaterPumpOpen_Cmd : 11|2@0+ (1,0) [0|3] "N/A"  CDCU
+ SG_ CBCU_OilPumpOpen_Cmd : 9|2@0+ (1,0) [0|3] "N/A"  CDCU
+ SG_ CBCU_FanCtrlModeSel_Cmd : 23|2@0+ (1,0) [0|3] "N/A"  CDCU
+ SG_ CBCU_FanSpdGearSel_Cmd : 21|2@0+ (1,0) [0|3] "N/A"  CDCU
+ SG_ CBCU_TgtFanSpd_Cmd : 19|8@0+ (10,2000) [2000|3500] "rpm"  CDCU
+ SG_ CBCU_WaterPumpCtrlModeSel_Cmd : 27|2@0+ (1,0) [0|3] "N/A"  CDCU
+ SG_ CBCU_WaterPumpSpdGearSel_Cmd : 25|2@0+ (1,0) [0|3] "N/A"  CDCU
+ SG_ CBCU_WaterPumpTgtSpd_Cmd : 39|8@0+ (10,2000) [2000|3500] "rpm"  CDCU
+ SG_ CBCU_OilPumpTgtSpd_Cmd : 47|8@0+ (10,2000) [2000|3500] "rpm"  CDCU
+ SG_ CBCU_OilPumpCtrlModeSel_Cmd : 55|2@0+ (1,0) [0|3] "N/A"  CDCU
+ SG_ CBCU_OilPumpSpdGearSel_Cmd : 53|2@0+ (1,0) [0|3] "N/A"  CDCU
+ SG_ CBCU_SweepCmd_RollCnt : 51|4@0+ (1,0) [0|15] "N/A"  CDCU
+ SG_ CBCU_SweepCmd_Checksum : 63|8@0+ (1,0) [0|255] "N/A"  CDCU
+
+BO_ 595 ADCU_TripClear: 8 ADCU
+ SG_ ADCU_TotalTripClear_Cmd : 7|1@0+ (1,0) [0|1] "N/A"  CDCU
+ SG_ ADCU_RmtDrvTripClear_Cmd : 6|1@0+ (1,0) [0|1] "N/A"  CDCU
+ SG_ ADCU_AutoDrvTripClear_Cmd : 5|1@0+ (1,0) [0|1] "N/A"  CDCU
+ SG_ ADCU_CldDrvTripClear_Cmd : 4|1@0+ (1,0) [0|1] "N/A"  CDCU
+ SG_ ADCU_TripClear_RollCnt : 51|4@0+ (1,0) [0|15] "N/A"  CDCU
+ SG_ ADCU_TripClear_Checksum : 63|8@0+ (1,0) [0|255] "N/A"  CDCU
+
+BO_ 298 ADCU_CrashClrCmd: 8 ADCU
+ SG_ ADCU_CrashClearCmd_Valid : 7|1@0+ (1,0) [0|1] "N/A"  CDCU
+ SG_ ADCU_CrashClear_Cmd : 6|1@0+ (1,0) [0|1] "N/A"  CDCU
+ SG_ ADCU_EmgcSwhClearCmd_Valid : 3|1@0+ (1,0) [0|1] "N/A"  CDCU
+ SG_ ADCU_EmgcSwhClear_Cmd : 2|1@0+ (1,0) [0|1] "N/A"  CDCU
+ SG_ ADCU_CrashCheckCmd_Valid : 15|1@0+ (1,0) [0|1] "N/A"  CDCU
+ SG_ ADCU_CrashCheck_Cmd : 14|1@0+ (1,0) [0|1] "N/A"  CDCU
+ SG_ ADCU_ObstacleStopCmd_Valid : 11|1@0+ (1,0) [0|1] "N/A"  CDCU
+ SG_ ADCU_FtObstacleStop_Cmd : 10|1@0+ (1,0) [0|1] "N/A"  CDCU
+ SG_ ADCU_RrObstacleStop_Cmd : 9|1@0+ (1,0) [0|1] "N/A"  CDCU
+ SG_ ADCU_EmgcStopCtrl_Valid : 23|1@0+ (1,0) [0|1] "N/A"  CDCU
+ SG_ ADCU_EmgcStopCtrl_Cmd : 22|2@0+ (1,0) [0|3] "N/A"  CDCU
+ SG_ ADCU_CrashClr_RollCnt : 51|4@0+ (1,0) [0|15] "N/A"  CDCU
+ SG_ ADCU_CrashClr_Checksum : 63|8@0+ (1,0) [0|255] "N/A"  CDCU
+
+BO_ 289 ADCU_LcdTextSet: 8 ADCU
+ SG_ ADCU_StuntType : 7|8@0+ (1,0) [0|255] "N/A"  CDCU
+ SG_ ADCU_StuntSpeed : 15|8@0+ (1,0) [0|255] "N/A"  CDCU
+ SG_ ADCU_StayTime : 23|8@0+ (1,0) [0|255] "s"  CDCU
+ SG_ ADCU_BgColor : 31|8@0+ (1,0) [0|255] "N/A"  CDCU
+ SG_ ADCU_FontSize : 39|8@0+ (1,0) [0|255] "N/A"  CDCU
+ SG_ ADCU_FontColor : 47|8@0+ (1,0) [0|255] "N/A"  CDCU
+ SG_ ADCU_Alignment : 55|8@0+ (1,0) [0|255] "N/A"  CDCU
+
+BO_ 290 ADCU_LcdDataInfo: 8 ADCU
+ SG_ ADCU_TotalDataLength : 7|8@0+ (1,0) [0|255] "N/A"  CDCU
+ SG_ ADCU_CurrentDataIndex : 15|5@0+ (1,0) [0|31] "N/A"  CDCU
+ SG_ ADCU_CurrentValidDataLength : 10|3@0+ (1,0) [0|7] "Byte"  CDCU
+ SG_ ADCU_LcdData1 : 23|8@0+ (1,0) [0|255] "N/A"  CDCU
+ SG_ ADCU_LcdData2 : 31|8@0+ (1,0) [0|255] "N/A"  CDCU
+ SG_ ADCU_LcdData3 : 39|8@0+ (1,0) [0|255] "N/A"  CDCU
+ SG_ ADCU_LcdData4 : 47|8@0+ (1,0) [0|255] "N/A"  CDCU
+ SG_ ADCU_LcdData5 : 55|8@0+ (1,0) [0|255] "N/A"  CDCU
+ SG_ ADCU_LcdData6 : 63|8@0+ (1,0) [0|255] "N/A"  CDCU
+
+BO_ 546 CDCU_BatStatus1: 8 CDCU
+ SG_ CDCU_LvBat_Volt : 7|8@0+ (0.1,0) [0|25.5] "V"  ADCU
+ SG_ CDCU_BMS_VehBatSOC : 15|8@0+ (0.4,0) [0|102] "%"  ADCU
+ SG_ CDCU_BMS_BatSOH : 23|8@0+ (0.4,0) [0|102] "%"  ADCU
+ SG_ CDCU_BMS_BatVolt : 31|8@0+ (0.4,0) [0|102] "V"  ADCU
+ SG_ CDCU_BMS_BatCurt : 39|8@0+ (1,0) [0|255] "A"  ADCU
+ SG_ CDCU_BMS_BatTemp : 47|8@0+ (1,-50) [-50|205] "C"  ADCU
+ SG_ CDCU_BMS_ChgSt : 55|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_BMS_DisChgSt : 54|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_BMS_FeedBackSt : 53|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_BMS_ChgConnectSt : 52|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_BatInfo_RollCnt : 51|4@0+ (1,0) [0|15] "N/A"  ADCU
+ SG_ CDCU_BatInfo_Checksum : 63|8@0+ (1,0) [0|255] "N/A"  ADCU
+
+BO_ 547 CDCU_BatDiag: 8 CDCU
+ SG_ CDCU_BMSMsgPerd_Err : 7|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_BMSMsgDrop_Err : 6|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_BMSMsgChksum_Err : 5|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_BMSMsgOffline_Err : 4|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_BMSLowSOC_Alarm : 15|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_BMSLowSOC_Err : 14|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_BMSOverVolt_Err : 13|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_BMSUnderVolt_Err : 12|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_BMSOverCurt_Err : 11|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_BMSOverTemp_Err : 10|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_BMSUnitUnderVolt_Err : 9|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_BMSUnitOverVolt_Err : 8|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_BMSUnitOverCurt_Err : 23|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_BMSUnitOverTemp_Err : 22|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_BMSLvBatUnderVolt_Alarm : 21|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_BMSLvBatUnderVolt_Err : 20|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_BMSLvBatOverVolt_Alarm : 19|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_OBCHardware_Err : 18|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_OBCOverTemp_Err : 17|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_OBCVoltInput_Err : 16|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_BMSMsgOfflineFromOBC_Err : 31|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_OBCMsgOfflineFromBMS_Err : 30|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_BMS_ErrCode : 47|8@0+ (1,0) [0|255] "N/A"  ADCU
+ SG_ CDCU_BatDiag_RollCnt : 51|4@0+ (1,0) [0|15] "N/A"  ADCU
+ SG_ CDCU_BatDiag_Checksum : 63|8@0+ (1,0) [0|255] "N/A"  ADCU
+
+BO_ 548 CDCU_BatStatus2: 8 CDCU
+ SG_ CDCU_PSU_PollingBatNum : 7|4@0+ (1,0) [0|15] "N/A"  ADCU
+ SG_ CDCU_PSU_PollingBatSt : 3|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_PSU_RunBatNum : 2|3@0+ (1,0) [0|7] "N/A"  ADCU
+ SG_ CDCU_PSU_PollingBatSOC : 15|8@0+ (0.4,0) [0|102] "%"  ADCU
+ SG_ CDCU_PSU_PollingBatVolt : 23|8@0+ (0.4,0) [0|102] "V"  ADCU
+ SG_ CDCU_PSU_PollingBatTemp : 31|8@0+ (1,-50) [-50|205] "C"  ADCU
+ SG_ CDCU_PSU_BatDumpEnergy : 39|8@0+ (0.1,0) [0|25.5] "Kwh"  ADCU
+ SG_ CDCU_PSU_VehPowerDownErr : 40|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_PSU_ErrLevel : 42|2@0+ (1,0) [0|3] "N/A"  ADCU
+ SG_ CDCU_BatStatus2_RollCnt : 51|4@0+ (1,0) [0|15] "N/A"  ADCU
+ SG_ CDCU_BatStatus2_Checksum : 63|8@0+ (1,0) [0|255] "N/A"  ADCU
+
+BO_ 608 CDCU_PowerStatus: 8 CDCU
+ SG_ CDCU_VehPwrSupply_St : 7|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_ChasPwrSupply_St : 6|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_12VMCPwrSupply_St : 5|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_12VRCPwrSupply_St : 4|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_24VMCPwrSupply_St : 3|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_PA12VPwrSupply_St : 2|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_PA24VPwrSupply_St : 1|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_VehPwrSwh_St : 15|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_ChasPwrSwh_St : 14|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_12VMCPwrSwh_St : 13|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_12VRCPwrSwh_St : 12|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_24VMCPwrSwh_St : 11|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_PowerState : 10|3@0+ (1,0) [0|7] "N/A"  ADCU
+ SG_ CDCU_Pwr_PreChgSt : 23|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_Pwr_BatChgSt : 22|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_Pwr_BatLackSt : 21|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_Pwr_BatReadySt : 20|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_Pwr_DisChgRlySt : 19|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_Pwr_ChgRlySt : 18|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_Pwr_PreChgRlySt : 17|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_Pwr_ShutDownCmd : 16|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_12VCS1PwrSupply_St : 31|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_12VCS2PwrSupply_St : 30|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_12VCS3PwrSupply_St : 29|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_12VCS4PwrSupply_St : 28|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_12VCS5PwrSupply_St : 27|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_12VCS6PwrSupply_St : 26|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_PA12VPwrSwh_St : 25|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_PA24VPwrSwh_St : 24|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_12VMCPwrdown_Req : 33|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_12VRCPwrdown_Req : 32|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_24VMCPwrdown_Req : 47|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_PA12VPwrdown_Req : 46|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_PA24VPwrdown_Req : 45|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_PwrdownTime_Chn : 44|3@0+ (1,0) [0|7] "N/A"  ADCU
+ SG_ CDCU_Pwrdown_Time : 41|6@0+ (1,0) [0|63] "s"  ADCU
+ SG_ CDCU_Pwr_RollCnt : 51|4@0+ (1,0) [0|15] "N/A"  ADCU
+ SG_ CDCU_Pwr_Checksum : 63|8@0+ (1,0) [0|255] "N/A"  ADCU
+
+BO_ 529 CDCU_BrakeStatus: 8 CDCU
+ SG_ CDCU_EHB_WorkMode : 7|4@0+ (1,0) [0|15] "N/A"  ADCU
+ SG_ CDCU_EHB_BrkMode : 3|2@0+ (1,0) [0|3] "N/A"  ADCU
+ SG_ CDCU_EHB_BrkPresur : 15|8@0+ (1,0) [0|255] "bar"  ADCU
+ SG_ CDCU_EHB_BrkPedpos : 23|8@0+ (0.4,0) [0|102] "%"  ADCU
+ SG_ EHB_ErrLevel : 55|4@0+ (1,0) [0|15] "N/A"  ADCU
+ SG_ CDCU_BrkSt_RollCnt : 51|4@0+ (1,0) [0|15] "N/A"  ADCU
+ SG_ CDCU_BrkSt_Checksum : 63|8@0+ (1,0) [0|255] "N/A"  ADCU
+
+BO_ 530 CDCU_BrakeDiag: 8 CDCU
+ SG_ CDCU_BrkCmdPerd_Err : 7|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_BrkCmdDrop_Err : 6|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_BrkCmdChksum_Err : 5|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_BrkCmdOffline_Err : 4|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_BrkCmdOverRge_Err : 3|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_EHBMsgPerd_Err : 15|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_EHBMsgDrop_Err : 14|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_EHBMsgChksum_Err : 13|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_EHBMsgOffline_Err : 12|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_EHBWorkMode_Err : 39|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_EHBBrkPres_Err : 38|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_BrkDiag_RollCnt : 51|4@0+ (1,0) [0|15] "N/A"  ADCU
+ SG_ CDCU_BrkDiag_Checksum : 63|8@0+ (1,0) [0|255] "N/A"  ADCU
+
+BO_ 531 CDCU_ParkStatus: 8 CDCU
+ SG_ CDCU_Park_WorkMode : 7|4@0+ (1,0) [0|15] "N/A"  ADCU
+ SG_ CDCU_Park_St : 3|2@0+ (1,0) [0|3] "N/A"  ADCU
+ SG_ CDCU_ParkRelseSwh_St : 1|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_Park_ErrLevel : 55|4@0+ (1,0) [0|15] "N/A"  ADCU
+ SG_ CDCU_Park_RollCnt : 51|4@0+ (1,0) [0|15] "N/A"  ADCU
+ SG_ CDCU_Park_Checksum : 63|8@0+ (1,0) [0|255] "N/A"  ADCU
+
+BO_ 532 CDCU_ParkDiag: 8 CDCU
+ SG_ CDCU_PrkCmdPerd_Err : 7|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_PrkCmdDrop_Err : 6|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_PrkCmdChksum_Err : 5|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_PrkCmdOffline_Err : 4|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_PrkCmdOverRge_Err : 3|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_EPBMsgPerd_Err : 15|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_EPBMsgDrop_Err : 14|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_EPBMsgChksum_Err : 13|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_EPBMsgOffline_Err : 12|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_EPBParkInvalid_Err : 23|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_EPBEnableFeedBack_Err : 22|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_EPBOverVolt_Err : 21|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_EPBUnderVolt_Err : 20|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_EPBRelay_Err : 19|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_EPBCANCom_Err : 18|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_EPBLeftLockingAct_Err : 17|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_EPBRightLockingAct_Err : 16|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_EPBLeftUnlockingAct_Err : 31|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_EPBRightUnlockingAct_Err : 30|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_EPBFallback_Warning : 29|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_EPBProtectOff_Active : 28|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_EPBMtrOffCurt_Err : 27|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_EPBTempSenor_Err : 26|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_EPBOverTempLevel1_Warning : 25|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_EPBOverTempLevel2_Warning : 24|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_EPBWakeupHW_Err : 39|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_PrkDiag_RollCnt : 51|4@0+ (1,0) [0|15] "N/A"  ADCU
+ SG_ CDCU_PrkDiag_Checksum : 63|8@0+ (1,0) [0|255] "N/A"  ADCU
+
+BO_ 535 CDCU_DriveStatus: 8 CDCU
+ SG_ CDCU_MCU_WorkMode : 7|4@0+ (1,0) [0|15] "N/A"  ADCU
+ SG_ CDCU_MCU_GearAct : 3|2@0+ (1,0) [0|3] "N/A"  ADCU
+ SG_ CDCU_MCU_RunDir : 1|2@0+ (1,0) [0|3] "N/A"  ADCU
+ SG_ CDCU_MCU_ThrotAct : 15|8@0+ (0.4,0) [0|102] "%"  ADCU
+ SG_ CDCU_MCU_MtrCurt : 23|16@0+ (0.1,0) [0|6553.5] "A"  ADCU
+ SG_ CDCU_MCU_MtrSpd : 39|16@0+ (1,0) [0|65535] "rpm"  ADCU
+ SG_ MCU_ErrLevel : 55|4@0+ (1,0) [0|15] "N/A"  ADCU
+ SG_ CDCU_DrvSt_RollCnt : 51|4@0+ (1,0) [0|15] "N/A"  ADCU
+ SG_ CDCU_DrvSt_Checksum : 63|8@0+ (1,0) [0|255] "N/A"  ADCU
+
+BO_ 536 CDCU_DriveDiag: 8 CDCU
+ SG_ CDCU_DrvCmdPerd_Err : 7|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_DrvCmdDrop_Err : 6|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_DrvCmdChksum_Err : 5|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_DrvCmdOffline_Err : 4|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_DrvCmdOverRge_Err : 3|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_MCUMsgPerd_Err : 15|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_MCUMsgDrop_Err : 14|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_MCUMsgChksum_Err : 13|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_MCUMsgOffline_Err : 12|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_MCUEnable_Err : 25|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_MCUThortAct_Err : 24|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_MCUMtrSpdAct_Err : 39|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_MCU_ErrCode : 47|8@0+ (1,0) [0|255] "N/A"  ADCU
+ SG_ CDCU_DrvDiag_RollCnt : 51|4@0+ (1,0) [0|15] "N/A"  ADCU
+ SG_ CDCU_DrvDiag_Checksum : 63|8@0+ (1,0) [0|255] "N/A"  ADCU
+
+BO_ 549 CDCU_DriveForce_St: 8 CDCU
+ SG_ CDCU_Drv_Force : 7|16@0+ (1,-30000) [-30000|30000] "N"  ADCU
+
+BO_ 533 CDCU_SteerStatus: 8 CDCU
+ SG_ CDCU_EPS_WorkMode : 7|4@0+ (1,0) [0|15] "N/A"  ADCU
+ SG_ CDCU_EPS_StrTrq : 15|8@0+ (0.1,-12.8) [-12.8|12.7] "Nm"  ADCU
+ SG_ CDCU_EPS_StrWhlAngle : 23|16@0+ (0.005,-90) [-90|237.675] "deg"  ADCU
+ SG_ CDCU_EPS_WhlSpd : 39|16@0+ (0.01,-180) [-180|475.35] "degps"  ADCU
+ SG_ EPS_ErrLevel : 55|4@0+ (1,0) [0|15] "N/A"  ADCU
+ SG_ CDCU_StrSt_RollCnt : 51|4@0+ (1,0) [0|15] "N/A"  ADCU
+ SG_ CDCU_StrSt_Checksum : 63|8@0+ (1,0) [0|255] "N/A"  ADCU
+
+BO_ 534 CDCU_SteerDiag: 8 CDCU
+ SG_ CDCU_StrCmdPerd_Err : 7|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_StrCmdDrop_Err : 6|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_StrCmdChksum_Err : 5|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_StrCmdOffline_Err : 4|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_StrCmdOverRge_Err : 3|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_EPSMsgPerd_Err : 15|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_EPSMsgDrop_Err : 14|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_EPSMsgChksum_Err : 13|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_EPSMsgOffline_Err : 12|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_EPSWorkMode_Err : 11|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_EPSStrAngle_Err : 10|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_StrDiag_RollCnt : 51|4@0+ (1,0) [0|15] "N/A"  ADCU
+ SG_ CDCU_StrDiag_Checksum : 63|8@0+ (1,0) [0|255] "N/A"  ADCU
+
+BO_ 545 CDCU_AntiCrshStatus: 8 CDCU
+ SG_ CDCU_FtCrashContact_St : 7|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_RrCrashContact_St : 6|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_FtCrashTrg_St : 5|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_RrCrashTrg_St : 4|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_FtCrashOpenCircuit_Err : 3|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_RrCrashOpenCircuit_Err : 2|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_EmgcyPark_St : 1|2@0+ (1,0) [0|3] "N/A"  ADCU
+ SG_ CDCU_CrashCheck_St : 15|2@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_OnlineTrip_Meter : 31|24@0+ (0.1,0) [0|1677721.5] "m"  ADCU
+ SG_ CDCU_AntiCrash_RollCnt : 51|4@0+ (1,0) [0|15] "N/A"  ADCU
+ SG_ CDCU_AntiCrash_Checksum : 63|8@0+ (1,0) [0|255] "N/A"  ADCU
+
+BO_ 627 CDCU_FtTireState: 8 CDCU
+ SG_ CDCU_LfFtTirePressure : 7|16@0+ (1,0) [0|65535] "Kpa"  ADCU
+ SG_ CDCU_LfFtTireTemp : 23|8@0+ (1,-50) [-50|205] "C"  ADCU
+ SG_ CDCU_RtFtTirePressure : 31|16@0+ (1,0) [0|65535] "Kpa"  ADCU
+ SG_ CDCU_RtFtTireTemp : 47|8@0+ (1,-50) [-50|205] "C"  ADCU
+ SG_ CDCU_FtTireState_RollCnt : 51|4@0+ (1,0) [0|15] "N/A"  ADCU
+ SG_ CDCU_FtTireState_Checksum : 63|8@0+ (1,0) [0|255] "N/A"  ADCU
+
+BO_ 628 CDCU_RrTireState: 8 CDCU
+ SG_ CDCU_LfRrTirePressure : 7|16@0+ (1,0) [0|65535] "Kpa"  ADCU
+ SG_ CDCU_LfRrTireTemp : 23|8@0+ (1,-50) [-50|205] "C"  ADCU
+ SG_ CDCU_RtRrTirePressure : 31|16@0+ (1,0) [0|65535] "Kpa"  ADCU
+ SG_ CDCU_RtRrTireTemp : 47|8@0+ (1,-50) [-50|205] "C"  ADCU
+ SG_ CDCU_RrTireState_RollCnt : 51|4@0+ (1,0) [0|15] "N/A"  ADCU
+ SG_ CDCU_RrTireState_Checksum : 63|8@0+ (1,0) [0|255] "N/A"  ADCU
+
+BO_ 629 CDCU_TireDiag: 8 CDCU
+ SG_ CDCU_LfFtLowVolt_Err : 7|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_RtFtLowVolt_Err : 6|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_LfRrLowVolt_Err : 5|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_RtRrLowVolt_Err : 4|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_LfFtSensorOffline_Err : 3|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_RtFtSensorOffline_Err : 2|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_LfRrSensorOffline_Err : 1|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_RtRrSensorOffline_Err : 0|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_ReceiverOffline_Err : 15|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_LfFtTireHighPressure_Err : 23|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_RtFtTireHighPressure_Err : 22|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_LfRrTireHighPressure_Err : 21|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_RtRrTireHighPressure_Err : 20|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_LfFtTireLowPressure_Err : 19|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_RtFtTireLowPressure_Err : 18|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_LfRrTireLowPressure_Err : 17|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_RtRrTireLowPressure_Err : 16|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_TireDiag_RollCnt : 51|4@0+ (1,0) [0|15] "N/A"  ADCU
+ SG_ CDCU_TireDiag_CheckSum : 63|8@0+ (1,0) [0|255] "N/A"  ADCU
+
+BO_ 633 CDCU_TireInfo: 8 CDCU
+ SG_ CDCU_TireLowPressure_Value : 7|8@0+ (10,0) [0|2550] "Kpa"  ADCU
+ SG_ CDCU_TireHighPressure_Value : 15|8@0+ (10,0) [0|2550] "Kpa"  ADCU
+ SG_ CDCU_StdTirePressure : 23|8@0+ (10,0) [0|2550] "Kpa"  ADCU
+ SG_ CDCU_TireInfo_RollCnt : 51|4@0+ (1,0) [0|15] "N/A"  ADCU
+ SG_ CDCU_TireInfo_Checksum : 63|8@0+ (1,0) [0|255] "N/A"  ADCU
+
+BO_ 576 CDCU_VehState: 8 CDCU
+ SG_ CDCU_Veh_RunMode : 7|4@0+ (1,0) [0|15] "N/A"  ADCU
+ SG_ CDCU_Veh_RunLockRsn : 3|2@0+ (1,0) [0|3] "N/A"  ADCU
+ SG_ CDCU_Veh_ErrLevel : 1|2@0+ (1,0) [0|3] "N/A"  ADCU
+ SG_ CDCU_FtCrash_St : 15|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_RrCrash_St : 14|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_VehEmgcySwh_St : 13|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_LvBat_LowVolt : 12|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_Bat_LowSOC : 11|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_BMS_ErrLevel : 10|2@0+ (1,0) [0|3] "N/A"  ADCU
+ SG_ CDCU_MCU_ErrLevel : 23|2@0+ (1,0) [0|3] "N/A"  ADCU
+ SG_ CDCU_EHB_ErrLevel : 21|2@0+ (1,0) [0|3] "N/A"  ADCU
+ SG_ CDCU_EPS_ErrLevel : 19|2@0+ (1,0) [0|3] "N/A"  ADCU
+ SG_ CDCU_EPB_ErrLevel : 17|2@0+ (1,0) [0|3] "N/A"  ADCU
+ SG_ CDCU_SIU_ErrLevel : 31|2@0+ (1,0) [0|3] "N/A"  ADCU
+ SG_ CDCU_LPDU_ErrLevel : 29|2@0+ (1,0) [0|3] "N/A"  ADCU
+ SG_ CDCU_TirePresrAlarm_St : 27|2@0+ (1,0) [0|3] "N/A"  ADCU
+ SG_ CDCU_CANBusOff_St : 25|2@0+ (1,0) [0|3] "N/A"  ADCU
+ SG_ CDCU_SegCodeDispOffline_Err : 39|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_LEDDispOfflie_Err : 38|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_ChgInhibit_Flt : 37|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_PwrUpInhibit_Flt : 36|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_ADEmgcyStop_St : 35|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_VehEmgcyStop_Reason : 34|3@0+ (1,0) [0|7] "N/A"  ADCU
+ SG_ CDCU_HPDU_ErrLevel : 53|2@0+ (1,0) [0|3] "N/A"  ADCU
+ SG_ CDCU_CBCU_ErrLevel : 55|2@0+ (1,0) [0|3] "N/A"  ADCU
+ SG_ CDCU_SOC_ErrLevel : 41|2@0+ (1,0) [0|3] "N/A"  ADCU
+ SG_ CDCU_VehSt_RollCnt : 51|4@0+ (1,0) [0|15] "N/A"  ADCU
+ SG_ CDCU_VehSt_Checksum : 63|8@0+ (1,0) [0|255] "N/A"  ADCU
+
+BO_ 339 CDCU_CBCU_State: 8 CDCU
+ SG_ CDCU_CBCU_HVPwrSupply_St : 7|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_CBCU_Veh_RunMode : 6|4@0+ (1,0) [0|15] "N/A"  ADCU
+ SG_ CDCU_CBCU_ChasPwrSupply_St : 2|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_CBCU_BMS_ChgConnectSt : 1|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_CBCU_BMS_ChgSt : 0|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_CBCU_BMS_VehBatSOC : 15|8@0+ (0.4,0) [0|102] "%"  ADCU
+ SG_ CDCU_CBCU_Veh_LongtdnalSpd : 23|16@0+ (0.00390625,0) [0|256] "Kmph"  ADCU
+ SG_ CDCU_CBCU_Veh_ErrLevel : 33|2@0+ (1,0) [0|3] "N/A"  ADCU
+ SG_ CDCU_CBCU_Sta_RollCnt : 51|4@0+ (1,0) [0|15] "N/A"  ADCU
+ SG_ CDCU_CBCU_Sta_Checksum : 63|8@0+ (1,0) [0|255] "N/A"  ADCU
+
+BO_ 537 CDCU_BodyStatus: 8 CDCU
+ SG_ CDCU_HeadLamp_St : 15|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_DblFlashLamp_St : 14|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_TurnLLamp_St : 13|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_TurnRLamp_St : 12|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_BackLamp_St : 11|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_Buzzer_St : 10|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_Horn_St : 9|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_RunLamp_St : 8|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_BrkLamp_St : 23|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_FogLamp_St : 22|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_SideLamp_St : 21|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_RearFillLamp_St : 20|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_CShapedLamp_St : 19|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_Fan_St : 18|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_WidthLamp_St : 31|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_Wiper_St : 30|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_WarningLamp_St : 29|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_FloodLight_St : 28|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_Siren_St : 27|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_StripLamp_St : 26|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_HighBeamLamp_St : 25|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_AutoLamp_St : 24|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_RedLamp_St : 39|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_YellowLamp_St : 38|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_GreenLamp_St : 37|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_SmallLamp1_St : 36|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_SmallLamp2_St : 35|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_WorkingLamp_St : 34|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_AB_Flag : 55|2@0+ (1,0) [0|3] "N/A"  ADCU
+ SG_ CDCU_BodyStatus_RollCnt : 51|4@0+ (1,0) [0|15] "N/A"  ADCU
+ SG_ CDCU_BodyStatus_Checksum : 63|8@0+ (1,0) [0|255] "N/A"  ADCU
+
+BO_ 592 CDCU_VehDyncState: 8 CDCU
+ SG_ CDCU_Veh_LongtdnalSpd : 23|16@0+ (0.00390625,0) [0|256] "Kmph"  ADCU
+ SG_ CDCU_Veh_LongtdnalAccSpd : 7|16@0+ (0.01,-40) [-40|615.35] "mps2"  ADCU
+ SG_ CDCU_Veh_Curvture : 39|16@0+ (0.0001,-3) [-3|3.5535] "1pm"  ADCU
+ SG_ CDCU_Veh_RunDir : 55|2@0+ (1,0) [0|3] "N/A"  ADCU
+ SG_ CDCU_VehDync_RollCnt : 51|4@0+ (1,0) [0|15] "N/A"  ADCU
+ SG_ CDCU__VehDync_Checksum : 63|8@0+ (1,0) [0|255] "N/A"  ADCU
+
+BO_ 593 CDCU_VehFtWhlSpd: 8 CDCU
+ SG_ CDCU_Veh_LfFtWhlSpd : 7|16@0+ (0.01,0) [0|655.35] "kmph"  ADCU
+ SG_ CDCU_Veh_RtFtWhlSpd : 23|16@0+ (0.01,0) [0|655.35] "kmph"  ADCU
+ SG_ CDCU_Veh_LfFtWhlSpdValid : 55|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_Veh_RtFtWhlSpdValid : 54|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_FtWhlSpd_RollCnt : 51|4@0+ (1,0) [0|15] "N/A"  ADCU
+ SG_ CDCU_FtWhlSpd_Checksum : 63|8@0+ (1,0) [0|255] "N/A"  ADCU
+
+BO_ 594 CDCU_VehRrWhlSpd: 8 CDCU
+ SG_ CDCU_Veh_LfRrWhlSpd : 7|16@0+ (0.01,0) [0|655.35] "kmph"  ADCU
+ SG_ CDCU_Veh_RtRrWhlSpd : 23|16@0+ (0.01,0) [0|655.35] "kmph"  ADCU
+ SG_ CDCU_Veh_LfRrWhlSpdValid : 55|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_Veh_RtRrWhlSpdValid : 54|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_RrWhlSpd_RollCnt : 51|4@0+ (1,0) [0|15] "N/A"  ADCU
+ SG_ CDCU_RrWhlSpd_Checksum : 63|8@0+ (1,0) [0|255] "N/A"  ADCU
+
+BO_ 624 CDCU_RemoteInfo1: 8 CDCU
+ SG_ CDCU_RmtChn1_Freq : 7|8@0+ (2,0) [0|510] "Hz"  ADCU
+ SG_ CDCU_RmtChn1_Duty : 15|16@0+ (0.01,0) [0|655.35] "%"  ADCU
+ SG_ CDCU_RmtChn2_Freq : 31|8@0+ (2,0) [0|510] "Hz"  ADCU
+ SG_ CDCU_RmtChn2_Duty : 39|16@0+ (0.01,0) [0|655.35] "%"  ADCU
+ SG_ CDCU_RmtInfo1_RollCnt : 51|4@0+ (1,0) [0|15] "N/A"  ADCU
+ SG_ CDCU_RmtInfo1_Checksum : 63|8@0+ (1,0) [0|255] "N/A"  ADCU
+
+BO_ 625 CDCU_RemoteInfo2: 8 CDCU
+ SG_ CDCU_RmtChn3_Freq : 7|8@0+ (2,0) [0|510] "Hz"  ADCU
+ SG_ CDCU_RmtChn3_Duty : 15|16@0+ (0.01,0) [0|655.35] "%"  ADCU
+ SG_ CDCU_RmtChn4_Freq : 31|8@0+ (2,0) [0|510] "Hz"  ADCU
+ SG_ CDCU_RmtChn4_Duty : 39|16@0+ (0.01,0) [0|655.35] "%"  ADCU
+ SG_ CDCU_RmtInfo2_RollCnt : 51|4@0+ (1,0) [0|15] "N/A"  ADCU
+ SG_ CDCU_RmtInfo2_Checksum : 63|8@0+ (1,0) [0|255] "N/A"  ADCU
+
+BO_ 626 CDCU_RemoteInfo3: 8 CDCU
+ SG_ CDCU_RmtChn5_Freq : 7|8@0+ (2,0) [0|510] "Hz"  ADCU
+ SG_ CDCU_RmtChn5_Duty : 15|16@0+ (0.01,0) [0|655.35] "%"  ADCU
+ SG_ CDCU_RmtChn6_Freq : 31|8@0+ (2,0) [0|510] "Hz"  ADCU
+ SG_ CDCU_RmtChn6_Duty : 39|16@0+ (0.01,0) [0|655.35] "%"  ADCU
+ SG_ CDCU_RmtInfo3_RollCnt : 51|4@0+ (1,0) [0|15] "N/A"  ADCU
+ SG_ CDCU_RmtInfo3_Checksum : 63|8@0+ (1,0) [0|255] "N/A"  ADCU
+
+BO_ 631 CDCU_RemoteInfo4: 8 CDCU
+ SG_ CDCU_RmtChn7_Freq : 7|8@0+ (2,0) [0|510] "Hz"  ADCU
+ SG_ CDCU_RmtChn7_Duty : 15|16@0+ (0.01,0) [0|655.35] "%"  ADCU
+ SG_ CDCU_RmtChn8_Freq : 31|8@0+ (2,0) [0|510] "Hz"  ADCU
+ SG_ CDCU_RmtChn8_Duty : 39|16@0+ (0.01,0) [0|655.35] "%"  ADCU
+ SG_ CDCU_RmtInfo4_RollCnt : 51|4@0+ (1,0) [0|15] "N/A"  ADCU
+ SG_ CDCU_RmtInfo4_Checksum : 63|8@0+ (1,0) [0|255] "N/A"  ADCU
+
+BO_ 630 CDCU_RemoteDiag: 8 CDCU
+ SG_ CDCU_SIUMsgPerd_Err : 7|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_SIUMsgDrop_Err : 6|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_SIUMsgChksum_Err : 5|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_SIUMsgOffline_Err : 4|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_RmtChn1Freq_Err : 15|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_RmtChn1Duty_Err : 14|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_RmtChn2Freq_Err : 13|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_RmtChn2Duty_Err : 12|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_RmtChn3Freq_Err : 11|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_RmtChn3Duty_Err : 10|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_RmtChn4Freq_Err : 9|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_RmtChn4Duty_Err : 8|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_RmtChn5Freq_Err : 23|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_RmtChn5Duty_Err : 22|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_RmtDiag_RollCnt : 51|4@0+ (1,0) [0|15] "N/A"  ADCU
+ SG_ CDCU_RmtDiag_Checksum : 63|8@0+ (1,0) [0|255] "N/A"  ADCU
+
+BO_ 596 CDCU_TotalTripMeter: 8 CDCU
+ SG_ CDCU_TotalTrip_Meter : 7|16@0+ (0.1,0) [0|6553.5] "Km"  ADCU
+ SG_ CDCU_Remain_Mileage : 23|8@0+ (1,0) [0|254] "Km"  ADCU
+ SG_ CDCU_TotalODO_Meter : 31|24@0+ (0.1,0) [0|1677721.5] "Km"  ADCU
+ SG_ CDCU_TotalTripODO_RollCnt : 51|4@0+ (1,0) [0|15] "N/A"  ADCU
+ SG_ CDCU_TotalTripODO_Checksum : 63|8@0+ (1,0) [0|255] "N/A"  ADCU
+
+BO_ 597 CDCU_RmtDrvTripMeter: 8 CDCU
+ SG_ CDCU_RmtDrvTrip_Meter : 7|16@0+ (0.1,0) [0|6553.5] "Km"  ADCU
+ SG_ CDCU_RmtDrvODO_Meter : 31|24@0+ (0.1,0) [0|1677721.5] "Km"  ADCU
+ SG_ CDCU_RmtDrvTripODO_RollCnt : 51|4@0+ (1,0) [0|15] "N/A"  ADCU
+ SG_ CDCU_RmtDrvTripODO_Checksum : 63|8@0+ (1,0) [0|255] "N/A"  ADCU
+
+BO_ 598 CDCU_AutoDrvTripMeter: 8 CDCU
+ SG_ CDCU_AutoDrvTrip_Meter : 7|16@0+ (0.1,0) [0|6553.5] "Km"  ADCU
+ SG_ CDCU_AutoDrvODO_Meter : 31|24@0+ (0.1,0) [0|1677721.5] "Km"  ADCU
+ SG_ CDCU_AutoDrvTripODO_RollCnt : 51|4@0+ (1,0) [0|15] "N/A"  ADCU
+ SG_ CDCU_AutoDrvTripODO_Checksum : 63|8@0+ (1,0) [0|255] "N/A"  ADCU
+
+BO_ 599 CDCU_CldDrvTripMeter: 8 CDCU
+ SG_ CDCU_CldDrvTrip_Meter : 7|16@0+ (0.1,0) [0|6553.5] "Km"  ADCU
+ SG_ CDCU_CldDrvODO_Meter : 31|24@0+ (0.1,0) [0|1677721.5] "Km"  ADCU
+ SG_ CDCU_CldDrvTripODO_RollCnt : 51|4@0+ (1,0) [0|15] "N/A"  ADCU
+ SG_ CDCU_CldDrvTripODO_Checksum : 63|8@0+ (1,0) [0|255] "N/A"  ADCU
+
+BO_ 672 CDCU_VehicleVIN_Old: 8 CDCU
+ SG_ CDCU_Veh_VIN : 7|32@0+ (1,0) [0|0] "N/A"  ADCU
+ SG_ CDCU_HW_Version : 39|8@0+ (0.1,0) [0|25.5] "N/A"  ADCU
+ SG_ CDCU_SW_Version : 47|12@0+ (0.01,0) [0|40.95] "N/A"  ADCU
+ SG_ CDCU_VehVIN_RollCnt : 51|4@0+ (1,0) [0|15] "N/A"  ADCU
+ SG_ CDCU_VehVIN_Checksum : 63|8@0+ (1,0) [0|255] "N/A"  ADCU
+
+BO_ 677 CDCU_VehicleVIN_Part1: 8 CDCU
+ SG_ CDCU_VehVIN_C1 : 7|8@0+ (1,0) [0|255] "N/A"  ADCU
+ SG_ CDCU_VehVIN_C2 : 15|8@0+ (1,0) [0|255] "N/A"  ADCU
+ SG_ CDCU_VehVIN_C3 : 23|8@0+ (1,0) [0|255] "N/A"  ADCU
+ SG_ CDCU_VehVIN_C4 : 31|8@0+ (1,0) [0|255] "N/A"  ADCU
+ SG_ CDCU_VehVIN_C5 : 39|8@0+ (1,0) [0|255] "N/A"  ADCU
+ SG_ CDCU_VehVIN_C6 : 47|8@0+ (1,0) [0|255] "N/A"  ADCU
+ SG_ CDCU_VehVIN_C7 : 55|8@0+ (1,0) [0|255] "N/A"  ADCU
+ SG_ CDCU_VINPart1_Checksum : 63|8@0+ (1,0) [0|255] "N/A"  ADCU
+
+BO_ 678 CDCU_VehicleVIN_Part2: 8 CDCU
+ SG_ CDCU_VehVIN_C8 : 7|8@0+ (1,0) [0|255] "N/A"  ADCU
+ SG_ CDCU_VehVIN_C9 : 15|8@0+ (1,0) [0|255] "N/A"  ADCU
+ SG_ CDCU_VehVIN_C10 : 23|8@0+ (1,0) [0|255] "N/A"  ADCU
+ SG_ CDCU_VehVIN_C11 : 31|8@0+ (1,0) [0|255] "N/A"  ADCU
+ SG_ CDCU_VehVIN_D12_17 : 39|24@0+ (1,0) [0|16777215] "N/A"  ADCU
+ SG_ CDCU_VINPart2_Checksum : 63|8@0+ (1,0) [0|255] "N/A"  ADCU
+
+BO_ 280 CCld_DrvCmd: 8 ADCU
+ SG_ CCld_CtrlActive : 7|1@0+ (1,0) [0|1] "N/A"  CDCU
+ SG_ CCld_PrkEnable : 6|1@0+ (1,0) [0|1] "N/A"  CDCU
+ SG_ CCld_DriveMode : 5|2@0+ (1,0) [0|3] "N/A"  CDCU
+ SG_ CCld_TgtGear : 3|4@0+ (1,0) [0|15] "N/A"  CDCU
+ SG_ CCld_TgtThrotVal : 15|8@0+ (0.4,0) [0|102] "%"  CDCU
+ SG_ CCld_TgtBrkVal : 23|8@0+ (0.4,0) [0|102] "%"  CDCU
+ SG_ CCld_TgtStrAngle : 31|16@0+ (0.1,-1000) [-1000|5553.5] "deg"  CDCU
+ SG_ CCld_CrashClear_Cmd : 47|1@0+ (1,0) [0|1] "N/A"  CDCU
+ SG_ CCld_EmgcSwhClear_Cmd : 46|1@0+ (1,0) [0|1] "N/A"  CDCU
+ SG_ CCld_USR_Cmd : 45|2@0+ (1,0) [0|3] "N/A"  CDCU
+ SG_ CCld_SlowStop_Cmd : 43|2@0+ (1,0) [0|3] "N/A"  CDCU
+ SG_ CCld_EmergStop_Cmd : 41|2@0+ (1,0) [0|3] "N/A"  CDCU
+ SG_ CCld_Drive_TakeoverConfirm : 52|1@0+ (1,0) [0|1] "N/A"  CDCU
+ SG_ CCld_DrvCmd_RollCnt : 51|4@0+ (1,0) [0|15] "N/A"  CDCU
+ SG_ CCld_DrvCmd_Checksum : 63|8@0+ (1,0) [0|255] "N/A"  CDCU
+
+BO_ 281 CCld_BodyCmd: 8 ADCU
+ SG_ CCld_Wiper_Cmd : 20|1@0+ (1,0) [0|1] "N/A"  CDCU
+ SG_ CCld_ChargeCover_Cmd : 17|2@0+ (1,0) [0|3] "N/A"  CDCU
+ SG_ CCld_WidthLamp_Cmd : 34|1@0+ (1,0) [0|1] "N/A"  CDCU
+ SG_ CCld_BrkLamp_Cmd : 33|1@0+ (1,0) [0|1] "N/A"  CDCU
+ SG_ CCld_FogLamp_Cmd : 32|1@0+ (1,0) [0|1] "N/A"  CDCU
+ SG_ CCld_HeadLamp_Cmd : 47|1@0+ (1,0) [0|1] "N/A"  CDCU
+ SG_ CCld_DblFlashLamp_Cmd : 46|1@0+ (1,0) [0|1] "N/A"  CDCU
+ SG_ CCld_TurnLLamp_Cmd : 45|1@0+ (1,0) [0|1] "N/A"  CDCU
+ SG_ CCld_TurnRLamp_Cmd : 44|1@0+ (1,0) [0|1] "N/A"  CDCU
+ SG_ CCld_BackLamp_Cmd : 43|1@0+ (1,0) [0|1] "N/A"  CDCU
+ SG_ CCld_Buzzer_Cmd : 42|1@0+ (1,0) [0|1] "N/A"  CDCU
+ SG_ CCld_Horn_Cmd : 41|1@0+ (1,0) [0|1] "N/A"  CDCU
+ SG_ CCld_RunLamp_Cmd : 40|1@0+ (1,0) [0|1] "N/A"  CDCU
+ SG_ CCld_LampCmd_RollCnt : 51|4@0+ (1,0) [0|15] "N/A"  CDCU
+ SG_ CCld_LampCmd_Checksum : 63|8@0+ (1,0) [0|255] "N/A"  CDCU
+
+BO_ 854 CDCU_AC_State1: 8 CDCU
+ SG_ AC_Active_St : 7|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ AC_Direction : 6|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ AC_FastDischarge_St : 1|2@0+ (1,0) [0|3] "N/A"  ADCU
+ SG_ AC_MtrTemp : 15|8@0+ (1,-40) [-40|215] "degC"  ADCU
+ SG_ AC_Temp : 23|8@0+ (1,-40) [-40|215] "degC"  ADCU
+ SG_ AC_Volt : 47|10@0+ (1,0) [0|1024] "V"  ADCU
+ SG_ AC_ErrCode : 39|8@0+ (1,0) [0|255] "N/A"  ADCU
+ SG_ AC_ErrLevel : 53|2@0+ (1,0) [0|3] "N/A"  ADCU
+ SG_ AC_State1_RollCnt : 51|4@0+ (1,0) [0|15] "N/A"  ADCU
+ SG_ AC_State1_CheckSum : 63|8@0+ (1,0) [0|255] "N/A"  ADCU
+
+BO_ 855 CDCU_AC_State2: 8 CDCU
+ SG_ AC_MtrCurt : 7|16@0+ (0.1,-3000) [-3000|3553.5] "A"  ADCU
+ SG_ AC_MtrTurque : 23|16@0+ (0.1,-3000) [-3000|3553.5] "Nm"  ADCU
+ SG_ AC_MtrSpd : 39|16@0+ (1,0) [0|65535] "rpm"  ADCU
+ SG_ AC_State2_RollCnt : 51|4@0+ (1,0) [0|15] "N/A"  ADCU
+ SG_ AC_State2_CheckSum : 63|8@0+ (1,0) [0|255] "N/A"  ADCU
+
+BO_ 858 CDCU_WP_State1: 8 CDCU
+ SG_ WP_Active_St : 7|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ WP_Direction : 6|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ WP_FastDischarge_St : 1|2@0+ (1,0) [0|3] "N/A"  ADCU
+ SG_ WP_MtrTemp : 15|8@0+ (1,-40) [-40|215] "degC"  ADCU
+ SG_ WP_Temp : 23|8@0+ (1,-40) [-40|215] "degC"  ADCU
+ SG_ WP_Volt : 47|10@0+ (1,0) [0|1024] "V"  ADCU
+ SG_ WP_ErrCode : 39|8@0+ (1,0) [0|255] "N/A"  ADCU
+ SG_ WP_ErrLevel : 53|2@0+ (1,0) [0|3] "N/A"  ADCU
+ SG_ WP_State1_RollCnt : 51|4@0+ (1,0) [0|15] "N/A"  ADCU
+ SG_ WP_State1_CheckSum : 63|8@0+ (1,0) [0|255] "N/A"  ADCU
+
+BO_ 859 CDCU_WP_State2: 8 CDCU
+ SG_ WP_MtrCurt : 7|16@0+ (0.1,-3000) [-3000|3553.5] "A"  ADCU
+ SG_ WP_MtrTurque : 23|16@0+ (0.1,-3000) [-3000|3553.5] "Nm"  ADCU
+ SG_ WP_MtrSpd : 39|16@0+ (1,0) [0|65535] "rpm"  ADCU
+ SG_ WP_State2_RollCnt : 51|4@0+ (1,0) [0|15] "N/A"  ADCU
+ SG_ WP_State2_CheckSum : 63|8@0+ (1,0) [0|255] "N/A"  ADCU
+
+BO_ 861 CDCU_OP_State1: 8 CDCU
+ SG_ OP_Active_St : 7|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ OP_Direction : 6|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ OP_FastDischarge_St : 1|2@0+ (1,0) [0|3] "N/A"  ADCU
+ SG_ OP_MtrTemp : 15|8@0+ (1,-40) [-40|215] "degC"  ADCU
+ SG_ OP_Temp : 23|8@0+ (1,-40) [-40|215] "degC"  ADCU
+ SG_ OP_Volt : 47|10@0+ (1,0) [0|1024] "V"  ADCU
+ SG_ OP_ErrCode : 39|8@0+ (1,0) [0|255] "N/A"  ADCU
+ SG_ OP_ErrLevel : 53|2@0+ (1,0) [0|3] "N/A"  ADCU
+ SG_ OP_State1_RollCnt : 51|4@0+ (1,0) [0|15] "N/A"  ADCU
+ SG_ OP_State1_CheckSum : 63|8@0+ (1,0) [0|255] "N/A"  ADCU
+
+BO_ 862 CDCU_OP_State2: 8 CDCU
+ SG_ OP_MtrCurt : 7|16@0+ (0.1,-3000) [-3000|3553.5] "A"  ADCU
+ SG_ OP_MtrTurque : 23|16@0+ (0.1,-3000) [-3000|3553.5] "Nm"  ADCU
+ SG_ OP_MtrSpd : 39|16@0+ (1,0) [0|65535] "rpm"  ADCU
+ SG_ OP_State2_RollCnt : 51|4@0+ (1,0) [0|15] "N/A"  ADCU
+ SG_ OP_State2_CheckSum : 63|8@0+ (1,0) [0|255] "N/A"  ADCU
+
+BO_ 832 CDCU_DCDC1_Info: 8 CDCU
+ SG_ DCDC1_System_Status : 2|3@0+ (1,0) [0|7] "N/A"  ADCU
+ SG_ DCDC1_Work_Status : 4|2@0+ (1,0) [0|3] "N/A"  ADCU
+ SG_ DCDC1_ErrLevel : 7|3@0+ (1,0) [0|7] "N/A"  ADCU
+ SG_ DCDC1_Temp : 15|8@0+ (1,-40) [-40|215] "N/A"  ADCU
+ SG_ DCDC1_Output_Volt : 23|12@0+ (0.05,0) [0|204.75] "V"  ADCU
+ SG_ DCDC1_Output_Cur : 27|12@0+ (0.05,-100) [-100|104.75] "A"  ADCU
+ SG_ DCDC1_ErrCode : 47|8@0+ (1,0) [0|255] "N/A"  ADCU
+ SG_ DCDC1_State_RollCnt : 51|4@0+ (1,0) [0|15] "N/A"  ADCU
+ SG_ DCDC1_State_CheckSum : 63|8@0+ (1,0) [0|255] "N/A"  ADCU
+
+BO_ 579 CDCU_ElcAccessoryCom_Diag: 8 CDCU
+ SG_ CDCU_DCDCMsgPerd_Err : 7|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_DCDCMsgChksum_Err : 6|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_DCDCMsgOffline_Err : 5|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_CBCUMsgPerd_Err : 4|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_CBCUMsgChksum_Err : 3|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_CBCUMsgOffline_Err : 2|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_WPMsgPerd_Err : 1|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_WPMsgChksum_Err : 0|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_WPMsgOffline_Err : 15|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_OPMsgPerd_Err : 14|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_OPMsgChksum_Err : 13|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_OPMsgOffline_Err : 12|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_FCUMsgPerd_Err : 11|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_FCUMsgChksum_Err : 10|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_FCUMsgOffline_Err : 9|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_ElcAccessoryCom_RollCnt : 51|4@0+ (1,0) [0|15] "N/A"  ADCU
+ SG_ CDCU_ElcAccessoryCom_CheckSum : 63|8@0+ (1,0) [0|255] "N/A"  ADCU
+
+BO_ 580 CDCU_DriverOperation_St: 8 CDCU
+ SG_ CDCU_DriverAccPed_Swt : 7|8@0+ (1,0) [0|1] ""  ADCU
+ SG_ CDCU_DriverAccPed_Raw : 15|8@0+ (0.4,0) [0|100] "%"  ADCU
+ SG_ CDCU_DriverBrkPed_Raw : 23|8@0+ (0.4,0) [0|100] "%"  ADCU
+ SG_ CDCU_KeyON_St : 28|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_KeyStart_St : 27|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_DriverGear_St : 26|2@0+ (1,0) [0|3] "N/A"  ADCU
+ SG_ CDCU_DriverParkSwt_St : 24|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_DriverSteerTrq : 39|8@0+ (0.1,-12.8) [-12.8|12.7] "Nm"  ADCU
+ SG_ CDCU_DriverOperation_RollCnt : 51|4@0+ (1,0) [0|15] "N/A"  ADCU
+ SG_ CDCU_DriverOperation_CheckSum : 63|8@0+ (1,0) [0|255] "N/A"  ADCU
+
+BO_ 581 CDCU_LampCtrl_Req: 8 CDCU
+ SG_ CDCU_HeadLamp_Req : 7|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_DblFlashLamp_Req : 6|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_TurnLLamp_Req : 5|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_TurnRLamp_Req : 4|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_BackLamp_Req : 3|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_RunLamp_Req : 2|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_BrkLamp_Req : 1|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_WidthLamp_Req : 0|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ CDCU_LampCtrl_RollCnt : 51|4@0+ (1,0) [0|15] "N/A"  ADCU
+ SG_ CDCU_LampCtrl_CheckSum : 63|8@0+ (1,0) [0|255] "N/A"  ADCU
+
+BO_ 794 CDCU_MCU_ErrInfo: 8 CDCU
+ SG_ MCU_OverVlt_Warning : 7|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ MCU_UnderVlt_Warning : 6|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ MCU_OverVlt_Err : 5|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ MCU_UnderVlt_Err : 4|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ MCU_ECUOverVlt_Err : 3|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ MCU_ECUUnderVlt_Err : 2|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ MCU_ECUOverTemp_Warning : 1|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ MCU_ECUOverTemp_Err : 0|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ MCU_OverCurt_Err : 15|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ MCU_PwrModule_Err : 14|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ MCU_HW_Err : 13|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ MCU_SW_Err : 12|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ MCU_MtrOverTemp_Warning : 11|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ MCU_MtrOverTemp_Err : 10|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ MCU_MtrInternal_Err : 9|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ MCU_MtrOutCtrl_Err : 8|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ MCU_PhaseOverCurt_Err : 23|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ MCU_OverSpd_Warning : 22|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ MCU_OverSpd_Err : 21|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ MCU_LossPhase_Err : 20|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ MCU_MtrBlock_Err : 19|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ MCU_Encoder_Err : 18|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ MCU_CrutSensor_Err : 17|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ MCU_PhaseCrutSensor_Err : 16|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ MCU_MtrTempSensor_Err : 31|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ MCU_ECUTempSensor_Err : 30|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ MCU_MegBrkOpenCircuit_Err : 29|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ MCU_MegBrkShortCircuit_Err : 28|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ MCU_SelfCheck_Err : 27|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ MCU_CurtSample_Err : 26|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ MCU_QuickDischg_Err : 25|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ MCU_DrvCmd_Err : 24|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ MCU_HLWakeup_Err : 39|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ MCU_CtrlMsgChecksum_Err : 38|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ MCU_CtrlMsgComTimeOut_Err : 37|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ MCU_Self_ErrCode : 43|8@0+ (1,0) [0|255] "N/A"  ADCU
+ SG_ MCU_ErrInfo_RollCnt : 51|4@0+ (1,0) [0|15] "N/A"  ADCU
+ SG_ MCU_ErrInfo_Checksum : 63|8@0+ (1,0) [0|255] "N/A"  ADCU
+
+BO_ 1570 CDCU_EHB_ErrInfo: 8 CDCU
+ SG_ EHB_ECUOverVlt_Warning : 7|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ EHB_ECUUnderVlt_Warning : 6|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ EHB_ECUOverVlt_Err : 5|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ EHB_ECUUnderVlt_Err : 4|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ EHB_ECUOverTemp_Warning : 3|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ EHB_ECUOverTemp_Err : 2|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ EHB_HW_Err : 1|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ EHB_SW_Err : 0|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ EHB_PhaseOverCurt_Err : 15|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ EHB_MtrOverTemp_Warning : 14|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ EHB_MtrOverTemp_Err : 13|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ EHB_MtrInternal_Err : 12|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ EHB_LossPhase_Err : 11|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ EHB_MtrBlock_Err : 10|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ EHB_EncoderOrHall_Err : 9|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ EHB_PressurSensor_Err : 8|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ EHB_BrkFldSensor_Err : 23|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ EHB_Displacemnt_Err : 22|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ EHB_PhaseSensor_Err : 21|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ EHB_ECUCurtSensor_Err : 20|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ EHB_MtrTempSensor_Err : 19|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ EHB_ECUTempSensor_Err : 18|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ EHB_SelfCheck_Err : 17|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ EHB_LowBrkFld_Warning : 16|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ EHB_RackZeroPosion_Err : 31|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ EHB_RackPosion_Err : 30|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ EHB_PressurFlw_Warning : 29|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ EHB_PressurFlw_Err : 28|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ EHB_MtrPosion_Err : 27|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ EHB_LoadMismatch_Err : 26|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ EHB_BrkCmdOverTime_Err : 25|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ EHB_HLWakeup_Err : 24|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ EHB_CtrlMsgChecksum_Err : 39|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ EHB_CtrlMsgComTimeOut_Err : 38|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ EHB_StateMsgChecksum_Err : 37|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ EHB_StateMsgComTimeOut_Err : 36|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ EHB_ECUCali_Err : 35|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ EHB_ECUEOLCali_Err : 34|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ EHB_Self_ErrCode : 43|8@0+ (1,0) [0|255] "N/A"  ADCU
+ SG_ EHB_ErrInfo_RollCnt : 51|4@0+ (1,0) [0|15] "N/A"  ADCU
+ SG_ EHB_ErrInfo_Checksum : 63|8@0+ (1,0) [0|255] "N/A"  ADCU
+
+BO_ 1028 CDCU_EPS_ErrInfo: 8 CDCU
+ SG_ EPS_ECUOverVlt_Err : 7|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ EPS_ECUUnderVlt_Err : 6|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ EPS_ECUOverTemp_Warning : 5|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ EPS_ECUOverTemp_Err : 4|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ EPS_ECUOverCurt_Err : 3|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ EPS_PwrModule_Err : 2|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ EPS_HW_Err : 1|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ EPS_SW_Err : 0|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ EPS_MtrOverVlt_Err : 15|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ EPS_MtrUnderVlt_Err : 14|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ EPS_MtrOverCurt_Err : 13|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ EPS_MtrOverTemp_Warning : 12|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ EPS_MtrOverTemp_Err : 11|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ EPS_MtrInternal_Err : 10|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ EPS_LossPhase_Err : 9|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ EPS_MtrBlock_Err : 8|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ EPS_Encoder_Err : 23|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ EPS_AngleSensor_Err : 22|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ EPS_MtrCurtSensor_Err : 21|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ EPS_ECUCurtSensor_Err : 20|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ EPS_TrqSensor_Err : 19|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ EPS_MtrTempSensor_Err : 18|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ EPS_ECUTempSensor_Err : 17|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ EPS_CtrlCmdOutRge_Err : 16|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ EPS_HLWakeup_Err : 31|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ EPS_CtrlMsgChecksum_Err : 30|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ EPS_CtrlMsgComTimeOut_Err : 29|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ EPS_SelfCheck_Err : 28|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ EPS_AssistDisorder_Err : 27|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ EPS_AngelOverLim_Err : 26|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ EPS_StrWhlAngleCali_Err : 25|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ EPS_RtrAngleCali_Err : 24|1@0+ (1,0) [0|1] "N/A"  ADCU
+ SG_ EPS_Self_ErrCode : 43|8@0+ (1,0) [0|255] "N/A"  ADCU
+ SG_ EPS_ErrInfo_RollCnt : 51|4@0+ (1,0) [0|15] "N/A"  ADCU
+ SG_ EPS_ErrInfo_Checksum : 63|8@0+ (1,0) [0|255] "N/A"  ADCU
+
+
+
+CM_ SG_ 279 ADCU_ADVehPwrup_Cmd "自动驾驶总电源上下电指令";
+CM_ SG_ 279 ADCU_ADChasPwrup_Cmd "自动驾驶底盘上下电指令";
+CM_ SG_ 279 ADCU_AD12VMCPwrup_Cmd "自动驾驶12V上下电指令(自动驾驶主路)";
+CM_ SG_ 279 ADCU_AD12VRCPwrup_Cmd "自动驾驶12V上下电指令(预留)";
+CM_ SG_ 279 ADCU_AD24VMCPwrup_Cmd "自动驾驶24V上下电指令";
+CM_ SG_ 279 ADCU_ADPA12VPwrup_Cmd "自动驾驶警务12V上下电指令(预留)";
+CM_ SG_ 279 ADCU_ADPA24VPwrup_Cmd "自动驾驶警务24V上下电指令(预留)";
+CM_ SG_ 279 ADCU_AD12VSC1Pwrup_Cmd "自动驾驶支路12V_1上下电指令";
+CM_ SG_ 279 ADCU_AD12VSC2Pwrup_Cmd "自动驾驶支路12V_2上下电指令";
+CM_ SG_ 279 ADCU_AD12VSC3Pwrup_Cmd "自动驾驶支路12V_3上下电指令";
+CM_ SG_ 279 ADCU_AD12VSC4Pwrup_Cmd "自动驾驶支路12V_4上下电指令";
+CM_ SG_ 279 ADCU_AD12VSC5Pwrup_Cmd "自动驾驶支路12V_5上下电指令";
+CM_ SG_ 279 ADCU_AD12VSC6Pwrup_Cmd "自动驾驶支路12V_6上下电指令";
+CM_ SG_ 279 ADCU_AD12VMCPwrdownCnfm_Cmd "自动驾驶12V供电关闭确认(自动驾驶主路)
+CDCU发送自动驾驶12V供电关闭请求后，等待此信号确认，收到确认指令立即下电。如在一定时间内（最长30s）未收到确认指令，停止等待，执行下电。下同。";
+CM_ SG_ 279 ADCU_AD12VRCPwrdownCnfm_Cmd "自动驾驶12V供电关闭确认(预留)";
+CM_ SG_ 279 ADCU_AD24VMCPwrdownCnfm_Cmd "自动驾驶24V供电关闭确认";
+CM_ SG_ 279 ADCU_ADPA12VPwrdownCnfm_Cmd "自动驾驶警务12v供电关闭确认(预留)";
+CM_ SG_ 279 ADCU_ADPA24VPwrdownCnfm_Cmd "自动驾驶警务24v供电关闭确认(预留)";
+CM_ SG_ 279 ADCU_ADPwrdownInhibit_Cmd "自动驾驶电源禁止下电指令";
+CM_ SG_ 279 ADCU_ADChasLP_Cmd "底盘待机低功耗模式指令";
+CM_ SG_ 279 ADCU_WLChgStop_Cmd "无线充电停止指令";
+CM_ SG_ 279 ADCU_PwrCmd_RollCnt "循环计数";
+CM_ SG_ 279 ADCU_PwrCmd_Checksum "校验和";
+CM_ SG_ 273 ADCU_Brk_Active "行车制动控制激活
+上升沿触发激活，下降沿触发取消激活";
+CM_ SG_ 273 ADCU_Brk_CtrlMode "制动控制模式选择";
+CM_ SG_ 273 ADCU_Brk_TgtPedpos "目标制动踏板开度";
+CM_ SG_ 273 ADCU_Brk_TgtPress "目标制动压力";
+CM_ SG_ 273 ADCU_Brk_TgtAccSpd "目标制动减速度(预留)";
+CM_ SG_ 273 ADCU_SlowStop_Cmd "缓停控制";
+CM_ SG_ 273 ADCU_BrkCmd_RollCnt "循环计数";
+CM_ SG_ 273 ADCU_BrkCmd_Checksum "校验和";
+CM_ SG_ 274 ADCU_Prk_Active "驻车制动控制激活
+上升沿触发激活，下降沿触发取消激活";
+CM_ SG_ 274 ADCU_Prk_Enable "驻车使能";
+CM_ SG_ 274 ADCU_PrkCmd_RollCnt "循环计数";
+CM_ SG_ 274 ADCU_PrkCmd_Checksum "校验和";
+CM_ SG_ 275 ADCU_Str_Active "转向控制激活
+上升沿触发激活，下降沿触发取消激活";
+CM_ SG_ 275 ADCU_Str_CtrlMode "转向控制模式";
+CM_ SG_ 275 ADCU_Str_TgtAngle "目标前轮转角";
+CM_ SG_ 275 ADCU_Str_TgtCurvature "目标运动曲率(暂不支持)";
+CM_ SG_ 275 ADCU_Str_TgtAngleSpd "目标转向角速度";
+CM_ SG_ 275 ADCU_StrCmd_RollCnt "循环计数";
+CM_ SG_ 275 ADCU_StrCmd_Checksum "校验和";
+CM_ SG_ 276 ADCU_Drv_Active "驱动控制激活
+上升沿触发激活，下降沿触发取消激活";
+CM_ SG_ 276 ADCU_Drv_CtrlMode "驱动控制模式选择";
+CM_ SG_ 276 ADCU_Drv_TgtGear "目标档位";
+CM_ SG_ 276 ADCU_Drv_TgtPedpos "目标油门大小
+考虑电机反拖制动功能，油门支持负目标值（受限电机控制器，当前状态不支持电机反拖制动功能，且仅能工作在油门控制模式下）";
+CM_ SG_ 276 ADCU_Drv_TgtVehSpd0 "目标车速";
+CM_ SG_ 276 ADCU_Drv_TgtVehAccSpd "当前目标加速度大小";
+CM_ SG_ 276 ADCU_Drv_VehSpdLimit "限速";
+CM_ SG_ 276 ADCU_USR_Cmd "打开超声波雷达功能";
+CM_ SG_ 276 ADCU_Drive_TakeoverConfirm "避撞后的同向驶离接管确认标志位";
+CM_ SG_ 276 ADCU_DrvCmd0_RollCnt "循环计数";
+CM_ SG_ 276 ADCU_DrvCmd0_Checksum "校验和";
+CM_ SG_ 292 ADCU_Drv_Force "目标驱动力";
+CM_ SG_ 277 ADCU_LampCmd_Active "声光系统控制激活
+上升沿触发激活,下降沿触发取消激活";
+CM_ SG_ 277 ADCU_HeadLamp_Cmd "前大灯开启";
+CM_ SG_ 277 ADCU_DblFlashLamp_Cmd "双闪开启";
+CM_ SG_ 277 ADCU_TurnLLamp_Cmd "左转灯开启";
+CM_ SG_ 277 ADCU_TurnRLamp_Cmd "右转灯开启";
+CM_ SG_ 277 ADCU_BackLamp_Cmd "倒车灯开启";
+CM_ SG_ 277 ADCU_Buzzer_Cmd "警示蜂鸣器开启";
+CM_ SG_ 277 ADCU_Horn_Cmd "喇叭开启";
+CM_ SG_ 277 ADCU_RunLamp_Cmd "日行灯开启";
+CM_ SG_ 277 ADCU_BrkLamp_Cmd "制动灯开启";
+CM_ SG_ 277 ADCU_FogLamp_Cmd "雾灯开启";
+CM_ SG_ 277 ADCU_WidthLamp_Cmd "示廓灯开启";
+CM_ SG_ 277 ADCU_Wiper_Cmd "雨刷开启";
+CM_ SG_ 277 ADCU_ChargeCover_Cmd "充电盖打开";
+CM_ SG_ 277 ADCU_LampCmd_RollCnt "循环计数";
+CM_ SG_ 277 ADCU_LampCmd_Checksum "校验和";
+CM_ SG_ 344 CBCU_FanOpen_Cmd "风机开启控制指令";
+CM_ SG_ 344 CBCU_WaterPumpOpen_Cmd "水泵开启控制指令";
+CM_ SG_ 344 CBCU_OilPumpOpen_Cmd "油泵开启控制指令";
+CM_ SG_ 344 CBCU_FanCtrlModeSel_Cmd "风机控制模式选择指令";
+CM_ SG_ 344 CBCU_FanSpdGearSel_Cmd "风机转速档位选择指令";
+CM_ SG_ 344 CBCU_TgtFanSpd_Cmd "风机目标转速控制指令";
+CM_ SG_ 344 CBCU_WaterPumpCtrlModeSel_Cmd "水泵控制模式选择指令";
+CM_ SG_ 344 CBCU_WaterPumpSpdGearSel_Cmd "水泵转速档位选择指令";
+CM_ SG_ 344 CBCU_WaterPumpTgtSpd_Cmd "水泵目标转速控制指令";
+CM_ SG_ 344 CBCU_OilPumpTgtSpd_Cmd "油泵目标转速控制指令";
+CM_ SG_ 344 CBCU_OilPumpCtrlModeSel_Cmd "油泵控制模式选择指令";
+CM_ SG_ 344 CBCU_OilPumpSpdGearSel_Cmd "油泵转速档位选择指令";
+CM_ SG_ 344 CBCU_SweepCmd_RollCnt "循环计数";
+CM_ SG_ 344 CBCU_SweepCmd_Checksum "校验和";
+CM_ SG_ 595 ADCU_TotalTripClear_Cmd "清除总小计里程";
+CM_ SG_ 595 ADCU_RmtDrvTripClear_Cmd "清除遥控模式小计里程";
+CM_ SG_ 595 ADCU_AutoDrvTripClear_Cmd "清除自动驾驶小计里程";
+CM_ SG_ 595 ADCU_CldDrvTripClear_Cmd "清除远程驾驶小计里程";
+CM_ SG_ 595 ADCU_TripClear_RollCnt "循环计数";
+CM_ SG_ 595 ADCU_TripClear_Checksum "校验和";
+CM_ SG_ 298 ADCU_CrashClearCmd_Valid "触边碰撞标志清除指令有效位";
+CM_ SG_ 298 ADCU_CrashClear_Cmd "触边碰撞标志清除指令
+（上升沿触发激活）";
+CM_ SG_ 298 ADCU_EmgcSwhClearCmd_Valid "急停按钮触发标志清除指令有效位";
+CM_ SG_ 298 ADCU_EmgcSwhClear_Cmd "急停按钮触发标志清除指令
+（上升沿触发激活）";
+CM_ SG_ 298 ADCU_CrashCheckCmd_Valid "触边碰撞检测功能控制指令有效位";
+CM_ SG_ 298 ADCU_CrashCheck_Cmd "触边碰撞检测功能控制指令";
+CM_ SG_ 298 ADCU_ObstacleStopCmd_Valid "障碍物禁止行驶标志有效位";
+CM_ SG_ 298 ADCU_FtObstacleStop_Cmd "前方障碍物禁止行驶指令（遥控模式下有效）";
+CM_ SG_ 298 ADCU_RrObstacleStop_Cmd "后方障碍物禁止行驶指令（遥控模式下有效）";
+CM_ SG_ 298 ADCU_EmgcStopCtrl_Valid "车辆急停控制指令有效位";
+CM_ SG_ 298 ADCU_EmgcStopCtrl_Cmd "车辆急停控制指令";
+CM_ SG_ 298 ADCU_CrashClr_RollCnt "循环计数";
+CM_ SG_ 298 ADCU_CrashClr_Checksum "校验和";
+CM_ SG_ 289 ADCU_StuntType "特技类型";
+CM_ SG_ 289 ADCU_StuntSpeed "特技速度";
+CM_ SG_ 289 ADCU_StayTime "停留时间";
+CM_ SG_ 289 ADCU_BgColor "背景颜色";
+CM_ SG_ 289 ADCU_FontSize "字体大小";
+CM_ SG_ 289 ADCU_FontColor "字体颜色";
+CM_ SG_ 289 ADCU_Alignment "对齐方式";
+CM_ SG_ 290 ADCU_TotalDataLength "数据总长度（报文帧数）";
+CM_ SG_ 290 ADCU_CurrentDataIndex "当前数据位置（报文帧数）";
+CM_ SG_ 290 ADCU_CurrentValidDataLength "当前报文有效数据长度（字节数）";
+CM_ SG_ 290 ADCU_LcdData1 "数据1";
+CM_ SG_ 290 ADCU_LcdData2 "数据2";
+CM_ SG_ 290 ADCU_LcdData3 "数据3";
+CM_ SG_ 290 ADCU_LcdData4 "数据4";
+CM_ SG_ 290 ADCU_LcdData5 "数据5";
+CM_ SG_ 290 ADCU_LcdData6 "数据6";
+CM_ SG_ 546 CDCU_LvBat_Volt "12V小电池电压";
+CM_ SG_ 546 CDCU_BMS_VehBatSOC "整车动力电池总SOC";
+CM_ SG_ 546 CDCU_BMS_BatSOH "当前工作电池SOH";
+CM_ SG_ 546 CDCU_BMS_BatVolt "当前工作电池电压";
+CM_ SG_ 546 CDCU_BMS_BatCurt "当前工作电池电流";
+CM_ SG_ 546 CDCU_BMS_BatTemp "当前工作电池温度";
+CM_ SG_ 546 CDCU_BMS_ChgSt "当前工作电池充电状态";
+CM_ SG_ 546 CDCU_BMS_DisChgSt "当前工作电池放电状态";
+CM_ SG_ 546 CDCU_BMS_FeedBackSt "当前工作电池电流回馈状态";
+CM_ SG_ 546 CDCU_BMS_ChgConnectSt "充电枪连接状态";
+CM_ SG_ 546 CDCU_BatInfo_RollCnt "循环计数";
+CM_ SG_ 546 CDCU_BatInfo_Checksum "校验和";
+CM_ SG_ 547 CDCU_BMSMsgPerd_Err "BMS报文周期异常";
+CM_ SG_ 547 CDCU_BMSMsgDrop_Err "BMS报文丢帧异常";
+CM_ SG_ 547 CDCU_BMSMsgChksum_Err "BMS报文校验和异常";
+CM_ SG_ 547 CDCU_BMSMsgOffline_Err "BMS报文掉线";
+CM_ SG_ 547 CDCU_BMSLowSOC_Alarm "电量过低提醒";
+CM_ SG_ 547 CDCU_BMSLowSOC_Err "电量过低故障";
+CM_ SG_ 547 CDCU_BMSOverVolt_Err "过压故障";
+CM_ SG_ 547 CDCU_BMSUnderVolt_Err "欠压故障";
+CM_ SG_ 547 CDCU_BMSOverCurt_Err "过流故障";
+CM_ SG_ 547 CDCU_BMSOverTemp_Err "过温故障";
+CM_ SG_ 547 CDCU_BMSUnitUnderVolt_Err "单元欠压故障";
+CM_ SG_ 547 CDCU_BMSUnitOverVolt_Err "单元过压故障";
+CM_ SG_ 547 CDCU_BMSUnitOverCurt_Err "单元过流故障";
+CM_ SG_ 547 CDCU_BMSUnitOverTemp_Err "单元过温故障";
+CM_ SG_ 547 CDCU_BMSLvBatUnderVolt_Alarm "12V小电池欠压提醒";
+CM_ SG_ 547 CDCU_BMSLvBatUnderVolt_Err "12V小电池欠压故障";
+CM_ SG_ 547 CDCU_BMSLvBatOverVolt_Alarm "12V小电池过压故障";
+CM_ SG_ 547 CDCU_OBCHardware_Err "充电机硬件故障";
+CM_ SG_ 547 CDCU_OBCOverTemp_Err "充电机过温";
+CM_ SG_ 547 CDCU_OBCVoltInput_Err "充电机输入电压异常";
+CM_ SG_ 547 CDCU_BMSMsgOfflineFromOBC_Err "充电机检测BMS通讯超时";
+CM_ SG_ 547 CDCU_OBCMsgOfflineFromBMS_Err "BMS检测充电机通讯超时";
+CM_ SG_ 547 CDCU_BMS_ErrCode "故障码";
+CM_ SG_ 547 CDCU_BatDiag_RollCnt "循环计数";
+CM_ SG_ 547 CDCU_BatDiag_Checksum "校验和";
+CM_ SG_ 548 CDCU_PSU_PollingBatNum "动力电池包编号（轮询显示）";
+CM_ SG_ 548 CDCU_PSU_PollingBatSt "动力电池在仓状态（根据电池包编号轮询显示）";
+CM_ SG_ 548 CDCU_PSU_RunBatNum "当前放电电池包编号";
+CM_ SG_ 548 CDCU_PSU_PollingBatSOC "动力电池SOC（根据电池包编号轮询显示）";
+CM_ SG_ 548 CDCU_PSU_PollingBatVolt "动力电池电压（根据电池包编号轮询显示）";
+CM_ SG_ 548 CDCU_PSU_PollingBatTemp "动力电池温度（根据电池包编号轮询显示）";
+CM_ SG_ 548 CDCU_PSU_BatDumpEnergy "动力电池包剩余电量（根据电池包编号轮询显示）";
+CM_ SG_ 548 CDCU_PSU_VehPowerDownErr "动力电池包整车下电故障（根据电池包编号轮询显示）";
+CM_ SG_ 548 CDCU_PSU_ErrLevel "动力电池包故障等级（根据电池包编号轮询显示）";
+CM_ SG_ 548 CDCU_BatStatus2_RollCnt "循环计数";
+CM_ SG_ 548 CDCU_BatStatus2_Checksum "校验和";
+CM_ SG_ 608 CDCU_VehPwrSupply_St "总电源供电状态";
+CM_ SG_ 608 CDCU_ChasPwrSupply_St "底盘供电状态";
+CM_ SG_ 608 CDCU_12VMCPwrSupply_St "自动驾驶12v供电状态(自动驾驶主路)";
+CM_ SG_ 608 CDCU_12VRCPwrSupply_St "自动驾驶12v供电状态(预留)";
+CM_ SG_ 608 CDCU_24VMCPwrSupply_St "自动驾驶24v供电状态";
+CM_ SG_ 608 CDCU_PA12VPwrSupply_St "自动驾驶警务12v供电状态(预留)";
+CM_ SG_ 608 CDCU_PA24VPwrSupply_St "自动驾驶警务24v供电状态(预留)";
+CM_ SG_ 608 CDCU_VehPwrSwh_St "总电源开关状态";
+CM_ SG_ 608 CDCU_ChasPwrSwh_St "底盘供电开关状态";
+CM_ SG_ 608 CDCU_12VMCPwrSwh_St "自动驾驶12v供电开关状态(自动驾驶主路)";
+CM_ SG_ 608 CDCU_12VRCPwrSwh_St "自动驾驶12v供电开关状态(预留)";
+CM_ SG_ 608 CDCU_24VMCPwrSwh_St "自动驾驶24v开关状态";
+CM_ SG_ 608 CDCU_PowerState "电源管理进程";
+CM_ SG_ 608 CDCU_Pwr_PreChgSt "预充完成";
+CM_ SG_ 608 CDCU_Pwr_BatChgSt "电池组充电状态";
+CM_ SG_ 608 CDCU_Pwr_BatLackSt "电池组亏电状态";
+CM_ SG_ 608 CDCU_Pwr_BatReadySt "电池组就绪状态";
+CM_ SG_ 608 CDCU_Pwr_DisChgRlySt "放电接触器状态";
+CM_ SG_ 608 CDCU_Pwr_ChgRlySt "充电接触器状态";
+CM_ SG_ 608 CDCU_Pwr_PreChgRlySt "预充接触器状态";
+CM_ SG_ 608 CDCU_Pwr_ShutDownCmd "底盘上下电指令";
+CM_ SG_ 608 CDCU_12VCS1PwrSupply_St "自动驾驶支路12V_1供电状态";
+CM_ SG_ 608 CDCU_12VCS2PwrSupply_St "自动驾驶支路12V_2供电状态";
+CM_ SG_ 608 CDCU_12VCS3PwrSupply_St "自动驾驶支路12V_3供电状态";
+CM_ SG_ 608 CDCU_12VCS4PwrSupply_St "自动驾驶支路12V_4供电状态";
+CM_ SG_ 608 CDCU_12VCS5PwrSupply_St "自动驾驶支路12V_5供电状态";
+CM_ SG_ 608 CDCU_12VCS6PwrSupply_St "自动驾驶支路12V_6供电状态";
+CM_ SG_ 608 CDCU_PA12VPwrSwh_St "自动驾驶警务12v开关状态(预留)";
+CM_ SG_ 608 CDCU_PA24VPwrSwh_St "自动驾驶警务24v开关状态(预留)";
+CM_ SG_ 608 CDCU_12VMCPwrdown_Req "自动驾驶12V供电关闭请求(自动驾驶主路)";
+CM_ SG_ 608 CDCU_12VRCPwrdown_Req "自动驾驶12V供电关闭请求(预留)";
+CM_ SG_ 608 CDCU_24VMCPwrdown_Req "自动驾驶24V供电关闭请求(预留)";
+CM_ SG_ 608 CDCU_PA12VPwrdown_Req "自动驾驶警务12v供电关闭请求(预留)";
+CM_ SG_ 608 CDCU_PA24VPwrdown_Req "自动驾驶警务24v供电关闭请求(预留)";
+CM_ SG_ 608 CDCU_PwrdownTime_Chn "自动驾驶供电关闭剩余时间对应通道
+此信号表示已发送下电请求的供电通道，如有多个通道同时发送供电关闭请求，则各通道与对应的供电关闭剩余时间通过该报文循环发送。";
+CM_ SG_ 608 CDCU_Pwrdown_Time "自动驾驶供电关闭剩余时间
+此信号表示某通道（“CDCU_PwrdownTime_Chn”信号当前值所表示的通道）发送供电关闭请求后，CDCU等待接收下电确认指令剩余时间（最长30s），直到剩余时间为零，则停止等待，执行下电；“CDCU_PwrdownTime_Chn”信号值为0x0时此信号无效。";
+CM_ SG_ 608 CDCU_Pwr_RollCnt "循环计数";
+CM_ SG_ 608 CDCU_Pwr_Checksum "校验和";
+CM_ SG_ 529 CDCU_EHB_WorkMode "制动系统工作模式";
+CM_ SG_ 529 CDCU_EHB_BrkMode "制动类型";
+CM_ SG_ 529 CDCU_EHB_BrkPresur "当前实际制动压力";
+CM_ SG_ 529 CDCU_EHB_BrkPedpos "实际制动踏板开度";
+CM_ SG_ 529 EHB_ErrLevel "EHB故障等级
+None：无故障
+Level1~2：轻微故障，仍可实现线控功能，但须进行检修
+Level3：严重故障，须立即停止自动驾驶并进行检修";
+CM_ SG_ 529 CDCU_BrkSt_RollCnt "循环计数";
+CM_ SG_ 529 CDCU_BrkSt_Checksum "校验和";
+CM_ SG_ 530 CDCU_BrkCmdPerd_Err "行车制动控制指令报文周期异常";
+CM_ SG_ 530 CDCU_BrkCmdDrop_Err "行车制动控制指令报文丢帧异常";
+CM_ SG_ 530 CDCU_BrkCmdChksum_Err "行车制动控制指令报文校验和异常";
+CM_ SG_ 530 CDCU_BrkCmdOffline_Err "行车制动控制指令报文掉线";
+CM_ SG_ 530 CDCU_BrkCmdOverRge_Err "行车制动控制指令值越界";
+CM_ SG_ 530 CDCU_EHBMsgPerd_Err "EHB报文周期异常";
+CM_ SG_ 530 CDCU_EHBMsgDrop_Err "EHB报文丢帧异常";
+CM_ SG_ 530 CDCU_EHBMsgChksum_Err "EHB报文校验和异常";
+CM_ SG_ 530 CDCU_EHBMsgOffline_Err "EHB报文掉线";
+CM_ SG_ 530 CDCU_EHBWorkMode_Err "EHB工作模式异常故障";
+CM_ SG_ 530 CDCU_EHBBrkPres_Err "EHB目标指令响应异常故障";
+CM_ SG_ 530 CDCU_BrkDiag_RollCnt "循环计数";
+CM_ SG_ 530 CDCU_BrkDiag_Checksum "校验和";
+CM_ SG_ 531 CDCU_Park_WorkMode "驻车制动工作模式";
+CM_ SG_ 531 CDCU_Park_St "驻车状态";
+CM_ SG_ 531 CDCU_ParkRelseSwh_St "解驻车开关状态";
+CM_ SG_ 531 CDCU_Park_ErrLevel "故障等级
+None：无故障
+Level1~2：轻微故障，仍可实现线控功能，但须进行检修；
+Level3：严重故障，须立即停止自动驾驶并进行检修";
+CM_ SG_ 531 CDCU_Park_RollCnt "循环计数";
+CM_ SG_ 531 CDCU_Park_Checksum "校验和";
+CM_ SG_ 532 CDCU_PrkCmdPerd_Err "驻车控制指令报文周期异常";
+CM_ SG_ 532 CDCU_PrkCmdDrop_Err "驻车控制指令报文丢帧异常";
+CM_ SG_ 532 CDCU_PrkCmdChksum_Err "驻车控制指令报文校验和异常";
+CM_ SG_ 532 CDCU_PrkCmdOffline_Err "驻车控制指令报文掉线";
+CM_ SG_ 532 CDCU_PrkCmdOverRge_Err "驻车控制指令值越界";
+CM_ SG_ 532 CDCU_EPBMsgPerd_Err "EPB报文周期异常";
+CM_ SG_ 532 CDCU_EPBMsgDrop_Err "EPB报文丢帧异常";
+CM_ SG_ 532 CDCU_EPBMsgChksum_Err "EPB报文校验和异常";
+CM_ SG_ 532 CDCU_EPBMsgOffline_Err "EPB报文掉线";
+CM_ SG_ 532 CDCU_EPBParkInvalid_Err "驻车失效故障";
+CM_ SG_ 532 CDCU_EPBEnableFeedBack_Err "EPB使能反馈异常";
+CM_ SG_ 532 CDCU_EPBOverVolt_Err "EPB控制器过压故障";
+CM_ SG_ 532 CDCU_EPBUnderVolt_Err "EPB控制器欠压故障";
+CM_ SG_ 532 CDCU_EPBRelay_Err "EPB继电器故障";
+CM_ SG_ 532 CDCU_EPBCANCom_Err "EPB诊断CAN通讯故障";
+CM_ SG_ 532 CDCU_EPBLeftLockingAct_Err "EPB左驻车电流异常";
+CM_ SG_ 532 CDCU_EPBRightLockingAct_Err "EPB右驻车电流异常";
+CM_ SG_ 532 CDCU_EPBLeftUnlockingAct_Err "EPB左解驻电流异常";
+CM_ SG_ 532 CDCU_EPBRightUnlockingAct_Err "EPB右解驻电流异常";
+CM_ SG_ 532 CDCU_EPBFallback_Warning "EPB溜坡报警";
+CM_ SG_ 532 CDCU_EPBProtectOff_Active "EPB控制器强制保护激活";
+CM_ SG_ 532 CDCU_EPBMtrOffCurt_Err "EPB电机静态电流异常";
+CM_ SG_ 532 CDCU_EPBTempSenor_Err "EPB温度传感器故障";
+CM_ SG_ 532 CDCU_EPBOverTempLevel1_Warning "EPB控制器过温一级报警";
+CM_ SG_ 532 CDCU_EPBOverTempLevel2_Warning "EPB控制器过温二级报警";
+CM_ SG_ 532 CDCU_EPBWakeupHW_Err "EPB控制器硬线唤醒异常";
+CM_ SG_ 532 CDCU_PrkDiag_RollCnt "循环计数";
+CM_ SG_ 532 CDCU_PrkDiag_Checksum "校验和";
+CM_ SG_ 535 CDCU_MCU_WorkMode "驱动系统工作模式";
+CM_ SG_ 535 CDCU_MCU_GearAct "实际档位";
+CM_ SG_ 535 CDCU_MCU_RunDir "电机运转方向
+（对应于车辆实际运动方向）";
+CM_ SG_ 535 CDCU_MCU_ThrotAct "实际油门";
+CM_ SG_ 535 CDCU_MCU_MtrCurt "电机电流";
+CM_ SG_ 535 CDCU_MCU_MtrSpd "电机实际转速";
+CM_ SG_ 535 MCU_ErrLevel "MCU故障等级
+None：无故障
+Level1~2：轻微故障，仍可实现线控功能，但须进行检修；
+Level3：严重故障，须立即停止自动驾驶并进行检修";
+CM_ SG_ 535 CDCU_DrvSt_RollCnt "循环计数";
+CM_ SG_ 535 CDCU_DrvSt_Checksum "校验和";
+CM_ SG_ 536 CDCU_DrvCmdPerd_Err "驱动控制指令报文周期异常";
+CM_ SG_ 536 CDCU_DrvCmdDrop_Err "驱动控制指令报文丢帧异常";
+CM_ SG_ 536 CDCU_DrvCmdChksum_Err "驱动控制指令报文校验和异常";
+CM_ SG_ 536 CDCU_DrvCmdOffline_Err "驱动控制指令报文掉线";
+CM_ SG_ 536 CDCU_DrvCmdOverRge_Err "驱动控制指令值越界";
+CM_ SG_ 536 CDCU_MCUMsgPerd_Err "MCU报文周期异常";
+CM_ SG_ 536 CDCU_MCUMsgDrop_Err "MCU报文丢帧异常";
+CM_ SG_ 536 CDCU_MCUMsgChksum_Err "MCU报文校验和异常";
+CM_ SG_ 536 CDCU_MCUMsgOffline_Err "MCU报文掉线";
+CM_ SG_ 536 CDCU_MCUEnable_Err "MCU使能状态异常故障";
+CM_ SG_ 536 CDCU_MCUThortAct_Err "MCU目标油门指令响应异常故障";
+CM_ SG_ 536 CDCU_MCUMtrSpdAct_Err "MCU目标转速指令响应异常故障";
+CM_ SG_ 536 CDCU_MCU_ErrCode "故障码";
+CM_ SG_ 536 CDCU_DrvDiag_RollCnt "循环计数";
+CM_ SG_ 536 CDCU_DrvDiag_Checksum "校验和";
+CM_ SG_ 549 CDCU_Drv_Force "当前驱动力";
+CM_ SG_ 533 CDCU_EPS_WorkMode "转向工作模式";
+CM_ SG_ 533 CDCU_EPS_StrTrq "转向电机力矩";
+CM_ SG_ 533 CDCU_EPS_StrWhlAngle "实际前轮转角";
+CM_ SG_ 533 CDCU_EPS_WhlSpd "实际车轮转向角速度";
+CM_ SG_ 533 EPS_ErrLevel "EPS故障等级
+None：无故障
+Level1~2：轻微故障，仍可实现线控功能，但须进行检修
+Level3：严重故障，须立即停止自动驾驶并进行检修";
+CM_ SG_ 533 CDCU_StrSt_RollCnt "循环计数";
+CM_ SG_ 533 CDCU_StrSt_Checksum "校验和";
+CM_ SG_ 534 CDCU_StrCmdPerd_Err "转向控制指令报文周期异常";
+CM_ SG_ 534 CDCU_StrCmdDrop_Err "转向控制指令报文丢帧异常";
+CM_ SG_ 534 CDCU_StrCmdChksum_Err "转向控制指令报文校验和异常";
+CM_ SG_ 534 CDCU_StrCmdOffline_Err "转向控制指令报文掉线";
+CM_ SG_ 534 CDCU_StrCmdOverRge_Err "转向控制指令值越界";
+CM_ SG_ 534 CDCU_EPSMsgPerd_Err "EPS报文周期异常";
+CM_ SG_ 534 CDCU_EPSMsgDrop_Err "EPS报文丢帧异常";
+CM_ SG_ 534 CDCU_EPSMsgChksum_Err "EPS报文校验和异常";
+CM_ SG_ 534 CDCU_EPSMsgOffline_Err "EPS报文掉线";
+CM_ SG_ 534 CDCU_EPSWorkMode_Err "EPS工作模式异常故障";
+CM_ SG_ 534 CDCU_EPSStrAngle_Err "EPS目标指令响应异常故障";
+CM_ SG_ 534 CDCU_StrDiag_RollCnt "循环计数";
+CM_ SG_ 534 CDCU_StrDiag_Checksum "校验和";
+CM_ SG_ 545 CDCU_FtCrashContact_St "前触边接触状态";
+CM_ SG_ 545 CDCU_RrCrashContact_St "后触边接触状态";
+CM_ SG_ 545 CDCU_FtCrashTrg_St "前触边触发状态";
+CM_ SG_ 545 CDCU_RrCrashTrg_St "后触边触发状态";
+CM_ SG_ 545 CDCU_FtCrashOpenCircuit_Err "前触边开路故障";
+CM_ SG_ 545 CDCU_RrCrashOpenCircuit_Err "后触边开路故障";
+CM_ SG_ 545 CDCU_EmgcyPark_St "紧急驻车状态";
+CM_ SG_ 545 CDCU_CrashCheck_St "触边碰撞检测功能状态";
+CM_ SG_ 545 CDCU_OnlineTrip_Meter "当次上电小计里程";
+CM_ SG_ 545 CDCU_AntiCrash_RollCnt "循环计数";
+CM_ SG_ 545 CDCU_AntiCrash_Checksum "校验和";
+CM_ SG_ 627 CDCU_LfFtTirePressure "左前轮轮胎压力";
+CM_ SG_ 627 CDCU_LfFtTireTemp "左前轮轮胎温度";
+CM_ SG_ 627 CDCU_RtFtTirePressure "右前轮轮胎压力";
+CM_ SG_ 627 CDCU_RtFtTireTemp "右前轮轮胎温度";
+CM_ SG_ 627 CDCU_FtTireState_RollCnt "循环计数";
+CM_ SG_ 627 CDCU_FtTireState_Checksum "校验和";
+CM_ SG_ 628 CDCU_LfRrTirePressure "左后轮轮胎压力";
+CM_ SG_ 628 CDCU_LfRrTireTemp "左后轮轮胎温度";
+CM_ SG_ 628 CDCU_RtRrTirePressure "右后轮轮胎压力";
+CM_ SG_ 628 CDCU_RtRrTireTemp "右后轮轮胎温度";
+CM_ SG_ 628 CDCU_RrTireState_RollCnt "循环计数";
+CM_ SG_ 628 CDCU_RrTireState_Checksum "校验和";
+CM_ SG_ 629 CDCU_LfFtLowVolt_Err "左前轮传感器电池电压过低";
+CM_ SG_ 629 CDCU_RtFtLowVolt_Err "右前轮传感器电池电压过低";
+CM_ SG_ 629 CDCU_LfRrLowVolt_Err "左后轮传感器电池电压过低";
+CM_ SG_ 629 CDCU_RtRrLowVolt_Err "右后轮传感器电池电压过低";
+CM_ SG_ 629 CDCU_LfFtSensorOffline_Err "左前轮传感器离线报警";
+CM_ SG_ 629 CDCU_RtFtSensorOffline_Err "右前轮传感器离线报警";
+CM_ SG_ 629 CDCU_LfRrSensorOffline_Err "左后轮传感器离线报警";
+CM_ SG_ 629 CDCU_RtRrSensorOffline_Err "右后轮传感器离线报警";
+CM_ SG_ 629 CDCU_ReceiverOffline_Err "接收机离线报警";
+CM_ SG_ 629 CDCU_LfFtTireHighPressure_Err "左前轮胎压过高";
+CM_ SG_ 629 CDCU_RtFtTireHighPressure_Err "右前轮胎压过高";
+CM_ SG_ 629 CDCU_LfRrTireHighPressure_Err "左后轮胎压过高";
+CM_ SG_ 629 CDCU_RtRrTireHighPressure_Err "右后轮胎压过高";
+CM_ SG_ 629 CDCU_LfFtTireLowPressure_Err "左前轮胎压过低";
+CM_ SG_ 629 CDCU_RtFtTireLowPressure_Err "右前轮胎压过低";
+CM_ SG_ 629 CDCU_LfRrTireLowPressure_Err "左后轮胎压过低";
+CM_ SG_ 629 CDCU_RtRrTireLowPressure_Err "右后轮胎压过低";
+CM_ SG_ 629 CDCU_TireDiag_RollCnt "循环计数";
+CM_ SG_ 629 CDCU_TireDiag_CheckSum "校验和";
+CM_ SG_ 633 CDCU_TireLowPressure_Value "轮胎欠压报警阈值";
+CM_ SG_ 633 CDCU_TireHighPressure_Value "轮胎过压报警阈值";
+CM_ SG_ 633 CDCU_StdTirePressure "标准胎压";
+CM_ SG_ 633 CDCU_TireInfo_RollCnt "循环计数";
+CM_ SG_ 633 CDCU_TireInfo_Checksum "校验和";
+CM_ SG_ 576 CDCU_Veh_RunMode "车辆工作模式";
+CM_ SG_ 576 CDCU_Veh_RunLockRsn "车辆行驶控制锁定原因";
+CM_ SG_ 576 CDCU_Veh_ErrLevel "整车故障等级";
+CM_ SG_ 576 CDCU_FtCrash_St "前触边碰撞状态";
+CM_ SG_ 576 CDCU_RrCrash_St "后触边碰撞状态";
+CM_ SG_ 576 CDCU_VehEmgcySwh_St "急停开关状态";
+CM_ SG_ 576 CDCU_LvBat_LowVolt "CDCU供电欠压";
+CM_ SG_ 576 CDCU_Bat_LowSOC "动力电池电量过低";
+CM_ SG_ 576 CDCU_BMS_ErrLevel "动力电池故障等级";
+CM_ SG_ 576 CDCU_MCU_ErrLevel "MCU故障等级";
+CM_ SG_ 576 CDCU_EHB_ErrLevel "EHB故障等级";
+CM_ SG_ 576 CDCU_EPS_ErrLevel "EPS故障等级";
+CM_ SG_ 576 CDCU_EPB_ErrLevel "EPB故障等级";
+CM_ SG_ 576 CDCU_SIU_ErrLevel "SIU故障等级";
+CM_ SG_ 576 CDCU_LPDU_ErrLevel "LPDU故障等级";
+CM_ SG_ 576 CDCU_TirePresrAlarm_St "胎压报警状态";
+CM_ SG_ 576 CDCU_CANBusOff_St "CAN总线故障状态";
+CM_ SG_ 576 CDCU_SegCodeDispOffline_Err "段码屏离线故障";
+CM_ SG_ 576 CDCU_LEDDispOfflie_Err "LED点阵屏离线故障";
+CM_ SG_ 576 CDCU_ChgInhibit_Flt "三级故障禁止充电标志位";
+CM_ SG_ 576 CDCU_PwrUpInhibit_Flt "三级故障禁止上电标志位";
+CM_ SG_ 576 CDCU_ADEmgcyStop_St "远程车辆急停状态";
+CM_ SG_ 576 CDCU_VehEmgcyStop_Reason "车辆急停原因";
+CM_ SG_ 576 CDCU_HPDU_ErrLevel "HPDU故障等级";
+CM_ SG_ 576 CDCU_CBCU_ErrLevel "CBCU故障等级";
+CM_ SG_ 576 CDCU_SOC_ErrLevel "SOC故障等级";
+CM_ SG_ 576 CDCU_VehSt_RollCnt "循环计数";
+CM_ SG_ 576 CDCU_VehSt_Checksum "校验和";
+CM_ SG_ 339 CDCU_CBCU_HVPwrSupply_St "底盘高压供电状态";
+CM_ SG_ 339 CDCU_CBCU_Veh_RunMode "车辆工作模式";
+CM_ SG_ 339 CDCU_CBCU_ChasPwrSupply_St "底盘供电状态";
+CM_ SG_ 339 CDCU_CBCU_BMS_ChgConnectSt "充电枪连接状态";
+CM_ SG_ 339 CDCU_CBCU_BMS_ChgSt "电池充电状态";
+CM_ SG_ 339 CDCU_CBCU_BMS_VehBatSOC "整车动力电池总SOC";
+CM_ SG_ 339 CDCU_CBCU_Veh_LongtdnalSpd "纵向车速";
+CM_ SG_ 339 CDCU_CBCU_Veh_ErrLevel "整车故障等级";
+CM_ SG_ 339 CDCU_CBCU_Sta_RollCnt "循环计数";
+CM_ SG_ 339 CDCU_CBCU_Sta_Checksum "校验和";
+CM_ SG_ 537 CDCU_HeadLamp_St "前大灯开启状态";
+CM_ SG_ 537 CDCU_DblFlashLamp_St "双闪开启状态";
+CM_ SG_ 537 CDCU_TurnLLamp_St "左转灯开启状态";
+CM_ SG_ 537 CDCU_TurnRLamp_St "右转灯开启状态";
+CM_ SG_ 537 CDCU_BackLamp_St "倒车灯开启状态";
+CM_ SG_ 537 CDCU_Buzzer_St "警示蜂鸣器开启状态";
+CM_ SG_ 537 CDCU_Horn_St "喇叭开启状态";
+CM_ SG_ 537 CDCU_RunLamp_St "日行灯开启状态";
+CM_ SG_ 537 CDCU_BrkLamp_St "制动灯状态";
+CM_ SG_ 537 CDCU_FogLamp_St "雾灯状态";
+CM_ SG_ 537 CDCU_SideLamp_St "侧边灯开启状态";
+CM_ SG_ 537 CDCU_RearFillLamp_St "后补光灯开启状态";
+CM_ SG_ 537 CDCU_CShapedLamp_St "C形灯开启状态";
+CM_ SG_ 537 CDCU_Fan_St "散热风扇开启状态";
+CM_ SG_ 537 CDCU_WidthLamp_St "示廓灯开启状态";
+CM_ SG_ 537 CDCU_Wiper_St "雨刷开启状态";
+CM_ SG_ 537 CDCU_WarningLamp_St "警灯开启状态";
+CM_ SG_ 537 CDCU_FloodLight_St "强光灯开启状态";
+CM_ SG_ 537 CDCU_Siren_St "警笛开启状态";
+CM_ SG_ 537 CDCU_StripLamp_St "灯带开启状态";
+CM_ SG_ 537 CDCU_HighBeamLamp_St "远光灯开启状态";
+CM_ SG_ 537 CDCU_AutoLamp_St "自动驾驶指示灯开启状态";
+CM_ SG_ 537 CDCU_RedLamp_St "三色灯红灯开启状态";
+CM_ SG_ 537 CDCU_YellowLamp_St "三色灯黄灯开启状态";
+CM_ SG_ 537 CDCU_GreenLamp_St "三色灯绿灯开启状态";
+CM_ SG_ 537 CDCU_SmallLamp1_St "小灯1开启状态";
+CM_ SG_ 537 CDCU_SmallLamp2_St "小灯2开启状态";
+CM_ SG_ 537 CDCU_WorkingLamp_St "工作灯开启状态";
+CM_ SG_ 537 CDCU_AB_Flag "AB区区分标志位";
+CM_ SG_ 537 CDCU_BodyStatus_RollCnt "循环计数";
+CM_ SG_ 537 CDCU_BodyStatus_Checksum "校验和";
+CM_ SG_ 592 CDCU_Veh_LongtdnalSpd "纵向车速";
+CM_ SG_ 592 CDCU_Veh_LongtdnalAccSpd "车辆纵向加速度";
+CM_ SG_ 592 CDCU_Veh_Curvture "车辆运动曲率";
+CM_ SG_ 592 CDCU_Veh_RunDir "车辆行驶方向";
+CM_ SG_ 592 CDCU_VehDync_RollCnt "循环计数";
+CM_ SG_ 592 CDCU__VehDync_Checksum "校验和";
+CM_ SG_ 593 CDCU_Veh_LfFtWhlSpd "左前轮速";
+CM_ SG_ 593 CDCU_Veh_RtFtWhlSpd "右前轮速";
+CM_ SG_ 593 CDCU_Veh_LfFtWhlSpdValid "左前轮速有效性";
+CM_ SG_ 593 CDCU_Veh_RtFtWhlSpdValid "右前轮速有效性";
+CM_ SG_ 593 CDCU_FtWhlSpd_RollCnt "循环计数";
+CM_ SG_ 593 CDCU_FtWhlSpd_Checksum "校验和";
+CM_ SG_ 594 CDCU_Veh_LfRrWhlSpd "左后轮速";
+CM_ SG_ 594 CDCU_Veh_RtRrWhlSpd "右后轮速";
+CM_ SG_ 594 CDCU_Veh_LfRrWhlSpdValid "左后轮速有效性";
+CM_ SG_ 594 CDCU_Veh_RtRrWhlSpdValid "右后轮速有效性";
+CM_ SG_ 594 CDCU_RrWhlSpd_RollCnt "循环计数";
+CM_ SG_ 594 CDCU_RrWhlSpd_Checksum "校验和";
+CM_ SG_ 624 CDCU_RmtChn1_Freq "遥控器通道1（转向）频率";
+CM_ SG_ 624 CDCU_RmtChn1_Duty "遥控器通道1（转向）占空比";
+CM_ SG_ 624 CDCU_RmtChn2_Freq "遥控器通道2（制动）频率";
+CM_ SG_ 624 CDCU_RmtChn2_Duty "遥控器通道2（制动）占空比";
+CM_ SG_ 624 CDCU_RmtInfo1_RollCnt "循环计数";
+CM_ SG_ 624 CDCU_RmtInfo1_Checksum "校验和";
+CM_ SG_ 625 CDCU_RmtChn3_Freq "遥控器通道3（油门）频率";
+CM_ SG_ 625 CDCU_RmtChn3_Duty "遥控器通道3（油门）占空比";
+CM_ SG_ 625 CDCU_RmtChn4_Freq "遥控器通道4（大灯控制）频率";
+CM_ SG_ 625 CDCU_RmtChn4_Duty "遥控器通道4（大灯控制）占空比";
+CM_ SG_ 625 CDCU_RmtInfo2_RollCnt "循环计数";
+CM_ SG_ 625 CDCU_RmtInfo2_Checksum "校验和";
+CM_ SG_ 626 CDCU_RmtChn5_Freq "遥控器通道5（模式切换）频率";
+CM_ SG_ 626 CDCU_RmtChn5_Duty "遥控器通道5（模式切换）占空比";
+CM_ SG_ 626 CDCU_RmtChn6_Freq "遥控器通道6（预留三档开关）频率";
+CM_ SG_ 626 CDCU_RmtChn6_Duty "遥控器通道6（预留三档开关）占空比";
+CM_ SG_ 626 CDCU_RmtInfo3_RollCnt "循环计数";
+CM_ SG_ 626 CDCU_RmtInfo3_Checksum "校验和";
+CM_ SG_ 631 CDCU_RmtChn7_Freq "遥控器通道7频率";
+CM_ SG_ 631 CDCU_RmtChn7_Duty "遥控器通道7占空比";
+CM_ SG_ 631 CDCU_RmtChn8_Freq "遥控器通道8频率";
+CM_ SG_ 631 CDCU_RmtChn8_Duty "遥控器通道8占空比";
+CM_ SG_ 631 CDCU_RmtInfo4_RollCnt "循环计数";
+CM_ SG_ 631 CDCU_RmtInfo4_Checksum "校验和";
+CM_ SG_ 630 CDCU_SIUMsgPerd_Err "SIU报文周期异常";
+CM_ SG_ 630 CDCU_SIUMsgDrop_Err "SIU报文丢帧异常";
+CM_ SG_ 630 CDCU_SIUMsgChksum_Err "SIU报文校验和异常";
+CM_ SG_ 630 CDCU_SIUMsgOffline_Err "SIU报文掉线";
+CM_ SG_ 630 CDCU_RmtChn1Freq_Err "遥控器通道1（转向）频率异常故障";
+CM_ SG_ 630 CDCU_RmtChn1Duty_Err "遥控器通道1（转向）占空比异常故障";
+CM_ SG_ 630 CDCU_RmtChn2Freq_Err "遥控器通道2（制动）频率异常故障";
+CM_ SG_ 630 CDCU_RmtChn2Duty_Err "遥控器通道2（制动）占空比异常故障";
+CM_ SG_ 630 CDCU_RmtChn3Freq_Err "遥控器通道3（油门）频率异常故障";
+CM_ SG_ 630 CDCU_RmtChn3Duty_Err "遥控器通道3（油门）占空比异常故障";
+CM_ SG_ 630 CDCU_RmtChn4Freq_Err "遥控器通道4（大灯控制）频率异常故障";
+CM_ SG_ 630 CDCU_RmtChn4Duty_Err "遥控器通道4（大灯控制）占空比异常故障";
+CM_ SG_ 630 CDCU_RmtChn5Freq_Err "遥控器通道5（模式切换）频率异常故障";
+CM_ SG_ 630 CDCU_RmtChn5Duty_Err "遥控器通道5（模式切换）占空比异常故障";
+CM_ SG_ 630 CDCU_RmtDiag_RollCnt "循环计数";
+CM_ SG_ 630 CDCU_RmtDiag_Checksum "校验和";
+CM_ SG_ 596 CDCU_TotalTrip_Meter "总小计里程";
+CM_ SG_ 596 CDCU_Remain_Mileage "剩余里程（参考值）";
+CM_ SG_ 596 CDCU_TotalODO_Meter "运行总里程";
+CM_ SG_ 596 CDCU_TotalTripODO_RollCnt "循环计数";
+CM_ SG_ 596 CDCU_TotalTripODO_Checksum "校验和";
+CM_ SG_ 597 CDCU_RmtDrvTrip_Meter "遥控模式小计里程";
+CM_ SG_ 597 CDCU_RmtDrvODO_Meter "遥控模式运行总里程";
+CM_ SG_ 597 CDCU_RmtDrvTripODO_RollCnt "循环计数";
+CM_ SG_ 597 CDCU_RmtDrvTripODO_Checksum "校验和";
+CM_ SG_ 598 CDCU_AutoDrvTrip_Meter "自动驾驶模式小计里程";
+CM_ SG_ 598 CDCU_AutoDrvODO_Meter "自动驾驶模式运行总里程";
+CM_ SG_ 598 CDCU_AutoDrvTripODO_RollCnt "循环计数";
+CM_ SG_ 598 CDCU_AutoDrvTripODO_Checksum "校验和";
+CM_ SG_ 599 CDCU_CldDrvTrip_Meter "远程驾驶模式小计里程";
+CM_ SG_ 599 CDCU_CldDrvODO_Meter "远程驾驶模式运行总里程";
+CM_ SG_ 599 CDCU_CldDrvTripODO_RollCnt "循环计数";
+CM_ SG_ 599 CDCU_CldDrvTripODO_Checksum "校验和";
+CM_ SG_ 672 CDCU_Veh_VIN "车型VIN";
+CM_ SG_ 672 CDCU_HW_Version "硬件版本";
+CM_ SG_ 672 CDCU_SW_Version "软件版本";
+CM_ SG_ 672 CDCU_VehVIN_RollCnt "循环计数";
+CM_ SG_ 672 CDCU_VehVIN_Checksum "校验和";
+CM_ SG_ 677 CDCU_VehVIN_C1 "车型VIN第1位（ASCII码）";
+CM_ SG_ 677 CDCU_VehVIN_C2 "车型VIN第2位（ASCII码）";
+CM_ SG_ 677 CDCU_VehVIN_C3 "车型VIN第3位（ASCII码）";
+CM_ SG_ 677 CDCU_VehVIN_C4 "车型VIN第4位（ASCII码）";
+CM_ SG_ 677 CDCU_VehVIN_C5 "车型VIN第5位（ASCII码）";
+CM_ SG_ 677 CDCU_VehVIN_C6 "车型VIN第6位（ASCII码）";
+CM_ SG_ 677 CDCU_VehVIN_C7 "车型VIN第7位（ASCII码）";
+CM_ SG_ 677 CDCU_VINPart1_Checksum "校验和";
+CM_ SG_ 678 CDCU_VehVIN_C8 "车型VIN第8位（ASCII码）";
+CM_ SG_ 678 CDCU_VehVIN_C9 "车型VIN第9位（ASCII码）";
+CM_ SG_ 678 CDCU_VehVIN_C10 "车型VIN第10位（ASCII码）";
+CM_ SG_ 678 CDCU_VehVIN_C11 "车型VIN第11位（ASCII码）";
+CM_ SG_ 678 CDCU_VehVIN_D12_17 "车型VIN第12-17位（6位数字位，数值不够向左补0）";
+CM_ SG_ 678 CDCU_VINPart2_Checksum "校验和";
+CM_ SG_ 280 CCld_CtrlActive "远程行驶控制激活
+上升沿触发激活,下降沿触发取消激活";
+CM_ SG_ 280 CCld_PrkEnable "远程驾驶驻车使能";
+CM_ SG_ 280 CCld_DriveMode "远程驾驶驱动控制模式选择";
+CM_ SG_ 280 CCld_TgtGear "远程驾驶目标档位";
+CM_ SG_ 280 CCld_TgtThrotVal "远程驾驶目标驱动量";
+CM_ SG_ 280 CCld_TgtBrkVal "远程驾驶目标制动量";
+CM_ SG_ 280 CCld_TgtStrAngle "远程驾驶目标控制前轮转角";
+CM_ SG_ 280 CCld_CrashClear_Cmd "触边碰撞标志清除指令
+（上升沿触发激活）";
+CM_ SG_ 280 CCld_EmgcSwhClear_Cmd "急停按钮触发标志清除指令
+（上升沿触发激活）";
+CM_ SG_ 280 CCld_USR_Cmd "打开超声波雷达功能";
+CM_ SG_ 280 CCld_SlowStop_Cmd "远程驾驶缓停控制";
+CM_ SG_ 280 CCld_EmergStop_Cmd "远程驾驶急停控制";
+CM_ SG_ 280 CCld_Drive_TakeoverConfirm "避撞后的同向驶离接管确认标志位";
+CM_ SG_ 280 CCld_DrvCmd_RollCnt "循环计数";
+CM_ SG_ 280 CCld_DrvCmd_Checksum "校验和";
+CM_ SG_ 281 CCld_Wiper_Cmd "远程驾驶雨刷开启";
+CM_ SG_ 281 CCld_ChargeCover_Cmd "远程驾驶充电盖打开";
+CM_ SG_ 281 CCld_WidthLamp_Cmd "远程驾驶示廓灯开启";
+CM_ SG_ 281 CCld_BrkLamp_Cmd "远程驾驶制动灯开启";
+CM_ SG_ 281 CCld_FogLamp_Cmd "远程驾驶雾灯开启";
+CM_ SG_ 281 CCld_HeadLamp_Cmd "远程驾驶前大灯开启";
+CM_ SG_ 281 CCld_DblFlashLamp_Cmd "远程驾驶双闪开启";
+CM_ SG_ 281 CCld_TurnLLamp_Cmd "远程驾驶左转灯开启";
+CM_ SG_ 281 CCld_TurnRLamp_Cmd "远程驾驶右转灯开启";
+CM_ SG_ 281 CCld_BackLamp_Cmd "远程驾驶倒车灯开启";
+CM_ SG_ 281 CCld_Buzzer_Cmd "远程驾驶警示蜂鸣器开启";
+CM_ SG_ 281 CCld_Horn_Cmd "远程驾驶喇叭开启";
+CM_ SG_ 281 CCld_RunLamp_Cmd "远程驾驶日行灯";
+CM_ SG_ 281 CCld_LampCmd_RollCnt "循环计数";
+CM_ SG_ 281 CCld_LampCmd_Checksum "校验和";
+CM_ SG_ 854 AC_Active_St "激活状态";
+CM_ SG_ 854 AC_Direction "运行方向";
+CM_ SG_ 854 AC_FastDischarge_St "主动放电状态";
+CM_ SG_ 854 AC_MtrTemp "电机温度";
+CM_ SG_ 854 AC_Temp "AC控制器温度";
+CM_ SG_ 854 AC_Volt "AC供电电压";
+CM_ SG_ 854 AC_ErrCode "AC故障代码";
+CM_ SG_ 854 AC_ErrLevel "AC故障等级
+0：无故障
+1：一级故障（预警类故障，可正常工作）
+2：二级故障（降功率类故障，可降功率工作）
+3：三级故障（严重故障，需要立即停车后停机）";
+CM_ SG_ 854 AC_State1_RollCnt "循环计数";
+CM_ SG_ 854 AC_State1_CheckSum "校验和";
+CM_ SG_ 855 AC_MtrCurt "电机电流";
+CM_ SG_ 855 AC_MtrTurque "电机扭矩";
+CM_ SG_ 855 AC_MtrSpd "电机转速";
+CM_ SG_ 855 AC_State2_RollCnt "循环计数";
+CM_ SG_ 855 AC_State2_CheckSum "校验和";
+CM_ SG_ 858 WP_Active_St "激活状态";
+CM_ SG_ 858 WP_Direction "运行方向";
+CM_ SG_ 858 WP_FastDischarge_St "主动放电状态";
+CM_ SG_ 858 WP_MtrTemp "电机温度";
+CM_ SG_ 858 WP_Temp "AC控制器温度";
+CM_ SG_ 858 WP_Volt "AC供电电压";
+CM_ SG_ 858 WP_ErrCode "AC故障代码";
+CM_ SG_ 858 WP_ErrLevel "AC故障等级
+0：无故障
+1：一级故障（预警类故障，可正常工作）
+2：二级故障（降功率类故障，可降功率工作）
+3：三级故障（严重故障，需要立即停车后停机）";
+CM_ SG_ 858 WP_State1_RollCnt "循环计数";
+CM_ SG_ 858 WP_State1_CheckSum "校验和";
+CM_ SG_ 859 WP_MtrCurt "电机电流";
+CM_ SG_ 859 WP_MtrTurque "电机扭矩";
+CM_ SG_ 859 WP_MtrSpd "电机转速";
+CM_ SG_ 859 WP_State2_RollCnt "循环计数";
+CM_ SG_ 859 WP_State2_CheckSum "校验和";
+CM_ SG_ 861 OP_Active_St "激活状态";
+CM_ SG_ 861 OP_Direction "运行方向";
+CM_ SG_ 861 OP_FastDischarge_St "主动放电状态";
+CM_ SG_ 861 OP_MtrTemp "电机温度";
+CM_ SG_ 861 OP_Temp "AC控制器温度";
+CM_ SG_ 861 OP_Volt "AC供电电压";
+CM_ SG_ 861 OP_ErrCode "AC故障代码";
+CM_ SG_ 861 OP_ErrLevel "故障等级
+0：无故障
+1：一级故障（预警类故障，可正常工作）
+2：二级故障（降功率类故障，可降功率工作）
+3：三级故障（严重故障，需要立即停车后停机）";
+CM_ SG_ 861 OP_State1_RollCnt "循环计数";
+CM_ SG_ 861 OP_State1_CheckSum "校验和";
+CM_ SG_ 862 OP_MtrCurt "电机电流";
+CM_ SG_ 862 OP_MtrTurque "电机扭矩";
+CM_ SG_ 862 OP_MtrSpd "电机转速";
+CM_ SG_ 862 OP_State2_RollCnt "循环计数";
+CM_ SG_ 862 OP_State2_CheckSum "校验和";
+CM_ SG_ 832 DCDC1_System_Status "DCDC1基本状态";
+CM_ SG_ 832 DCDC1_Work_Status "DCDC1工作状态";
+CM_ SG_ 832 DCDC1_ErrLevel "DCDC1故障等级
+0：无故障
+1：一级故障（轻微/一般故障，报警提示）
+2：二级故障（较严重故障，限制输出）
+3：三级故障（严重故障，请求停机）";
+CM_ SG_ 832 DCDC1_Temp "DCDC1模块温度";
+CM_ SG_ 832 DCDC1_Output_Volt "DCDC1输出电压值";
+CM_ SG_ 832 DCDC1_Output_Cur "DCDC1输出电流值";
+CM_ SG_ 832 DCDC1_ErrCode "DCDC1故障码";
+CM_ SG_ 832 DCDC1_State_RollCnt "循环计数";
+CM_ SG_ 832 DCDC1_State_CheckSum "校验和";
+CM_ SG_ 579 CDCU_DCDCMsgPerd_Err "DCDC报文周期异常";
+CM_ SG_ 579 CDCU_DCDCMsgChksum_Err "DCDC报文校验和异常";
+CM_ SG_ 579 CDCU_DCDCMsgOffline_Err "DCDC报文掉线";
+CM_ SG_ 579 CDCU_CBCUMsgPerd_Err "CBCU报文周期异常";
+CM_ SG_ 579 CDCU_CBCUMsgChksum_Err "CBCU报文校验和异常";
+CM_ SG_ 579 CDCU_CBCUMsgOffline_Err "CBCU报文掉线";
+CM_ SG_ 579 CDCU_WPMsgPerd_Err "水泵控制器报文周期异常";
+CM_ SG_ 579 CDCU_WPMsgChksum_Err "水泵控制器报文校验和异常";
+CM_ SG_ 579 CDCU_WPMsgOffline_Err "水泵控制器报文掉线";
+CM_ SG_ 579 CDCU_OPMsgPerd_Err "油泵控制器报文周期异常";
+CM_ SG_ 579 CDCU_OPMsgChksum_Err "油泵控制器报文校验和异常";
+CM_ SG_ 579 CDCU_OPMsgOffline_Err "油泵控制器报文掉线";
+CM_ SG_ 579 CDCU_FCUMsgPerd_Err "风机控制器报文周期异常";
+CM_ SG_ 579 CDCU_FCUMsgChksum_Err "风机控制器报文校验和异常";
+CM_ SG_ 579 CDCU_FCUMsgOffline_Err "风机控制器报文掉线";
+CM_ SG_ 579 CDCU_ElcAccessoryCom_RollCnt "循环计数";
+CM_ SG_ 579 CDCU_ElcAccessoryCom_CheckSum "校验和";
+CM_ SG_ 580 CDCU_DriverAccPed_Swt "驾驶员油门踏板开关";
+CM_ SG_ 580 CDCU_DriverAccPed_Raw "驾驶员油门踏板开度";
+CM_ SG_ 580 CDCU_DriverBrkPed_Raw "驾驶员制动踏板开度";
+CM_ SG_ 580 CDCU_KeyON_St "ON挡开关状态";
+CM_ SG_ 580 CDCU_KeyStart_St "Start挡开关状态";
+CM_ SG_ 580 CDCU_DriverGear_St "驾驶员挡位状态";
+CM_ SG_ 580 CDCU_DriverParkSwt_St "驾驶员驻车开关状态";
+CM_ SG_ 580 CDCU_DriverSteerTrq "方向盘手力矩";
+CM_ SG_ 580 CDCU_DriverOperation_RollCnt "循环计数";
+CM_ SG_ 580 CDCU_DriverOperation_CheckSum "校验和";
+CM_ SG_ 581 CDCU_HeadLamp_Req "前大灯开启请求";
+CM_ SG_ 581 CDCU_DblFlashLamp_Req "双闪开启请求";
+CM_ SG_ 581 CDCU_TurnLLamp_Req "左转灯开启请求";
+CM_ SG_ 581 CDCU_TurnRLamp_Req "右转灯开启请求";
+CM_ SG_ 581 CDCU_BackLamp_Req "倒车灯开启请求";
+CM_ SG_ 581 CDCU_RunLamp_Req "日行灯开启请求";
+CM_ SG_ 581 CDCU_BrkLamp_Req "制动灯开启请求";
+CM_ SG_ 581 CDCU_WidthLamp_Req "示廓灯开启请求";
+CM_ SG_ 581 CDCU_LampCtrl_RollCnt "循环计数";
+CM_ SG_ 581 CDCU_LampCtrl_CheckSum "校验和";
+CM_ SG_ 794 MCU_OverVlt_Warning "母线过压报警";
+CM_ SG_ 794 MCU_UnderVlt_Warning "母线欠压报警";
+CM_ SG_ 794 MCU_OverVlt_Err "母线过压故障";
+CM_ SG_ 794 MCU_UnderVlt_Err "母线欠压故障";
+CM_ SG_ 794 MCU_ECUOverVlt_Err "控制器低压过压故障";
+CM_ SG_ 794 MCU_ECUUnderVlt_Err "控制器低压欠压故障";
+CM_ SG_ 794 MCU_ECUOverTemp_Warning "控制器过温报警";
+CM_ SG_ 794 MCU_ECUOverTemp_Err "控制器过温故障";
+CM_ SG_ 794 MCU_OverCurt_Err "母线过流故障";
+CM_ SG_ 794 MCU_PwrModule_Err "功率模块故障";
+CM_ SG_ 794 MCU_HW_Err "控制器硬件故障";
+CM_ SG_ 794 MCU_SW_Err "控制器软件故障";
+CM_ SG_ 794 MCU_MtrOverTemp_Warning "电机过温报警";
+CM_ SG_ 794 MCU_MtrOverTemp_Err "电机过温故障";
+CM_ SG_ 794 MCU_MtrInternal_Err "电机内部故障";
+CM_ SG_ 794 MCU_MtrOutCtrl_Err "电机失控故障";
+CM_ SG_ 794 MCU_PhaseOverCurt_Err "相电流过流故障";
+CM_ SG_ 794 MCU_OverSpd_Warning "电机超速报警";
+CM_ SG_ 794 MCU_OverSpd_Err "电机超速故障";
+CM_ SG_ 794 MCU_LossPhase_Err "缺相故障";
+CM_ SG_ 794 MCU_MtrBlock_Err "电机堵转故障";
+CM_ SG_ 794 MCU_Encoder_Err "电机编码器故障";
+CM_ SG_ 794 MCU_CrutSensor_Err "母线电流传感器故障";
+CM_ SG_ 794 MCU_PhaseCrutSensor_Err "相电流传感器故障";
+CM_ SG_ 794 MCU_MtrTempSensor_Err "电机温度传感器故障";
+CM_ SG_ 794 MCU_ECUTempSensor_Err "控制器温度传感器故障";
+CM_ SG_ 794 MCU_MegBrkOpenCircuit_Err "电磁刹开路故障";
+CM_ SG_ 794 MCU_MegBrkShortCircuit_Err "电磁刹短路故障";
+CM_ SG_ 794 MCU_SelfCheck_Err "自检故障";
+CM_ SG_ 794 MCU_CurtSample_Err "电流采样异常故障";
+CM_ SG_ 794 MCU_QuickDischg_Err "主动放电故障";
+CM_ SG_ 794 MCU_DrvCmd_Err "驱动指令异常故障";
+CM_ SG_ 794 MCU_HLWakeup_Err "硬线唤醒信号异常故障";
+CM_ SG_ 794 MCU_CtrlMsgChecksum_Err "控制报文校验和异常故障";
+CM_ SG_ 794 MCU_CtrlMsgComTimeOut_Err "控制报文通讯超时故障";
+CM_ SG_ 794 MCU_Self_ErrCode "MCU自定义故障码（用于供应商根据故障情况自行发送内部故障码）";
+CM_ SG_ 794 MCU_ErrInfo_RollCnt "循环计数";
+CM_ SG_ 794 MCU_ErrInfo_Checksum "校验和";
+CM_ SG_ 1570 EHB_ECUOverVlt_Warning "控制器过压报警";
+CM_ SG_ 1570 EHB_ECUUnderVlt_Warning "控制器欠压报警";
+CM_ SG_ 1570 EHB_ECUOverVlt_Err "控制器过压故障";
+CM_ SG_ 1570 EHB_ECUUnderVlt_Err "控制器欠压故障";
+CM_ SG_ 1570 EHB_ECUOverTemp_Warning "控制器过温报警";
+CM_ SG_ 1570 EHB_ECUOverTemp_Err "控制器过温故障";
+CM_ SG_ 1570 EHB_HW_Err "控制器硬件故障";
+CM_ SG_ 1570 EHB_SW_Err "控制器软件故障";
+CM_ SG_ 1570 EHB_PhaseOverCurt_Err "相电流过流故障";
+CM_ SG_ 1570 EHB_MtrOverTemp_Warning "电机过温报警";
+CM_ SG_ 1570 EHB_MtrOverTemp_Err "电机过温故障";
+CM_ SG_ 1570 EHB_MtrInternal_Err "电机内部故障";
+CM_ SG_ 1570 EHB_LossPhase_Err "缺相故障";
+CM_ SG_ 1570 EHB_MtrBlock_Err "电机堵转故障";
+CM_ SG_ 1570 EHB_EncoderOrHall_Err "电机编码器故障/霍尔传感器故障";
+CM_ SG_ 1570 EHB_PressurSensor_Err "液压力传感器故障";
+CM_ SG_ 1570 EHB_BrkFldSensor_Err "液位传感器故障";
+CM_ SG_ 1570 EHB_Displacemnt_Err "位移传感器故障";
+CM_ SG_ 1570 EHB_PhaseSensor_Err "相电流传感器故障";
+CM_ SG_ 1570 EHB_ECUCurtSensor_Err "控制器电流传感器故障";
+CM_ SG_ 1570 EHB_MtrTempSensor_Err "电机温度传感器故障";
+CM_ SG_ 1570 EHB_ECUTempSensor_Err "控制器温度传感器故障";
+CM_ SG_ 1570 EHB_SelfCheck_Err "自检故障";
+CM_ SG_ 1570 EHB_LowBrkFld_Warning "制动液不足报警";
+CM_ SG_ 1570 EHB_RackZeroPosion_Err "EHB齿条零位异常故障";
+CM_ SG_ 1570 EHB_RackPosion_Err "EHB齿条位置跟随异常故障";
+CM_ SG_ 1570 EHB_PressurFlw_Warning "EHB液压力跟随轻微异常故障";
+CM_ SG_ 1570 EHB_PressurFlw_Err "EHB液压力跟随严重异常故障";
+CM_ SG_ 1570 EHB_MtrPosion_Err "EHB电机位置失效故障";
+CM_ SG_ 1570 EHB_LoadMismatch_Err "EHB负载失配故障";
+CM_ SG_ 1570 EHB_BrkCmdOverTime_Err "持续建压指令时间过长故障";
+CM_ SG_ 1570 EHB_HLWakeup_Err "硬线唤醒信号异常故障";
+CM_ SG_ 1570 EHB_CtrlMsgChecksum_Err "控制报文校验和异常故障";
+CM_ SG_ 1570 EHB_CtrlMsgComTimeOut_Err "控制报文通讯超时故障";
+CM_ SG_ 1570 EHB_StateMsgChecksum_Err "ABS/ESC报文校验和异常故障";
+CM_ SG_ 1570 EHB_StateMsgComTimeOut_Err "EHB与ABS/ESC通讯丢失故障";
+CM_ SG_ 1570 EHB_ECUCali_Err "EHB控制器未出厂标定故障";
+CM_ SG_ 1570 EHB_ECUEOLCali_Err "EHB控制器未整车下线标定故障";
+CM_ SG_ 1570 EHB_Self_ErrCode "EHB自定义故障码（用于供应商根据故障情况自行发送内部故障码）";
+CM_ SG_ 1570 EHB_ErrInfo_RollCnt "循环计数";
+CM_ SG_ 1570 EHB_ErrInfo_Checksum "校验和";
+CM_ SG_ 1028 EPS_ECUOverVlt_Err "控制器过压故障";
+CM_ SG_ 1028 EPS_ECUUnderVlt_Err "控制器欠压故障";
+CM_ SG_ 1028 EPS_ECUOverTemp_Warning "控制器过温报警";
+CM_ SG_ 1028 EPS_ECUOverTemp_Err "控制器过温故障";
+CM_ SG_ 1028 EPS_ECUOverCurt_Err "控制器过流故障";
+CM_ SG_ 1028 EPS_PwrModule_Err "功率模块故障";
+CM_ SG_ 1028 EPS_HW_Err "控制器硬件故障";
+CM_ SG_ 1028 EPS_SW_Err "控制器软件故障";
+CM_ SG_ 1028 EPS_MtrOverVlt_Err "电机过压故障";
+CM_ SG_ 1028 EPS_MtrUnderVlt_Err "电机欠压故障";
+CM_ SG_ 1028 EPS_MtrOverCurt_Err "电机电流过流故障";
+CM_ SG_ 1028 EPS_MtrOverTemp_Warning "电机过温报警";
+CM_ SG_ 1028 EPS_MtrOverTemp_Err "电机过温故障";
+CM_ SG_ 1028 EPS_MtrInternal_Err "电机内部故障";
+CM_ SG_ 1028 EPS_LossPhase_Err "缺相故障";
+CM_ SG_ 1028 EPS_MtrBlock_Err "电机堵转故障";
+CM_ SG_ 1028 EPS_Encoder_Err "编码器故障";
+CM_ SG_ 1028 EPS_AngleSensor_Err "角度传感器故障";
+CM_ SG_ 1028 EPS_MtrCurtSensor_Err "电机电流传感器故障";
+CM_ SG_ 1028 EPS_ECUCurtSensor_Err "控制器电流传感器故障";
+CM_ SG_ 1028 EPS_TrqSensor_Err "力矩传感器故障";
+CM_ SG_ 1028 EPS_MtrTempSensor_Err "电机温度传感器故障";
+CM_ SG_ 1028 EPS_ECUTempSensor_Err "控制器温度传感器故障";
+CM_ SG_ 1028 EPS_CtrlCmdOutRge_Err "控制指令值越界故障";
+CM_ SG_ 1028 EPS_HLWakeup_Err "硬线唤醒信号异常故障";
+CM_ SG_ 1028 EPS_CtrlMsgChecksum_Err "控制报文校验和异常故障";
+CM_ SG_ 1028 EPS_CtrlMsgComTimeOut_Err "控制报文通讯超时故障";
+CM_ SG_ 1028 EPS_SelfCheck_Err "自检故障";
+CM_ SG_ 1028 EPS_AssistDisorder_Err "助力功能紊乱故障";
+CM_ SG_ 1028 EPS_AngelOverLim_Err "角度超限故障";
+CM_ SG_ 1028 EPS_StrWhlAngleCali_Err "方向盘角度中点未标定故障";
+CM_ SG_ 1028 EPS_RtrAngleCali_Err "转子角度中点未标定故障";
+CM_ SG_ 1028 EPS_Self_ErrCode "EPS自定义故障码（用于供应商根据故障情况自行发送内部故障码）";
+CM_ SG_ 1028 EPS_ErrInfo_RollCnt "循环计数";
+CM_ SG_ 1028 EPS_ErrInfo_Checksum "校验和";
+BA_DEF_ SG_  "InvalidHex" STRING ;
+BA_DEF_ SG_  "NWM_WakeupAllowed" ENUM  "No","Yes";
+BA_DEF_ SG_  "GenSigEnvVarType" ENUM  "int","float","undef";
+BA_DEF_ SG_  "GenSigEVName" STRING ;
+BA_DEF_ SG_  "GenSigStartValue" FLOAT 0 1215752192;
+BA_DEF_ SG_  "GenSigInactiveValue" INT 0 100000;
+BA_DEF_ SG_  "GenSigSendType" ENUM  "Cyclic","OnWrite","OnWriteWithRepetition","OnChange","OnChangeWithRepetition","IfActive","IfActiveWithRepetition","NoSigSendType";
+BA_DEF_ BO_  "NetworkInitializationCommand" ENUM  "No","Yes";
+BA_DEF_ BO_  "NetworkWakeUp" ENUM  "No","Yes";
+BA_DEF_ BO_  "NetworkInitialization" ENUM  "No","Yes";
+BA_DEF_ BO_  "DiagRequest" ENUM  "No","Yes";
+BA_DEF_ BO_  "DiagResponse" ENUM  "No","Yes";
+BA_DEF_ BO_  "GenMsgDelayTime" INT 0 1000;
+BA_DEF_ BO_  "GenMsgStartDelayTime" INT 0 100000;
+BA_DEF_ BO_  "GenMsgCycleTimeFast" INT 0 100000;
+BA_DEF_ BO_  "GenMsgNrOfRepetition" INT 0 100;
+BA_DEF_ BO_  "NmMessage" ENUM  "No","Yes";
+BA_DEF_ BO_  "GenMsgILSupport" ENUM  "No","Yes";
+BA_DEF_ BO_  "GenMsgCycleTime" INT 0 10000;
+BA_DEF_ BO_  "GenMsgSendType" ENUM  "Cyclic","NoMsgSendType";
+BA_DEF_ BO_  "TpTxIndex" INT 0 10000;
+BA_DEF_ BU_  "GenNodSleepTime" INT 0 1000000;
+BA_DEF_ BU_  "NmCAN" INT 1 2;
+BA_DEF_ BU_  "NodeLayerModules" STRING ;
+BA_DEF_ BU_  "NetworkInitializationUsed" ENUM  "No","Yes";
+BA_DEF_ BU_  "NmNode" ENUM  "No","Yes";
+BA_DEF_ BU_  "NmStationAddress" HEX 0 127;
+BA_DEF_ BU_  "ILUsed" ENUM  "No","Yes";
+BA_DEF_  "BusType" STRING ;
+BA_DEF_  "Manufacturer" STRING ;
+BA_DEF_  "VersionNumber" INT 0 10000;
+BA_DEF_  "VersionDay" INT 0 31;
+BA_DEF_  "VersionMonth" INT 0 12;
+BA_DEF_  "VersionYear" INT 0 3000;
+BA_DEF_  "DBName" STRING ;
+BA_DEF_  "NmType" STRING ;
+BA_DEF_  "NmBaseAddress" HEX 0 2047;
+BA_DEF_  "NmMessageCount" INT 0 128;
+BA_DEF_DEF_  "InvalidHex" "";
+BA_DEF_DEF_  "NWM_WakeupAllowed" "No";
+BA_DEF_DEF_  "GenSigEnvVarType" "undef";
+BA_DEF_DEF_  "GenSigEVName" "";
+BA_DEF_DEF_  "GenSigStartValue" 0;
+BA_DEF_DEF_  "GenSigInactiveValue" 0;
+BA_DEF_DEF_  "GenSigSendType" "Cyclic";
+BA_DEF_DEF_  "NetworkInitializationCommand" "No";
+BA_DEF_DEF_  "NetworkWakeUp" "No";
+BA_DEF_DEF_  "NetworkInitialization" "No";
+BA_DEF_DEF_  "DiagRequest" "No";
+BA_DEF_DEF_  "DiagResponse" "No";
+BA_DEF_DEF_  "GenMsgDelayTime" 10;
+BA_DEF_DEF_  "GenMsgStartDelayTime" 0;
+BA_DEF_DEF_  "GenMsgCycleTimeFast" 0;
+BA_DEF_DEF_  "GenMsgNrOfRepetition" 1;
+BA_DEF_DEF_  "NmMessage" "No";
+BA_DEF_DEF_  "GenMsgILSupport" "Yes";
+BA_DEF_DEF_  "GenMsgCycleTime" 0;
+BA_DEF_DEF_  "GenMsgSendType" "Cyclic";
+BA_DEF_DEF_  "TpTxIndex" 0;
+BA_DEF_DEF_  "GenNodSleepTime" 0;
+BA_DEF_DEF_  "NmCAN" 1;
+BA_DEF_DEF_  "NodeLayerModules" "";
+BA_DEF_DEF_  "NetworkInitializationUsed" "No";
+BA_DEF_DEF_  "NmNode" "No";
+BA_DEF_DEF_  "NmStationAddress" 0;
+BA_DEF_DEF_  "ILUsed" "";
+BA_DEF_DEF_  "BusType" "";
+BA_DEF_DEF_  "Manufacturer" "LiWenChuan";
+BA_DEF_DEF_  "VersionNumber" 126;
+BA_DEF_DEF_  "VersionDay" 12;
+BA_DEF_DEF_  "VersionMonth" 8;
+BA_DEF_DEF_  "VersionYear" 2021;
+BA_DEF_DEF_  "DBName" "BCAN";
+BA_DEF_DEF_  "NmType" "";
+BA_DEF_DEF_  "NmBaseAddress" 0;
+BA_DEF_DEF_  "NmMessageCount" 0;
+BA_ "DBName" "UCAN";
+VAL_ 279 ADCU_ADVehPwrup_Cmd 0 "Keep" 1 "Power Up" 2 "Shutdown" 3 "Restart" ;
+VAL_ 279 ADCU_ADChasPwrup_Cmd 0 "Keep" 1 "Power Up" 2 "Shutdown" 3 "Restart" ;
+VAL_ 279 ADCU_AD12VMCPwrup_Cmd 0 "Keep" 1 "Power Up" 2 "Shutdown" 3 "Restart" ;
+VAL_ 279 ADCU_AD12VRCPwrup_Cmd 0 "Keep" 1 "Power Up" 2 "Shutdown" 3 "Restart" ;
+VAL_ 279 ADCU_AD24VMCPwrup_Cmd 0 "Keep" 1 "Power Up" 2 "Shutdown" 3 "Restart" ;
+VAL_ 279 ADCU_ADPA12VPwrup_Cmd 0 "Keep" 1 "Power Up" 2 "Shutdown" 3 "Restart" ;
+VAL_ 279 ADCU_ADPA24VPwrup_Cmd 0 "Keep" 1 "Power Up" 2 "Shutdown" 3 "Restart" ;
+VAL_ 279 ADCU_AD12VSC1Pwrup_Cmd 0 "Keep" 1 "Power Up" 2 "Shutdown" 3 "Restart" ;
+VAL_ 279 ADCU_AD12VSC2Pwrup_Cmd 0 "Keep" 1 "Power Up" 2 "Shutdown" 3 "Restart" ;
+VAL_ 279 ADCU_AD12VSC3Pwrup_Cmd 0 "Keep" 1 "Power Up" 2 "Shutdown" 3 "Restart" ;
+VAL_ 279 ADCU_AD12VSC4Pwrup_Cmd 0 "Keep" 1 "Power Up" 2 "Shutdown" 3 "Restart" ;
+VAL_ 279 ADCU_AD12VSC5Pwrup_Cmd 0 "Keep" 1 "Power Up" 2 "Shutdown" 3 "Restart" ;
+VAL_ 279 ADCU_AD12VSC6Pwrup_Cmd 0 "Keep" 1 "Power Up" 2 "Shutdown" 3 "Restart" ;
+VAL_ 279 ADCU_AD12VMCPwrdownCnfm_Cmd 0 "False" 1 "True" ;
+VAL_ 279 ADCU_AD12VRCPwrdownCnfm_Cmd 0 "False" 1 "True" ;
+VAL_ 279 ADCU_AD24VMCPwrdownCnfm_Cmd 0 "False" 1 "True" ;
+VAL_ 279 ADCU_ADPA12VPwrdownCnfm_Cmd 0 "False" 1 "True" ;
+VAL_ 279 ADCU_ADPA24VPwrdownCnfm_Cmd 0 "False" 1 "True" ;
+VAL_ 279 ADCU_ADPwrdownInhibit_Cmd 0 "False" 1 "True" ;
+VAL_ 279 ADCU_ADChasLP_Cmd 0 "False" 1 "True" ;
+VAL_ 279 ADCU_WLChgStop_Cmd 0 "False" 1 "True" ;
+VAL_ 273 ADCU_Brk_CtrlMode 0 "Brake Pedal Pos Mode" 1 "Brake Pressure Mode" 2 "Reserved" 3 "Reserved" ;
+VAL_ 273 ADCU_SlowStop_Cmd 0 "Invalid" 1 "Slowtop" 2 " Clear Slowstop" 3 " Reserved" ;
+VAL_ 274 ADCU_Prk_Enable 0 "False" 1 "True" ;
+VAL_ 275 ADCU_Str_CtrlMode 0 "Angle Control Mode" 1 "Reserved(Curvature Mode)" ;
+VAL_ 276 ADCU_Drv_CtrlMode 0 "Throttle Control" 1 "Speed Control" 2 " Accel Control" 3 " DriveForce Control" ;
+VAL_ 276 ADCU_Drv_TgtGear 0 " N" 1 "D" 2 "R" 3 " Reserve" ;
+VAL_ 276 ADCU_USR_Cmd 0 " FunctionDisable" 1 "FunctionStandby" 2 "AEBEnable" 3 "VirCrshEnable" ;
+VAL_ 276 ADCU_Drive_TakeoverConfirm 0 " NotTakeover" 1 "TakeoverConfirmed" ;
+VAL_ 277 ADCU_LampCmd_Active 0 "False" 1 "True" ;
+VAL_ 277 ADCU_HeadLamp_Cmd 0 "False" 1 "True" ;
+VAL_ 277 ADCU_DblFlashLamp_Cmd 0 "False" 1 "True" ;
+VAL_ 277 ADCU_TurnLLamp_Cmd 0 "False" 1 "True" ;
+VAL_ 277 ADCU_TurnRLamp_Cmd 0 "False" 1 "True" ;
+VAL_ 277 ADCU_BackLamp_Cmd 0 "False" 1 "True" ;
+VAL_ 277 ADCU_Buzzer_Cmd 0 "False" 1 "True" ;
+VAL_ 277 ADCU_Horn_Cmd 0 "False" 1 "True" ;
+VAL_ 277 ADCU_RunLamp_Cmd 0 "False" 1 "True" ;
+VAL_ 277 ADCU_BrkLamp_Cmd 0 "False" 1 "True" ;
+VAL_ 277 ADCU_FogLamp_Cmd 0 "False" 1 "True" ;
+VAL_ 277 ADCU_WidthLamp_Cmd 0 "False" 1 "True" ;
+VAL_ 277 ADCU_Wiper_Cmd 0 "False" 1 "True" ;
+VAL_ 277 ADCU_ChargeCover_Cmd 0 "Keep" 1 "ON" 2 "OFF" 3 "Reserved" ;
+VAL_ 344 CBCU_FanOpen_Cmd 0 "Keep" 1 "ON" 2 "OFF" 3 "Reserved" ;
+VAL_ 344 CBCU_WaterPumpOpen_Cmd 0 "Keep" 1 "ON" 2 "OFF" 3 "Reserved" ;
+VAL_ 344 CBCU_OilPumpOpen_Cmd 0 "Keep" 1 "ON" 2 "OFF" 3 "Reserved" ;
+VAL_ 344 CBCU_FanCtrlModeSel_Cmd 0 "Gear Ctrl Mode" 1 "Speed Ctrl Mode" 2 "Disable Mode" 3 "Reserved" ;
+VAL_ 344 CBCU_FanSpdGearSel_Cmd 0 "Medium Speed Gear(3000rpm)" 1 "Low Speed Gear(2800rpm)" 2 "High Speed Gear(3200rpm)" 3 "Disable" ;
+VAL_ 344 CBCU_WaterPumpCtrlModeSel_Cmd 0 "Gear Ctrl Mode" 1 "Speed Ctrl Mode" 2 "Disable Mode" 3 "Reserved" ;
+VAL_ 344 CBCU_WaterPumpSpdGearSel_Cmd 0 "Medium Speed Gear(3000rpm)" 1 "Low Speed Gear(2800rpm)" 2 "High Speed Gear(3200rpm)" 3 "Disable" ;
+VAL_ 344 CBCU_OilPumpCtrlModeSel_Cmd 0 "Gear Ctrl Mode" 1 "Speed Ctrl Mode" 2 "Disable Mode" 3 "Reserved" ;
+VAL_ 344 CBCU_OilPumpSpdGearSel_Cmd 0 "Medium Speed Gear(3000rpm)" 1 "Low Speed Gear(2800rpm)" 2 "High Speed Gear(3200rpm)" 3 "Disable" ;
+VAL_ 595 ADCU_TotalTripClear_Cmd 0 "Don't Clear" 1 "Clear" ;
+VAL_ 595 ADCU_RmtDrvTripClear_Cmd 0 "Don't Clear" 1 "Clear" ;
+VAL_ 595 ADCU_AutoDrvTripClear_Cmd 0 "Don't Clear" 1 "Clear" ;
+VAL_ 595 ADCU_CldDrvTripClear_Cmd 0 "Don't Clear" 1 "Clear" ;
+VAL_ 298 ADCU_CrashClearCmd_Valid 0 "Invalid" 1 "Valid" ;
+VAL_ 298 ADCU_CrashClear_Cmd 0 "False" 1 "True" ;
+VAL_ 298 ADCU_EmgcSwhClearCmd_Valid 0 "Invalid" 1 "Valid" ;
+VAL_ 298 ADCU_EmgcSwhClear_Cmd 0 "False" 1 "True" ;
+VAL_ 298 ADCU_CrashCheckCmd_Valid 0 "Invalid" 1 "Valid" ;
+VAL_ 298 ADCU_CrashCheck_Cmd 0 "Open" 1 "Close" ;
+VAL_ 298 ADCU_ObstacleStopCmd_Valid 0 "Invalid" 1 "Valid" ;
+VAL_ 298 ADCU_FtObstacleStop_Cmd 0 "False" 1 "True" ;
+VAL_ 298 ADCU_RrObstacleStop_Cmd 0 "False" 1 "True" ;
+VAL_ 298 ADCU_EmgcStopCtrl_Valid 0 "Invalid" 1 "Valid" ;
+VAL_ 298 ADCU_EmgcStopCtrl_Cmd 0 "Invalid" 1 "Stop" 2 "Clear" ;
+VAL_ 289 ADCU_StuntType 0 "Push Up" 1 "Push Down" 2 "Push Left" 3 "Push Right" 4 "Motionless" ;
+VAL_ 289 ADCU_StuntSpeed 0 "Speed1" 1 "Speed2" 2 "Speed3" ;
+VAL_ 289 ADCU_BgColor 0 "Black" 1 "White" 2 "Red" 3 "Blue" 4 "Green" ;
+VAL_ 289 ADCU_FontSize 0 "Small" 1 "Middle" 2 "Large" ;
+VAL_ 289 ADCU_FontColor 0 "Black" 1 "White" 2 "Red" 3 "Blue" 4 "Green" ;
+VAL_ 289 ADCU_Alignment 0 "Left" 1 "Center" 2 "Right" ;
+VAL_ 546 CDCU_BMS_ChgSt 0 "Not Charg" 1 "Charging" ;
+VAL_ 546 CDCU_BMS_DisChgSt 0 "Not Discharge" 1 "Discharge" ;
+VAL_ 546 CDCU_BMS_FeedBackSt 0 "Not Current Feedback" 1 "Current Feedback " ;
+VAL_ 546 CDCU_BMS_ChgConnectSt 0 "Not Connected" 1 "Connected" ;
+VAL_ 547 CDCU_BMSMsgPerd_Err 0 "False" 1 "True" ;
+VAL_ 547 CDCU_BMSMsgDrop_Err 0 "False" 1 "True" ;
+VAL_ 547 CDCU_BMSMsgChksum_Err 0 "False" 1 "True" ;
+VAL_ 547 CDCU_BMSMsgOffline_Err 0 "False" 1 "True" ;
+VAL_ 547 CDCU_BMSLowSOC_Alarm 0 "False" 1 "True" ;
+VAL_ 547 CDCU_BMSLowSOC_Err 0 "False" 1 "True" ;
+VAL_ 547 CDCU_BMSOverVolt_Err 0 "False" 1 "True" ;
+VAL_ 547 CDCU_BMSUnderVolt_Err 0 "False" 1 "True" ;
+VAL_ 547 CDCU_BMSOverCurt_Err 0 "False" 1 "True" ;
+VAL_ 547 CDCU_BMSOverTemp_Err 0 "False" 1 "True" ;
+VAL_ 547 CDCU_BMSUnitUnderVolt_Err 0 "False" 1 "True" ;
+VAL_ 547 CDCU_BMSUnitOverVolt_Err 0 "False" 1 "True" ;
+VAL_ 547 CDCU_BMSUnitOverCurt_Err 0 "False" 1 "True" ;
+VAL_ 547 CDCU_BMSUnitOverTemp_Err 0 "False" 1 "True" ;
+VAL_ 547 CDCU_BMSLvBatUnderVolt_Alarm 0 "False" 1 "True" ;
+VAL_ 547 CDCU_BMSLvBatUnderVolt_Err 0 "False" 1 "True" ;
+VAL_ 547 CDCU_BMSLvBatOverVolt_Alarm 0 "False" 1 "True" ;
+VAL_ 547 CDCU_OBCHardware_Err 0 "False" 1 "True" ;
+VAL_ 547 CDCU_OBCOverTemp_Err 0 "False" 1 "True" ;
+VAL_ 547 CDCU_OBCVoltInput_Err 0 "False" 1 "True" ;
+VAL_ 547 CDCU_BMSMsgOfflineFromOBC_Err 0 "False" 1 "True" ;
+VAL_ 547 CDCU_OBCMsgOfflineFromBMS_Err 0 "False" 1 "True" ;
+VAL_ 548 CDCU_PSU_PollingBatSt 0 "False" 1 "True" ;
+VAL_ 548 CDCU_PSU_VehPowerDownErr 0 "False" 1 "True" ;
+VAL_ 548 CDCU_PSU_ErrLevel 0 "None" 1 "Level1" 2 "Level2" 3 "Level3" ;
+VAL_ 608 CDCU_VehPwrSupply_St 0 "False" 1 "True" ;
+VAL_ 608 CDCU_ChasPwrSupply_St 0 "False" 1 "True" ;
+VAL_ 608 CDCU_12VMCPwrSupply_St 0 "False" 1 "True" ;
+VAL_ 608 CDCU_12VRCPwrSupply_St 0 "False" 1 "True" ;
+VAL_ 608 CDCU_24VMCPwrSupply_St 0 "False" 1 "True" ;
+VAL_ 608 CDCU_PA12VPwrSupply_St 0 "False" 1 "True" ;
+VAL_ 608 CDCU_PA24VPwrSupply_St 0 "False" 1 "True" ;
+VAL_ 608 CDCU_VehPwrSwh_St 0 "False" 1 "True" ;
+VAL_ 608 CDCU_ChasPwrSwh_St 0 "False" 1 "True" ;
+VAL_ 608 CDCU_12VMCPwrSwh_St 0 "False" 1 "True" ;
+VAL_ 608 CDCU_12VRCPwrSwh_St 0 "False" 1 "True" ;
+VAL_ 608 CDCU_24VMCPwrSwh_St 0 "False" 1 "True" ;
+VAL_ 608 CDCU_PowerState 0 "Invalid" 1 "Power Up" 2 "Shutdown" 3 "Restart" ;
+VAL_ 608 CDCU_Pwr_PreChgSt 0 "Unfinish" 1 "Finished" ;
+VAL_ 608 CDCU_Pwr_BatChgSt 0 "Not Charg" 1 "Charging" ;
+VAL_ 608 CDCU_Pwr_BatLackSt 0 "Voltage Normal" 1 "Under Voltage" ;
+VAL_ 608 CDCU_Pwr_BatReadySt 0 "Not Ready" 1 "Ready" ;
+VAL_ 608 CDCU_Pwr_DisChgRlySt 0 "Not Connect" 1 "Connected" ;
+VAL_ 608 CDCU_Pwr_ChgRlySt 0 "Not Connect" 1 "Connected" ;
+VAL_ 608 CDCU_Pwr_PreChgRlySt 0 "Not Connect" 1 "Connected" ;
+VAL_ 608 CDCU_Pwr_ShutDownCmd 0 "Not Request" 1 "Request" ;
+VAL_ 608 CDCU_12VCS1PwrSupply_St 0 "False" 1 "True" ;
+VAL_ 608 CDCU_12VCS2PwrSupply_St 0 "False" 1 "True" ;
+VAL_ 608 CDCU_12VCS3PwrSupply_St 0 "False" 1 "True" ;
+VAL_ 608 CDCU_12VCS4PwrSupply_St 0 "False" 1 "True" ;
+VAL_ 608 CDCU_12VCS5PwrSupply_St 0 "False" 1 "True" ;
+VAL_ 608 CDCU_12VCS6PwrSupply_St 0 "False" 1 "True" ;
+VAL_ 608 CDCU_PA12VPwrSwh_St 0 "False" 1 "True" ;
+VAL_ 608 CDCU_PA24VPwrSwh_St 0 "False" 1 "True" ;
+VAL_ 608 CDCU_12VMCPwrdown_Req 0 "False" 1 "True" ;
+VAL_ 608 CDCU_12VRCPwrdown_Req 0 "False" 1 "True" ;
+VAL_ 608 CDCU_24VMCPwrdown_Req 0 "False" 1 "True" ;
+VAL_ 608 CDCU_PA12VPwrdown_Req 0 "False" 1 "True" ;
+VAL_ 608 CDCU_PA24VPwrdown_Req 0 "False" 1 "True" ;
+VAL_ 608 CDCU_PwrdownTime_Chn 0 "Invalid" 1 "12VMC" 2 "12VRC" 3 "24VMC" 4 "PA12V" 5 "PA24V" 6 "Reserved" 7 "Reserved" ;
+VAL_ 529 CDCU_EHB_WorkMode 0 "Standby" 1 "Driver" 2 "Remote" 3 "Automatic" 4 "Emergency" 5 "Cloud" ;
+VAL_ 529 CDCU_EHB_BrkMode 0 "Normal" 1 "Emergency" ;
+VAL_ 529 EHB_ErrLevel 0 "None" 1 "Level1" 2 "Level2" 3 "Level3" ;
+VAL_ 530 CDCU_BrkCmdPerd_Err 0 "False" 1 "True" ;
+VAL_ 530 CDCU_BrkCmdDrop_Err 0 "False" 1 "True" ;
+VAL_ 530 CDCU_BrkCmdChksum_Err 0 "False" 1 "True" ;
+VAL_ 530 CDCU_BrkCmdOffline_Err 0 "False" 1 "True" ;
+VAL_ 530 CDCU_BrkCmdOverRge_Err 0 "False" 1 "True" ;
+VAL_ 530 CDCU_EHBMsgPerd_Err 0 "False" 1 "True" ;
+VAL_ 530 CDCU_EHBMsgDrop_Err 0 "False" 1 "True" ;
+VAL_ 530 CDCU_EHBMsgChksum_Err 0 "False" 1 "True" ;
+VAL_ 530 CDCU_EHBMsgOffline_Err 0 "False" 1 "True" ;
+VAL_ 530 CDCU_EHBWorkMode_Err 0 "False" 1 "True" ;
+VAL_ 530 CDCU_EHBBrkPres_Err 0 "False" 1 "True" ;
+VAL_ 531 CDCU_Park_WorkMode 0 "Standby" 1 "Driver" 2 "Remote" 3 "Automatic" 4 "Emergency" 5 "Cloud" ;
+VAL_ 531 CDCU_Park_St 0 "Released" 1 "Nomal Park" 2 "Emergency Park" 3 "Reserved" ;
+VAL_ 531 CDCU_ParkRelseSwh_St 0 "False" 1 "True" ;
+VAL_ 531 CDCU_Park_ErrLevel 0 "None" 1 "Level1" 2 "Level2" 3 "Level3" ;
+VAL_ 532 CDCU_PrkCmdPerd_Err 0 "False" 1 "True" ;
+VAL_ 532 CDCU_PrkCmdDrop_Err 0 "False" 1 "True" ;
+VAL_ 532 CDCU_PrkCmdChksum_Err 0 "False" 1 "True" ;
+VAL_ 532 CDCU_PrkCmdOffline_Err 0 "False" 1 "True" ;
+VAL_ 532 CDCU_PrkCmdOverRge_Err 0 "False" 1 "True" ;
+VAL_ 532 CDCU_EPBMsgPerd_Err 0 "False" 1 "True" ;
+VAL_ 532 CDCU_EPBMsgDrop_Err 0 "False" 1 "True" ;
+VAL_ 532 CDCU_EPBMsgChksum_Err 0 "False" 1 "True" ;
+VAL_ 532 CDCU_EPBMsgOffline_Err 0 "False" 1 "True" ;
+VAL_ 532 CDCU_EPBParkInvalid_Err 0 "False" 1 "True" ;
+VAL_ 532 CDCU_EPBEnableFeedBack_Err 0 "False" 1 "True" ;
+VAL_ 532 CDCU_EPBOverVolt_Err 0 "False" 1 "True" ;
+VAL_ 532 CDCU_EPBUnderVolt_Err 0 "False" 1 "True" ;
+VAL_ 532 CDCU_EPBRelay_Err 0 "False" 1 "True" ;
+VAL_ 532 CDCU_EPBCANCom_Err 0 "False" 1 "True" ;
+VAL_ 532 CDCU_EPBLeftLockingAct_Err 0 "False" 1 "True" ;
+VAL_ 532 CDCU_EPBRightLockingAct_Err 0 "False" 1 "True" ;
+VAL_ 532 CDCU_EPBLeftUnlockingAct_Err 0 "False" 1 "True" ;
+VAL_ 532 CDCU_EPBRightUnlockingAct_Err 0 "False" 1 "True" ;
+VAL_ 532 CDCU_EPBFallback_Warning 0 "False" 1 "True" ;
+VAL_ 532 CDCU_EPBProtectOff_Active 0 "False" 1 "True" ;
+VAL_ 532 CDCU_EPBMtrOffCurt_Err 0 "False" 1 "True" ;
+VAL_ 532 CDCU_EPBTempSenor_Err 0 "False" 1 "True" ;
+VAL_ 532 CDCU_EPBOverTempLevel1_Warning 0 "False" 1 "True" ;
+VAL_ 532 CDCU_EPBOverTempLevel2_Warning 0 "False" 1 "True" ;
+VAL_ 532 CDCU_EPBWakeupHW_Err 0 "False" 1 "True" ;
+VAL_ 535 CDCU_MCU_WorkMode 0 "Standby" 1 "Driver" 2 "Remote" 3 "Automatic" 4 "Emergency" 5 "Cloud" ;
+VAL_ 535 CDCU_MCU_GearAct 0 "N" 1 "D" 2 "R" 3 "Reserve" ;
+VAL_ 535 CDCU_MCU_RunDir 0 "Stoped" 1 "Forward" 2 "Backward" 3 "Reserve" ;
+VAL_ 535 MCU_ErrLevel 0 "None" 1 "Level1" 2 "Level2" 3 "Level3" ;
+VAL_ 536 CDCU_DrvCmdPerd_Err 0 "False" 1 "True" ;
+VAL_ 536 CDCU_DrvCmdDrop_Err 0 "False" 1 "True" ;
+VAL_ 536 CDCU_DrvCmdChksum_Err 0 "False" 1 "True" ;
+VAL_ 536 CDCU_DrvCmdOffline_Err 0 "False" 1 "True" ;
+VAL_ 536 CDCU_DrvCmdOverRge_Err 0 "False" 1 "True" ;
+VAL_ 536 CDCU_MCUMsgPerd_Err 0 "False" 1 "True" ;
+VAL_ 536 CDCU_MCUMsgDrop_Err 0 "False" 1 "True" ;
+VAL_ 536 CDCU_MCUMsgChksum_Err 0 "False" 1 "True" ;
+VAL_ 536 CDCU_MCUMsgOffline_Err 0 "False" 1 "True" ;
+VAL_ 536 CDCU_MCUEnable_Err 0 "False" 1 "True" ;
+VAL_ 536 CDCU_MCUThortAct_Err 0 "False" 1 "True" ;
+VAL_ 536 CDCU_MCUMtrSpdAct_Err 0 "False" 1 "True" ;
+VAL_ 533 CDCU_EPS_WorkMode 0 "Standby" 1 "Driver" 2 "Remote" 3 "Automatic" 4 "Emergency" 5 "Cloud" ;
+VAL_ 533 EPS_ErrLevel 0 "None" 1 "Level1" 2 "Level2" 3 "Level3" ;
+VAL_ 534 CDCU_StrCmdPerd_Err 0 "False" 1 "True" ;
+VAL_ 534 CDCU_StrCmdDrop_Err 0 "False" 1 "True" ;
+VAL_ 534 CDCU_StrCmdChksum_Err 0 "False" 1 "True" ;
+VAL_ 534 CDCU_StrCmdOffline_Err 0 "False" 1 "True" ;
+VAL_ 534 CDCU_StrCmdOverRge_Err 0 "False" 1 "True" ;
+VAL_ 534 CDCU_EPSMsgPerd_Err 0 "False" 1 "True" ;
+VAL_ 534 CDCU_EPSMsgDrop_Err 0 "False" 1 "True" ;
+VAL_ 534 CDCU_EPSMsgChksum_Err 0 "False" 1 "True" ;
+VAL_ 534 CDCU_EPSMsgOffline_Err 0 "False" 1 "True" ;
+VAL_ 534 CDCU_EPSWorkMode_Err 0 "False" 1 "True" ;
+VAL_ 534 CDCU_EPSStrAngle_Err 0 "False" 1 "True" ;
+VAL_ 545 CDCU_FtCrashContact_St 0 "False" 1 "True" ;
+VAL_ 545 CDCU_RrCrashContact_St 0 "False" 1 "True" ;
+VAL_ 545 CDCU_FtCrashTrg_St 0 "False" 1 "True" ;
+VAL_ 545 CDCU_RrCrashTrg_St 0 "False" 1 "True" ;
+VAL_ 545 CDCU_FtCrashOpenCircuit_Err 0 "False" 1 "True" ;
+VAL_ 545 CDCU_RrCrashOpenCircuit_Err 0 "False" 1 "True" ;
+VAL_ 545 CDCU_EmgcyPark_St 0 "Released" 1 "Enabled" 2 "Reserved" 3 "Reserved" ;
+VAL_ 545 CDCU_CrashCheck_St 0 "Normal" 1 "ClosedByAutoDrv" 2 "ClosedByRemote" ;
+VAL_ 629 CDCU_LfFtLowVolt_Err 0 "False" 1 "True" ;
+VAL_ 629 CDCU_RtFtLowVolt_Err 0 "False" 1 "True" ;
+VAL_ 629 CDCU_LfRrLowVolt_Err 0 "False" 1 "True" ;
+VAL_ 629 CDCU_RtRrLowVolt_Err 0 "False" 1 "True" ;
+VAL_ 629 CDCU_LfFtSensorOffline_Err 0 "False" 1 "True" ;
+VAL_ 629 CDCU_RtFtSensorOffline_Err 0 "False" 1 "True" ;
+VAL_ 629 CDCU_LfRrSensorOffline_Err 0 "False" 1 "True" ;
+VAL_ 629 CDCU_RtRrSensorOffline_Err 0 "False" 1 "True" ;
+VAL_ 629 CDCU_ReceiverOffline_Err 0 "False" 1 "True" ;
+VAL_ 629 CDCU_LfFtTireHighPressure_Err 0 "False" 1 "True" ;
+VAL_ 629 CDCU_RtFtTireHighPressure_Err 0 "False" 1 "True" ;
+VAL_ 629 CDCU_LfRrTireHighPressure_Err 0 "False" 1 "True" ;
+VAL_ 629 CDCU_RtRrTireHighPressure_Err 0 "False" 1 "True" ;
+VAL_ 629 CDCU_LfFtTireLowPressure_Err 0 "False" 1 "True" ;
+VAL_ 629 CDCU_RtFtTireLowPressure_Err 0 "False" 1 "True" ;
+VAL_ 629 CDCU_LfRrTireLowPressure_Err 0 "False" 1 "True" ;
+VAL_ 629 CDCU_RtRrTireLowPressure_Err 0 "False" 1 "True" ;
+VAL_ 576 CDCU_Veh_RunMode 0 "Standby" 1 "Driver" 2 "Remote" 3 "Automatic" 4 "Emergency" 5 "Cloud" ;
+VAL_ 576 CDCU_Veh_RunLockRsn 0 "None" 1 "Charging" 2 "CrashStActive" 3 "Reserved" ;
+VAL_ 576 CDCU_Veh_ErrLevel 0 "None" 1 "Level1" 2 "Level2" 3 "Level3" ;
+VAL_ 576 CDCU_FtCrash_St 0 "False" 1 "True" ;
+VAL_ 576 CDCU_RrCrash_St 0 "False" 1 "True" ;
+VAL_ 576 CDCU_VehEmgcySwh_St 0 "False" 1 "True" ;
+VAL_ 576 CDCU_LvBat_LowVolt 0 "False" 1 "True" ;
+VAL_ 576 CDCU_Bat_LowSOC 0 "False" 1 "True" ;
+VAL_ 576 CDCU_BMS_ErrLevel 0 "None" 1 "Level1" 2 "Level2" 3 "Level3" ;
+VAL_ 576 CDCU_MCU_ErrLevel 0 "None" 1 "Level1" 2 "Level2" 3 "Level3" ;
+VAL_ 576 CDCU_EHB_ErrLevel 0 "None" 1 "Level1" 2 "Level2" 3 "Level3" ;
+VAL_ 576 CDCU_EPS_ErrLevel 0 "None" 1 "Level1" 2 "Level2" 3 "Level3" ;
+VAL_ 576 CDCU_EPB_ErrLevel 0 "None" 1 "Level1" 2 "Level2" 3 "Level3" ;
+VAL_ 576 CDCU_SIU_ErrLevel 0 "None" 1 "Level1" 2 "Level2" 3 "Level3" ;
+VAL_ 576 CDCU_LPDU_ErrLevel 0 "None" 1 "Level1" 2 "Level2" 3 "Level3" ;
+VAL_ 576 CDCU_TirePresrAlarm_St 0 "Normal" 1 "OverPressure" 2 "UnderPressure" 3 "Reserved" ;
+VAL_ 576 CDCU_CANBusOff_St 0 "All Normal" 1 "CCAN BusOff" 2 "UCAN BusOff" 3 "All BussOff" ;
+VAL_ 576 CDCU_SegCodeDispOffline_Err 0 "False" 1 "True" ;
+VAL_ 576 CDCU_LEDDispOfflie_Err 0 "False" 1 "True" ;
+VAL_ 576 CDCU_ChgInhibit_Flt 0 "False" 1 "True" ;
+VAL_ 576 CDCU_PwrUpInhibit_Flt 0 "False" 1 "True" ;
+VAL_ 576 CDCU_ADEmgcyStop_St 0 "False" 1 "True" ;
+VAL_ 576 CDCU_VehEmgcyStop_Reason 0 "非急停状态" 1 "急停按键触发" 2 "前触边触发" 3 "后触边触发" 4 "整车故障触发" 5 "遥控急停触发" 6 "远程急停触发" 7 "预留" ;
+VAL_ 576 CDCU_HPDU_ErrLevel 0 "None" 1 "Level1" 2 "Level2" 3 "Level3" ;
+VAL_ 576 CDCU_CBCU_ErrLevel 0 "None" 1 "Level1" 2 "Level2" 3 "Level3" ;
+VAL_ 576 CDCU_SOC_ErrLevel 0 "None" 1 "Level1" 2 "Level2" 3 "Level3" ;
+VAL_ 339 CDCU_CBCU_HVPwrSupply_St 0 "Shutdown" 1 "Poweron" ;
+VAL_ 339 CDCU_CBCU_Veh_RunMode 0 "Standby" 1 "Driver" 2 "Remote" 3 "Automatic" 4 "Emergency" 5 "Cloud" ;
+VAL_ 339 CDCU_CBCU_ChasPwrSupply_St 0 "Shutdown" 1 "Poweron" ;
+VAL_ 339 CDCU_CBCU_BMS_ChgConnectSt 0 "Not Connected" 1 "Connected" ;
+VAL_ 339 CDCU_CBCU_BMS_ChgSt 0 "Not Charg" 1 "Charging" ;
+VAL_ 339 CDCU_CBCU_Veh_ErrLevel 0 "None" 1 "Level1" 2 "Level2" 3 "Level3" ;
+VAL_ 537 CDCU_HeadLamp_St 0 "Off" 1 "On" ;
+VAL_ 537 CDCU_DblFlashLamp_St 0 "Off" 1 "On" ;
+VAL_ 537 CDCU_TurnLLamp_St 0 "Off" 1 "On" ;
+VAL_ 537 CDCU_TurnRLamp_St 0 "Off" 1 "On" ;
+VAL_ 537 CDCU_BackLamp_St 0 "Off" 1 "On" ;
+VAL_ 537 CDCU_Buzzer_St 0 "Off" 1 "On" ;
+VAL_ 537 CDCU_Horn_St 0 "Off" 1 "On" ;
+VAL_ 537 CDCU_RunLamp_St 0 "Off" 1 "On" ;
+VAL_ 537 CDCU_BrkLamp_St 0 "Off" 1 "On" ;
+VAL_ 537 CDCU_FogLamp_St 0 "Off" 1 "On" ;
+VAL_ 537 CDCU_SideLamp_St 0 "Off" 1 "On" ;
+VAL_ 537 CDCU_RearFillLamp_St 0 "Off" 1 "On" ;
+VAL_ 537 CDCU_CShapedLamp_St 0 "Off" 1 "On" ;
+VAL_ 537 CDCU_Fan_St 0 "Off" 1 "On" ;
+VAL_ 537 CDCU_WidthLamp_St 0 "Off" 1 "On" ;
+VAL_ 537 CDCU_Wiper_St 0 "Off" 1 "On" ;
+VAL_ 537 CDCU_WarningLamp_St 0 "Off" 1 "On" ;
+VAL_ 537 CDCU_FloodLight_St 0 "Off" 1 "On" ;
+VAL_ 537 CDCU_Siren_St 0 "Off" 1 "On" ;
+VAL_ 537 CDCU_StripLamp_St 0 "Off" 1 "On" ;
+VAL_ 537 CDCU_HighBeamLamp_St 0 "Off" 1 "On" ;
+VAL_ 537 CDCU_AutoLamp_St 0 "Off" 1 "On" ;
+VAL_ 537 CDCU_RedLamp_St 0 "False" 1 "True" ;
+VAL_ 537 CDCU_YellowLamp_St 0 "False" 1 "True" ;
+VAL_ 537 CDCU_GreenLamp_St 0 "False" 1 "True" ;
+VAL_ 537 CDCU_SmallLamp1_St 0 "False" 1 "True" ;
+VAL_ 537 CDCU_SmallLamp2_St 0 "False" 1 "True" ;
+VAL_ 537 CDCU_WorkingLamp_St 0 "False" 1 "True" ;
+VAL_ 537 CDCU_AB_Flag 0 "Invalid" 1 "A" 2 "B" ;
+VAL_ 592 CDCU_Veh_RunDir 0 "Stop" 1 "Forward" 2 "Backward" 3 "Reserved" ;
+VAL_ 593 CDCU_Veh_LfFtWhlSpdValid 0 "False" 1 "True" ;
+VAL_ 593 CDCU_Veh_RtFtWhlSpdValid 0 "False" 1 "True" ;
+VAL_ 594 CDCU_Veh_LfRrWhlSpdValid 0 "False" 1 "True" ;
+VAL_ 594 CDCU_Veh_RtRrWhlSpdValid 0 "False" 1 "True" ;
+VAL_ 630 CDCU_SIUMsgPerd_Err 0 "False" 1 "True" ;
+VAL_ 630 CDCU_SIUMsgDrop_Err 0 "False" 1 "True" ;
+VAL_ 630 CDCU_SIUMsgChksum_Err 0 "False" 1 "True" ;
+VAL_ 630 CDCU_SIUMsgOffline_Err 0 "False" 1 "True" ;
+VAL_ 630 CDCU_RmtChn1Freq_Err 0 "False" 1 "True" ;
+VAL_ 630 CDCU_RmtChn1Duty_Err 0 "False" 1 "True" ;
+VAL_ 630 CDCU_RmtChn2Freq_Err 0 "False" 1 "True" ;
+VAL_ 630 CDCU_RmtChn2Duty_Err 0 "False" 1 "True" ;
+VAL_ 630 CDCU_RmtChn3Freq_Err 0 "False" 1 "True" ;
+VAL_ 630 CDCU_RmtChn3Duty_Err 0 "False" 1 "True" ;
+VAL_ 630 CDCU_RmtChn4Freq_Err 0 "False" 1 "True" ;
+VAL_ 630 CDCU_RmtChn4Duty_Err 0 "False" 1 "True" ;
+VAL_ 630 CDCU_RmtChn5Freq_Err 0 "False" 1 "True" ;
+VAL_ 630 CDCU_RmtChn5Duty_Err 0 "False" 1 "True" ;
+VAL_ 677 CDCU_VehVIN_C1 48 "0" 49 "1" 50 "2" 51 "3" 52 "4" 53 "5" 54 "6" 55 "7" 56 "8" 57 "9" 65 "A" 66 "B" 67 "C" 68 "D" 69 "E" 70 "F" 71 "G" 72 "H" 73 "I" 74 "J" 75 "K" 76 "L" 77 "M" 78 "N" 79 "O" 80 "P" 81 "Q" 82 "R" 83 "S" 84 "T" 85 "U" 86 "V" 87 "W" 88 "X" 89 "Y" 90 "Z" ;
+VAL_ 677 CDCU_VehVIN_C2 48 "0" 49 "1" 50 "2" 51 "3" 52 "4" 53 "5" 54 "6" 55 "7" 56 "8" 57 "9" 65 "A" 66 "B" 67 "C" 68 "D" 69 "E" 70 "F" 71 "G" 72 "H" 73 "I" 74 "J" 75 "K" 76 "L" 77 "M" 78 "N" 79 "O" 80 "P" 81 "Q" 82 "R" 83 "S" 84 "T" 85 "U" 86 "V" 87 "W" 88 "X" 89 "Y" 90 "Z" ;
+VAL_ 677 CDCU_VehVIN_C3 48 "0" 49 "1" 50 "2" 51 "3" 52 "4" 53 "5" 54 "6" 55 "7" 56 "8" 57 "9" 65 "A" 66 "B" 67 "C" 68 "D" 69 "E" 70 "F" 71 "G" 72 "H" 73 "I" 74 "J" 75 "K" 76 "L" 77 "M" 78 "N" 79 "O" 80 "P" 81 "Q" 82 "R" 83 "S" 84 "T" 85 "U" 86 "V" 87 "W" 88 "X" 89 "Y" 90 "Z" ;
+VAL_ 677 CDCU_VehVIN_C4 48 "0" 49 "1" 50 "2" 51 "3" 52 "4" 53 "5" 54 "6" 55 "7" 56 "8" 57 "9" 65 "A" 66 "B" 67 "C" 68 "D" 69 "E" 70 "F" 71 "G" 72 "H" 73 "I" 74 "J" 75 "K" 76 "L" 77 "M" 78 "N" 79 "O" 80 "P" 81 "Q" 82 "R" 83 "S" 84 "T" 85 "U" 86 "V" 87 "W" 88 "X" 89 "Y" 90 "Z" ;
+VAL_ 677 CDCU_VehVIN_C5 48 "0" 49 "1" 50 "2" 51 "3" 52 "4" 53 "5" 54 "6" 55 "7" 56 "8" 57 "9" 65 "A" 66 "B" 67 "C" 68 "D" 69 "E" 70 "F" 71 "G" 72 "H" 73 "I" 74 "J" 75 "K" 76 "L" 77 "M" 78 "N" 79 "O" 80 "P" 81 "Q" 82 "R" 83 "S" 84 "T" 85 "U" 86 "V" 87 "W" 88 "X" 89 "Y" 90 "Z" ;
+VAL_ 677 CDCU_VehVIN_C6 48 "0" 49 "1" 50 "2" 51 "3" 52 "4" 53 "5" 54 "6" 55 "7" 56 "8" 57 "9" 65 "A" 66 "B" 67 "C" 68 "D" 69 "E" 70 "F" 71 "G" 72 "H" 73 "I" 74 "J" 75 "K" 76 "L" 77 "M" 78 "N" 79 "O" 80 "P" 81 "Q" 82 "R" 83 "S" 84 "T" 85 "U" 86 "V" 87 "W" 88 "X" 89 "Y" 90 "Z" ;
+VAL_ 677 CDCU_VehVIN_C7 48 "0" 49 "1" 50 "2" 51 "3" 52 "4" 53 "5" 54 "6" 55 "7" 56 "8" 57 "9" 65 "A" 66 "B" 67 "C" 68 "D" 69 "E" 70 "F" 71 "G" 72 "H" 73 "I" 74 "J" 75 "K" 76 "L" 77 "M" 78 "N" 79 "O" 80 "P" 81 "Q" 82 "R" 83 "S" 84 "T" 85 "U" 86 "V" 87 "W" 88 "X" 89 "Y" 90 "Z" ;
+VAL_ 678 CDCU_VehVIN_C8 48 "0" 49 "1" 50 "2" 51 "3" 52 "4" 53 "5" 54 "6" 55 "7" 56 "8" 57 "9" 65 "A" 66 "B" 67 "C" 68 "D" 69 "E" 70 "F" 71 "G" 72 "H" 73 "I" 74 "J" 75 "K" 76 "L" 77 "M" 78 "N" 79 "O" 80 "P" 81 "Q" 82 "R" 83 "S" 84 "T" 85 "U" 86 "V" 87 "W" 88 "X" 89 "Y" 90 "Z" ;
+VAL_ 678 CDCU_VehVIN_C9 48 "0" 49 "1" 50 "2" 51 "3" 52 "4" 53 "5" 54 "6" 55 "7" 56 "8" 57 "9" 65 "A" 66 "B" 67 "C" 68 "D" 69 "E" 70 "F" 71 "G" 72 "H" 73 "I" 74 "J" 75 "K" 76 "L" 77 "M" 78 "N" 79 "O" 80 "P" 81 "Q" 82 "R" 83 "S" 84 "T" 85 "U" 86 "V" 87 "W" 88 "X" 89 "Y" 90 "Z" ;
+VAL_ 678 CDCU_VehVIN_C10 48 "0" 49 "1" 50 "2" 51 "3" 52 "4" 53 "5" 54 "6" 55 "7" 56 "8" 57 "9" 65 "A" 66 "B" 67 "C" 68 "D" 69 "E" 70 "F" 71 "G" 72 "H" 73 "I" 74 "J" 75 "K" 76 "L" 77 "M" 78 "N" 79 "O" 80 "P" 81 "Q" 82 "R" 83 "S" 84 "T" 85 "U" 86 "V" 87 "W" 88 "X" 89 "Y" 90 "Z" ;
+VAL_ 678 CDCU_VehVIN_C11 48 "0" 49 "1" 50 "2" 51 "3" 52 "4" 53 "5" 54 "6" 55 "7" 56 "8" 57 "9" 65 "A" 66 "B" 67 "C" 68 "D" 69 "E" 70 "F" 71 "G" 72 "H" 73 "I" 74 "J" 75 "K" 76 "L" 77 "M" 78 "N" 79 "O" 80 "P" 81 "Q" 82 "R" 83 "S" 84 "T" 85 "U" 86 "V" 87 "W" 88 "X" 89 "Y" 90 "Z" ;
+VAL_ 280 CCld_PrkEnable 0 "False" 1 "True" ;
+VAL_ 280 CCld_DriveMode 0 "Throttle Control" 1 "Speed Control" 2 " Reserved" 3 " Reserved" ;
+VAL_ 280 CCld_TgtGear 0 "N" 1 "D" 2 "R" ;
+VAL_ 280 CCld_CrashClear_Cmd 0 "False" 1 "True" ;
+VAL_ 280 CCld_EmgcSwhClear_Cmd 0 "False" 1 "True" ;
+VAL_ 280 CCld_USR_Cmd 0 " FunctionDisable" 1 "FunctionStandby" 2 "AEBEnable" 3 "VirCrshEnable" ;
+VAL_ 280 CCld_SlowStop_Cmd 0 "Invalid" 1 "Slowtop" 2 " Clear Slowstop" 3 " Reserved" ;
+VAL_ 280 CCld_EmergStop_Cmd 0 "Invalid" 1 "EmergStop" 2 " Clear EmergStop" 3 " Reserved" ;
+VAL_ 280 CCld_Drive_TakeoverConfirm 0 " NotTakeover" 1 "TakeoverConfirmed" ;
+VAL_ 281 CCld_Wiper_Cmd 0 "False" 1 "True" ;
+VAL_ 281 CCld_ChargeCover_Cmd 0 "Keep" 1 "ON" 2 "OFF" 3 "Reserved" ;
+VAL_ 281 CCld_WidthLamp_Cmd 0 "False" 1 "True" ;
+VAL_ 281 CCld_BrkLamp_Cmd 0 "False" 1 "True" ;
+VAL_ 281 CCld_FogLamp_Cmd 0 "False" 1 "True" ;
+VAL_ 281 CCld_HeadLamp_Cmd 0 "False" 1 "True" ;
+VAL_ 281 CCld_DblFlashLamp_Cmd 0 "False" 1 "True" ;
+VAL_ 281 CCld_TurnLLamp_Cmd 0 "False" 1 "True" ;
+VAL_ 281 CCld_TurnRLamp_Cmd 0 "False" 1 "True" ;
+VAL_ 281 CCld_BackLamp_Cmd 0 "False" 1 "True" ;
+VAL_ 281 CCld_Buzzer_Cmd 0 "False" 1 "True" ;
+VAL_ 281 CCld_Horn_Cmd 0 "False" 1 "True" ;
+VAL_ 281 CCld_RunLamp_Cmd 0 "False" 1 "True" ;
+VAL_ 854 AC_Active_St 0 "False" 1 "True" ;
+VAL_ 854 AC_Direction 0 "Postive" 1 "Reverse" ;
+VAL_ 854 AC_FastDischarge_St 0 "No Discharge" 1 "Discharging" 2 "Discharge Complete" 3 "Err" ;
+VAL_ 854 AC_ErrLevel 0 "None" 1 "Level1" 2 "Level2" 3 "Level3" ;
+VAL_ 858 WP_Active_St 0 "False" 1 "True" ;
+VAL_ 858 WP_Direction 0 "Postive" 1 "Reverse" ;
+VAL_ 858 WP_FastDischarge_St 0 "No Discharge" 1 "Discharging" 2 "Discharge Complete" 3 "Err" ;
+VAL_ 858 WP_ErrLevel 0 "None" 1 "Level1" 2 "Level2" 3 "Level3" ;
+VAL_ 861 OP_Active_St 0 "False" 1 "True" ;
+VAL_ 861 OP_Direction 0 "Postive" 1 "Reverse" ;
+VAL_ 861 OP_FastDischarge_St 0 "No Discharge" 1 "Discharging" 2 "Discharge Complete" 3 "Err" ;
+VAL_ 861 OP_ErrLevel 0 "None" 1 "Level1" 2 "Level2" 3 "Level3" ;
+VAL_ 832 DCDC1_System_Status 0 "Powerup" 1 "Ready" 2 "Diag and Cali" 3 "Error" ;
+VAL_ 832 DCDC1_Work_Status 0 "Shutdown" 1 "Charging" 2 "Charge Finished" 3 "Reserved" ;
+VAL_ 832 DCDC1_ErrLevel 0 "Normal" 1 "Level 1" 2 "Level 2" 3 "Level 3" ;
+VAL_ 579 CDCU_DCDCMsgPerd_Err 0 "False" 1 "True" ;
+VAL_ 579 CDCU_DCDCMsgChksum_Err 0 "False" 1 "True" ;
+VAL_ 579 CDCU_DCDCMsgOffline_Err 0 "False" 1 "True" ;
+VAL_ 579 CDCU_CBCUMsgPerd_Err 0 "False" 1 "True" ;
+VAL_ 579 CDCU_CBCUMsgChksum_Err 0 "False" 1 "True" ;
+VAL_ 579 CDCU_CBCUMsgOffline_Err 0 "False" 1 "True" ;
+VAL_ 579 CDCU_WPMsgPerd_Err 0 "False" 1 "True" ;
+VAL_ 579 CDCU_WPMsgChksum_Err 0 "False" 1 "True" ;
+VAL_ 579 CDCU_WPMsgOffline_Err 0 "False" 1 "True" ;
+VAL_ 579 CDCU_OPMsgPerd_Err 0 "False" 1 "True" ;
+VAL_ 579 CDCU_OPMsgChksum_Err 0 "False" 1 "True" ;
+VAL_ 579 CDCU_OPMsgOffline_Err 0 "False" 1 "True" ;
+VAL_ 579 CDCU_FCUMsgPerd_Err 0 "False" 1 "True" ;
+VAL_ 579 CDCU_FCUMsgChksum_Err 0 "False" 1 "True" ;
+VAL_ 579 CDCU_FCUMsgOffline_Err 0 "False" 1 "True" ;
+VAL_ 580 CDCU_DriverAccPed_Swt 0 "False" 1 "True" ;
+VAL_ 580 CDCU_KeyON_St 0 "False" 1 "True" ;
+VAL_ 580 CDCU_KeyStart_St 0 "False" 1 "True" ;
+VAL_ 580 CDCU_DriverGear_St 0 " N" 1 "D" 2 "R" 3 " Reserve" ;
+VAL_ 580 CDCU_DriverParkSwt_St 0 "False" 1 "True" ;
+VAL_ 581 CDCU_HeadLamp_Req 0 "False" 1 "True" ;
+VAL_ 581 CDCU_DblFlashLamp_Req 0 "False" 1 "True" ;
+VAL_ 581 CDCU_TurnLLamp_Req 0 "False" 1 "True" ;
+VAL_ 581 CDCU_TurnRLamp_Req 0 "False" 1 "True" ;
+VAL_ 581 CDCU_BackLamp_Req 0 "False" 1 "True" ;
+VAL_ 581 CDCU_RunLamp_Req 0 "False" 1 "True" ;
+VAL_ 581 CDCU_BrkLamp_Req 0 "False" 1 "True" ;
+VAL_ 581 CDCU_WidthLamp_Req 0 "False" 1 "True" ;
+VAL_ 794 MCU_OverVlt_Warning 0 "False" 1 "True" ;
+VAL_ 794 MCU_UnderVlt_Warning 0 "False" 1 "True" ;
+VAL_ 794 MCU_OverVlt_Err 0 "False" 1 "True" ;
+VAL_ 794 MCU_UnderVlt_Err 0 "False" 1 "True" ;
+VAL_ 794 MCU_ECUOverVlt_Err 0 "False" 1 "True" ;
+VAL_ 794 MCU_ECUUnderVlt_Err 0 "False" 1 "True" ;
+VAL_ 794 MCU_ECUOverTemp_Warning 0 "False" 1 "True" ;
+VAL_ 794 MCU_ECUOverTemp_Err 0 "False" 1 "True" ;
+VAL_ 794 MCU_OverCurt_Err 0 "False" 1 "True" ;
+VAL_ 794 MCU_PwrModule_Err 0 "False" 1 "True" ;
+VAL_ 794 MCU_HW_Err 0 "False" 1 "True" ;
+VAL_ 794 MCU_SW_Err 0 "False" 1 "True" ;
+VAL_ 794 MCU_MtrOverTemp_Warning 0 "False" 1 "True" ;
+VAL_ 794 MCU_MtrOverTemp_Err 0 "False" 1 "True" ;
+VAL_ 794 MCU_MtrInternal_Err 0 "False" 1 "True" ;
+VAL_ 794 MCU_MtrOutCtrl_Err 0 "False" 1 "True" ;
+VAL_ 794 MCU_PhaseOverCurt_Err 0 "False" 1 "True" ;
+VAL_ 794 MCU_OverSpd_Warning 0 "False" 1 "True" ;
+VAL_ 794 MCU_OverSpd_Err 0 "False" 1 "True" ;
+VAL_ 794 MCU_LossPhase_Err 0 "False" 1 "True" ;
+VAL_ 794 MCU_MtrBlock_Err 0 "False" 1 "True" ;
+VAL_ 794 MCU_Encoder_Err 0 "False" 1 "True" ;
+VAL_ 794 MCU_CrutSensor_Err 0 "False" 1 "True" ;
+VAL_ 794 MCU_PhaseCrutSensor_Err 0 "False" 1 "True" ;
+VAL_ 794 MCU_MtrTempSensor_Err 0 "False" 1 "True" ;
+VAL_ 794 MCU_ECUTempSensor_Err 0 "False" 1 "True" ;
+VAL_ 794 MCU_MegBrkOpenCircuit_Err 0 "False" 1 "True" ;
+VAL_ 794 MCU_MegBrkShortCircuit_Err 0 "False" 1 "True" ;
+VAL_ 794 MCU_SelfCheck_Err 0 "False" 1 "True" ;
+VAL_ 794 MCU_CurtSample_Err 0 "False" 1 "True" ;
+VAL_ 794 MCU_QuickDischg_Err 0 "False" 1 "True" ;
+VAL_ 794 MCU_DrvCmd_Err 0 "False" 1 "True" ;
+VAL_ 794 MCU_HLWakeup_Err 0 "False" 1 "True" ;
+VAL_ 794 MCU_CtrlMsgChecksum_Err 0 "False" 1 "True" ;
+VAL_ 794 MCU_CtrlMsgComTimeOut_Err 0 "False" 1 "True" ;
+VAL_ 1570 EHB_ECUOverVlt_Warning 0 "False" 1 "True" ;
+VAL_ 1570 EHB_ECUUnderVlt_Warning 0 "False" 1 "True" ;
+VAL_ 1570 EHB_ECUOverVlt_Err 0 "False" 1 "True" ;
+VAL_ 1570 EHB_ECUUnderVlt_Err 0 "False" 1 "True" ;
+VAL_ 1570 EHB_ECUOverTemp_Warning 0 "False" 1 "True" ;
+VAL_ 1570 EHB_ECUOverTemp_Err 0 "False" 1 "True" ;
+VAL_ 1570 EHB_HW_Err 0 "False" 1 "True" ;
+VAL_ 1570 EHB_SW_Err 0 "False" 1 "True" ;
+VAL_ 1570 EHB_PhaseOverCurt_Err 0 "False" 1 "True" ;
+VAL_ 1570 EHB_MtrOverTemp_Warning 0 "False" 1 "True" ;
+VAL_ 1570 EHB_MtrOverTemp_Err 0 "False" 1 "True" ;
+VAL_ 1570 EHB_MtrInternal_Err 0 "False" 1 "True" ;
+VAL_ 1570 EHB_LossPhase_Err 0 "False" 1 "True" ;
+VAL_ 1570 EHB_MtrBlock_Err 0 "False" 1 "True" ;
+VAL_ 1570 EHB_EncoderOrHall_Err 0 "False" 1 "True" ;
+VAL_ 1570 EHB_PressurSensor_Err 0 "False" 1 "True" ;
+VAL_ 1570 EHB_BrkFldSensor_Err 0 "False" 1 "True" ;
+VAL_ 1570 EHB_Displacemnt_Err 0 "False" 1 "True" ;
+VAL_ 1570 EHB_PhaseSensor_Err 0 "False" 1 "True" ;
+VAL_ 1570 EHB_ECUCurtSensor_Err 0 "False" 1 "True" ;
+VAL_ 1570 EHB_MtrTempSensor_Err 0 "False" 1 "True" ;
+VAL_ 1570 EHB_ECUTempSensor_Err 0 "False" 1 "True" ;
+VAL_ 1570 EHB_SelfCheck_Err 0 "False" 1 "True" ;
+VAL_ 1570 EHB_LowBrkFld_Warning 0 "False" 1 "True" ;
+VAL_ 1570 EHB_RackZeroPosion_Err 0 "False" 1 "True" ;
+VAL_ 1570 EHB_RackPosion_Err 0 "False" 1 "True" ;
+VAL_ 1570 EHB_PressurFlw_Warning 0 "False" 1 "True" ;
+VAL_ 1570 EHB_PressurFlw_Err 0 "False" 1 "True" ;
+VAL_ 1570 EHB_MtrPosion_Err 0 "False" 1 "True" ;
+VAL_ 1570 EHB_LoadMismatch_Err 0 "False" 1 "True" ;
+VAL_ 1570 EHB_BrkCmdOverTime_Err 0 "False" 1 "True" ;
+VAL_ 1570 EHB_HLWakeup_Err 0 "False" 1 "True" ;
+VAL_ 1570 EHB_CtrlMsgChecksum_Err 0 "False" 1 "True" ;
+VAL_ 1570 EHB_CtrlMsgComTimeOut_Err 0 "False" 1 "True" ;
+VAL_ 1570 EHB_StateMsgChecksum_Err 0 "False" 1 "True" ;
+VAL_ 1570 EHB_StateMsgComTimeOut_Err 0 "False" 1 "True" ;
+VAL_ 1570 EHB_ECUCali_Err 0 "False" 1 "True" ;
+VAL_ 1570 EHB_ECUEOLCali_Err 0 "False" 1 "True" ;
+VAL_ 1028 EPS_ECUOverVlt_Err 0 "False" 1 "True" ;
+VAL_ 1028 EPS_ECUUnderVlt_Err 0 "False" 1 "True" ;
+VAL_ 1028 EPS_ECUOverTemp_Warning 0 "False" 1 "True" ;
+VAL_ 1028 EPS_ECUOverTemp_Err 0 "False" 1 "True" ;
+VAL_ 1028 EPS_ECUOverCurt_Err 0 "False" 1 "True" ;
+VAL_ 1028 EPS_PwrModule_Err 0 "False" 1 "True" ;
+VAL_ 1028 EPS_HW_Err 0 "False" 1 "True" ;
+VAL_ 1028 EPS_SW_Err 0 "False" 1 "True" ;
+VAL_ 1028 EPS_MtrOverVlt_Err 0 "False" 1 "True" ;
+VAL_ 1028 EPS_MtrUnderVlt_Err 0 "False" 1 "True" ;
+VAL_ 1028 EPS_MtrOverCurt_Err 0 "False" 1 "True" ;
+VAL_ 1028 EPS_MtrOverTemp_Warning 0 "False" 1 "True" ;
+VAL_ 1028 EPS_MtrOverTemp_Err 0 "False" 1 "True" ;
+VAL_ 1028 EPS_MtrInternal_Err 0 "False" 1 "True" ;
+VAL_ 1028 EPS_LossPhase_Err 0 "False" 1 "True" ;
+VAL_ 1028 EPS_MtrBlock_Err 0 "False" 1 "True" ;
+VAL_ 1028 EPS_Encoder_Err 0 "False" 1 "True" ;
+VAL_ 1028 EPS_AngleSensor_Err 0 "False" 1 "True" ;
+VAL_ 1028 EPS_MtrCurtSensor_Err 0 "False" 1 "True" ;
+VAL_ 1028 EPS_ECUCurtSensor_Err 0 "False" 1 "True" ;
+VAL_ 1028 EPS_TrqSensor_Err 0 "False" 1 "True" ;
+VAL_ 1028 EPS_MtrTempSensor_Err 0 "False" 1 "True" ;
+VAL_ 1028 EPS_ECUTempSensor_Err 0 "False" 1 "True" ;
+VAL_ 1028 EPS_CtrlCmdOutRge_Err 0 "False" 1 "True" ;
+VAL_ 1028 EPS_HLWakeup_Err 0 "False" 1 "True" ;
+VAL_ 1028 EPS_CtrlMsgChecksum_Err 0 "False" 1 "True" ;
+VAL_ 1028 EPS_CtrlMsgComTimeOut_Err 0 "False" 1 "True" ;
+VAL_ 1028 EPS_SelfCheck_Err 0 "False" 1 "True" ;
+VAL_ 1028 EPS_AssistDisorder_Err 0 "False" 1 "True" ;
+VAL_ 1028 EPS_AngelOverLim_Err 0 "False" 1 "True" ;
+VAL_ 1028 EPS_StrWhlAngleCali_Err 0 "False" 1 "True" ;
+VAL_ 1028 EPS_RtrAngleCali_Err 0 "False" 1 "True" ;
+
